@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b0d2066c0ad374eab081cdb:
+    sha256: "0380c2e06f1a9ced62381f33c13b0f3702a76f82a76ba3b161766361236494b0"
+    path: "authors/neverzov/6b0d2066c0ad374eab081cdb/original/best_crackme.exe"
+    title: "neverzov's best crackme for begginer (XOR)"
+
+by_sha256:
+  0380c2e06f1a9ced62381f33c13b0f3702a76f82a76ba3b161766361236494b0:
+    id: 6b0d2066c0ad374eab081cdb
+    path: "authors/neverzov/6b0d2066c0ad374eab081cdb/original/best_crackme.exe"
+    page: https://crackmes.one/crackme/6b0d2066c0ad374eab081cdb

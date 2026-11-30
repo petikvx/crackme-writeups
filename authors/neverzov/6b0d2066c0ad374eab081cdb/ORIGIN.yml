@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b0d2066c0ad374eab081cdb
+
+urls:
+  page: https://crackmes.one/crackme/6b0d2066c0ad374eab081cdb
+  download: https://crackmes.one/download/crackme/6b0d2066c0ad374eab081cdb
+
+title: "neverzov's best crackme for begginer (XOR)"
+author_on_site: "neverzov"
+author_local: "neverzov"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/best_crackme.exe"
+  name: "best_crackme.exe"
+  sha256: "0380c2e06f1a9ced62381f33c13b0f3702a76f82a76ba3b161766361236494b0"
+  md5: "064944ef54d67a2623b63db0284247bd"
+  size_bytes: 22528
+
+status: solved
+solution_summary: "password ya_pidor : s ^ float(2*(len/3)) (00 00 80 40 cyclique, len=8) == B1 ; messages XOR avec s comme clé (OK = Correct!)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-11-30T19:36:01Z"
