@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a665092b9baf5af6cc469b7:
+    sha256: "a599e0b7523298d91e79d37b2cf6cef6e5869db31e02c6b0081311ca10a14ef7"
+    path: "authors/s90x123/6a665092b9baf5af6cc469b7/original/crackme.exe"
+    title: "S90x123's hard crack me"
+
+by_sha256:
+  a599e0b7523298d91e79d37b2cf6cef6e5869db31e02c6b0081311ca10a14ef7:
+    id: 6a665092b9baf5af6cc469b7
+    path: "authors/s90x123/6a665092b9baf5af6cc469b7/original/crackme.exe"
+    page: https://crackmes.one/crackme/6a665092b9baf5af6cc469b7

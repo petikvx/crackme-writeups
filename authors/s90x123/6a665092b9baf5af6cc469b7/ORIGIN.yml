@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a665092b9baf5af6cc469b7
+
+urls:
+  page: https://crackmes.one/crackme/6a665092b9baf5af6cc469b7
+  download: https://crackmes.one/download/crackme/6a665092b9baf5af6cc469b7
+
+title: "S90x123's hard crack me"
+author_on_site: "S90x123"
+author_local: "s90x123"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme.exe"
+  name: "crackme.exe"
+  sha256: "a599e0b7523298d91e79d37b2cf6cef6e5869db31e02c6b0081311ca10a14ef7"
+  md5: "8e6546f1a06058b8c4fab741fb7dd455"
+  size_bytes: 962048
+
+status: solved
+solution_summary: "Mot de passe 20 car. : 2 hash chaînés (0x140001540) + équation 32 bits ((h1>>3)^(h2<<5))+(h2^0xbb8daa74)==0x60faf8e6 ; ex. petikpetikaaahflnutj (non unique ; anti-debug => Wrong password)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-11-30T20:52:40Z"

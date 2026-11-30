@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a74ea7f05a9e80a907242b9
+
+urls:
+  page: https://crackmes.one/crackme/6a74ea7f05a9e80a907242b9
+  download: https://crackmes.one/download/crackme/6a74ea7f05a9e80a907242b9
+
+title: "ALittlePatate's ShouldBeNormal"
+author_on_site: "ALittlePatate"
+author_local: "alittlepatate"
+
+platform: "Unix/linux etc."
+arch: "x86-64"
+language: "C (ELF packé : stub .patate + mini-VM)"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/ShouldBeNormal"
+  name: "ShouldBeNormal"
+  sha256: "189ccd87ccc10daa98ee3f695a9b11aa458cf3e123df402a93d2dce3cfdebcdc"
+  md5: "25650d8b89eb9d10c52085b3d761b993"
+  size_bytes: 452788
+
+status: solved
+solution_summary: "password de 11 caractères, hash32 de mini-VM (h=0xc001d00d ; h=rol32((c^h)*0x045d9f3b,7)+0x01234567) == 0x7c7652d1 ; ex. aabcrakmoaj (meet-in-the-middle a-z), plusieurs solutions ; pas de user"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-11-30T20:39:28Z"

@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a74ea7f05a9e80a907242b9:
+    sha256: "189ccd87ccc10daa98ee3f695a9b11aa458cf3e123df402a93d2dce3cfdebcdc"
+    path: "authors/alittlepatate/6a74ea7f05a9e80a907242b9/original/ShouldBeNormal"
+    title: "ALittlePatate's ShouldBeNormal"
+
+by_sha256:
+  189ccd87ccc10daa98ee3f695a9b11aa458cf3e123df402a93d2dce3cfdebcdc:
+    id: 6a74ea7f05a9e80a907242b9
+    path: "authors/alittlepatate/6a74ea7f05a9e80a907242b9/original/ShouldBeNormal"
+    page: https://crackmes.one/crackme/6a74ea7f05a9e80a907242b9
