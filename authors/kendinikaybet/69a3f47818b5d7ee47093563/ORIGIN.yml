@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69a3f47818b5d7ee47093563
+
+urls:
+  page: https://crackmes.one/crackme/69a3f47818b5d7ee47093563
+  download: https://crackmes.one/download/crackme/69a3f47818b5d7ee47093563
+
+title: "kendinikaybet's WhoKnocks ?"
+author_on_site: "kendinikaybet"
+author_local: "kendinikaybet"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crckme.exe"
+  name: "crckme.exe"
+  sha256: "38a69513e4ce3157c299632a410741406d8e48101811048d7edad3b4be2afcfb"
+  md5: "561a081540af2bc78f1e0fc6946c5d95"
+  size_bytes: 142793
+
+status: solved
+solution_summary: "keygen : out[i]=KEY[i]^user[i%(len+1)] puis myEncode (K/b/f/V selon parité, %3, &3) ; user petik -> bfbKbKfKbKKKKKbK"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-11-30T23:41:21Z"

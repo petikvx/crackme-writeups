@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69a3f47818b5d7ee47093563:
+    sha256: "38a69513e4ce3157c299632a410741406d8e48101811048d7edad3b4be2afcfb"
+    path: "authors/kendinikaybet/69a3f47818b5d7ee47093563/original/crckme.exe"
+    title: "kendinikaybet's WhoKnocks ?"
+
+by_sha256:
+  38a69513e4ce3157c299632a410741406d8e48101811048d7edad3b4be2afcfb:
+    id: 69a3f47818b5d7ee47093563
+    path: "authors/kendinikaybet/69a3f47818b5d7ee47093563/original/crckme.exe"
+    page: https://crackmes.one/crackme/69a3f47818b5d7ee47093563

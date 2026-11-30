@@ -458,6 +458,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [threadsvector](authors/threadsvector/README.md) | threadsvector | 1 (threadsvector's Multi) | 1 / 1 |
 | [hossam-zaid](authors/hossam-zaid/README.md) | Hossam.Zaid | 1 (Crack ID & Password) | 1 / 1 |
 | [theswedishlord](authors/theswedishlord/README.md) | TheSwedishLord | 1 (SirCrackaLot v2) | 1 / 1 |
+| [kendinikaybet](authors/kendinikaybet/README.md) | kendinikaybet | 1 (WhoKnocks ?) | 1 / 1 |
 
 ## Mis de côté (PARKED — y revenir)
 
@@ -483,6 +484,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [kendinikaybet's WhoKnocks ?](authors/kendinikaybet/69a3f47818b5d7ee47093563/) | kendinikaybet |
 | 2026-11-25 | [MoonWare's .NET Framework](authors/moonware/6afa127e4b6d53e8802ed627/) | MoonWare |
 | 2026-11-25 | [ray33ee's shifty keygen](authors/ray33ee/6a7c9611184836c0dbe7d76d/) | ray33ee |
 | 2026-11-25 | [koboldschwaengel's APicturePerfectPassword](authors/koboldschwaengel/6a57feec0691b3daf2a3f27f/) | koboldschwaengel |
