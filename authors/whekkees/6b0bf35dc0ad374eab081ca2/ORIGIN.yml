@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b0bf35dc0ad374eab081ca2
+
+urls:
+  page: https://crackmes.one/crackme/6b0bf35dc0ad374eab081ca2
+  download: https://crackmes.one/download/crackme/6b0bf35dc0ad374eab081ca2
+
+title: "whekkees's simple crackme by whekees"
+author_on_site: "whekkees"
+author_local: "whekkees"
+
+platform: "Unix/linux etc."
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/whekkees_crackme"
+  name: "whekkees_crackme"
+  sha256: "cb8b6829e16fb54eeec4d2a1ca7dac7e2ddb2e55e697b6b442c01cb28a97a14b"
+  md5: "51b8a516f5ec37171e1f2cee18752b96"
+  size_bytes: 455920
+
+status: solved
+solution_summary: "password `whekkees` (immediate u64 LE 0x7365656b6b656877, comparaison sur l'entrée trimée de 8 octets) ; pas de user"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-11-30T18:37:48Z"

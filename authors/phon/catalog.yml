@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b0c4ba92c7537120cbe8eb3:
+    sha256: "ab67b714816d42f264b992e0c4a0ca19455e1cb2913dd6b742dac3545b9ef664"
+    path: "authors/phon/6b0c4ba92c7537120cbe8eb3/original/CrackMe.exe"
+    title: "Phon's CrackMe"
+
+by_sha256:
+  ab67b714816d42f264b992e0c4a0ca19455e1cb2913dd6b742dac3545b9ef664:
+    id: 6b0c4ba92c7537120cbe8eb3
+    path: "authors/phon/6b0c4ba92c7537120cbe8eb3/original/CrackMe.exe"
+    page: https://crackmes.one/crackme/6b0c4ba92c7537120cbe8eb3

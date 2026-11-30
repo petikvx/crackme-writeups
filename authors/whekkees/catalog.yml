@@ -15,6 +15,11 @@ by_id:
     path: "authors/whekkees/69b906c7ddd6176826ae8a28/original/download.bin"
     title: "whekkees's new crack me by whekkees"
 
+  6b0bf35dc0ad374eab081ca2:
+    sha256: "cb8b6829e16fb54eeec4d2a1ca7dac7e2ddb2e55e697b6b442c01cb28a97a14b"
+    path: "authors/whekkees/6b0bf35dc0ad374eab081ca2/original/whekkees_crackme"
+    title: "whekkees's simple crackme by whekees"
+
 by_sha256:
   f5c035dcf70db04111097c92f90b94f70bb2eebf79f1cfcf119b019bfc6bfb17:
     id: 69b18083ddd6176826ae8947
@@ -28,3 +33,7 @@ by_sha256:
     id: 69b906c7ddd6176826ae8a28
     path: "authors/whekkees/69b906c7ddd6176826ae8a28/original/download.bin"
     page: https://crackmes.one/crackme/69b906c7ddd6176826ae8a28
+  cb8b6829e16fb54eeec4d2a1ca7dac7e2ddb2e55e697b6b442c01cb28a97a14b:
+    id: 6b0bf35dc0ad374eab081ca2
+    path: "authors/whekkees/6b0bf35dc0ad374eab081ca2/original/whekkees_crackme"
+    page: https://crackmes.one/crackme/6b0bf35dc0ad374eab081ca2

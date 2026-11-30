@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b0c4ba92c7537120cbe8eb3
+
+urls:
+  page: https://crackmes.one/crackme/6b0c4ba92c7537120cbe8eb3
+  download: https://crackmes.one/download/crackme/6b0c4ba92c7537120cbe8eb3
+
+title: "Phon's CrackMe"
+author_on_site: "Phon"
+author_local: "phon"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C# (.NET 11, CSharpShell)"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/CrackMe.exe"
+  name: "CrackMe.exe"
+  sha256: "ab67b714816d42f264b992e0c4a0ca19455e1cb2913dd6b742dac3545b9ef664"
+  md5: "c81d2d59257d611c811820bd666c23ba"
+  size_bytes: 16896
+
+status: solved
+solution_summary: "Mot de passe (8-25 chiffres) aléatoire généré au 1er lancement dans data.jkp ; PBKDF2(SHA256(exe)) -> ChaCha20-Poly1305 -> AES-GCM. tools/phon-solve.py le déchiffre (pas de user : petik non applicable)."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-11-30T18:38:29Z"
