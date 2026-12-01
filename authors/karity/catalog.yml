@@ -20,6 +20,11 @@ by_id:
     path: "authors/karity/6a3ab0ed6840520e01b21f4b/original/karity-crackme-F.exe"
     title: "karity's karity"
 
+  6a4e2253c630e9c9509785ca:
+    sha256: "ae2a700f11830bc6b94897253b63698056f4be359ef207183a2a80d0dfddd188"
+    path: "authors/karity/6a4e2253c630e9c9509785ca/original/karity-crackme-H.exe"
+    title: "karity's karity"
+
 by_sha256:
   c7e40438bd858d2bd44ce1fd98514ee0a81602f5ba7e524a900cc7f86470c918:
     id: 6a37ceb1a4b247348ae80637
@@ -37,3 +42,7 @@ by_sha256:
     id: 6a3ab0ed6840520e01b21f4b
     path: "authors/karity/6a3ab0ed6840520e01b21f4b/original/karity-crackme-F.exe"
     page: https://crackmes.one/crackme/6a3ab0ed6840520e01b21f4b
+  ae2a700f11830bc6b94897253b63698056f4be359ef207183a2a80d0dfddd188:
+    id: 6a4e2253c630e9c9509785ca
+    path: "authors/karity/6a4e2253c630e9c9509785ca/original/karity-crackme-H.exe"
+    page: https://crackmes.one/crackme/6a4e2253c630e9c9509785ca

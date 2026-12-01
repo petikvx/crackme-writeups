@@ -139,7 +139,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [lambogames](authors/lambogames/README.md) | Lambogames | 1 (Hide and C#) | 1 / 1 |
 | [corpcons](authors/corpcons/README.md) | CorpCons | 1 (EasyVM) | 1 / 1 |
 | [openwiredsource](authors/openwiredsource/README.md) | OpenWiredSource | 1 (The Wired) | 1 / 1 |
-| [karity](authors/karity/README.md) | karity | 4 (karity's karity ×4 : E, I, A, F) | 4 / 4 |
+| [karity](authors/karity/README.md) | karity | 5 (karity's karity ×5 : E, I, A, F, H) | 5 / 5 |
 | [pavler](authors/pavler/README.md) | pavler | 1 (pavler6) | 1 / 1 |
 | [deluks](authors/deluks/README.md) | DeLuks | 1 (Chamber of Reflections) | 1 / 1 |
 | [biglsim04](authors/biglsim04/README.md) | Biglsim04 | 1 (puzzle) | 1 / 1 |
@@ -291,7 +291,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [muffin](authors/muffin/README.md) | muffin | 1 (The Goat) | 1 / 1 |
 | [soulreaper](authors/soulreaper/README.md) | soulreaper | 3 (Dead Terminal + XorGate + Death Trap) | 3 / 3 |
 | [toasterbirb](authors/toasterbirb/README.md) | toasterbirb | 12 (yap + série asm flags…branchless-fixed + main.cpp + argc + shellcoding + ieee_754 + notes) | 12 / 12 |
-| [xensar69](authors/xensar69/README.md) | xEnsar69 | 1 (Determinism) | 1 / 1 |
+| [xensar69](authors/xensar69/README.md) | xEnsar69 | 2 (Determinism + Determinism2) | 2 / 2 |
 | [ttlhacker](authors/ttlhacker/README.md) | ttlhacker | 3 (hell86 + jittery + hard_software) | 3 / 3 |
 | [jasper676767](authors/jasper676767/README.md) | Jasper676767 | 3 (Red light + forgot password + Functions!) | 3 / 3 |
 | [pitou](authors/pitou/README.md) | pitou | 1 (Evaisve) | 1 / 1 |
@@ -502,6 +502,8 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [xEnsar69's Determinism2](authors/xensar69/69523d82044ecfaf9923f9ca/) | xEnsar69 |
+| 2026-12-01 | [karity's karity (H)](authors/karity/6a4e2253c630e9c9509785ca/) | karity |
 | 2026-12-01 | [Zexty's Extreme key validator](authors/zexty/6a820f7ddf981859694945a6/) | Zexty |
 | 2026-12-01 | [stackpointer7's sparc_packed_crackme](authors/stackpointer7/6b0740b52c7537120cbe8dc2/) | stackpointer7 |
 | 2026-12-01 | [karity's karity (F)](authors/karity/6a3ab0ed6840520e01b21f4b/) | karity |

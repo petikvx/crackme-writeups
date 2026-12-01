@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a4e2253c630e9c9509785ca
+
+urls:
+  page: https://crackmes.one/crackme/6a4e2253c630e9c9509785ca
+  download: https://crackmes.one/download/crackme/6a4e2253c630e9c9509785ca
+
+title: "karity's karity"
+author_on_site: "karity"
+author_local: "karity"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/karity-crackme-H.exe"
+  name: "karity-crackme-H.exe"
+  sha256: "ae2a700f11830bc6b94897253b63698056f4be359ef207183a2a80d0dfddd188"
+  md5: "12cbcb675b210ac4f0c29bffe4c183bd"
+  size_bytes: 1733720
+
+status: solved
+solution_summary: "code 800,137 (gain 0.8, délai 137 éch.) annule le bruit du blob KAUD -> WAV parlé \"KARITY{phase_cancel}\" (SHA-256 vérifié)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T15:36:53Z"

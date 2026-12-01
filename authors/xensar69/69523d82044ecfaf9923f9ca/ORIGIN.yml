@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69523d82044ecfaf9923f9ca
+
+urls:
+  page: https://crackmes.one/crackme/69523d82044ecfaf9923f9ca
+  download: https://crackmes.one/download/crackme/69523d82044ecfaf9923f9ca
+
+title: "xEnsar69's Determinism2"
+author_on_site: "xEnsar69"
+author_local: "xensar69"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/gate.exe"
+  name: "gate.exe"
+  sha256: "215500fc552496e76ff93002510691fdadc7b7b405edc1b34cb949b2d0ece7cf"
+  md5: "46154907c9e2795e33af711f30f1e740"
+  size_bytes: 19968
+
+status: solved
+solution_summary: "keygen : rejoue le PRNG (srand/rand ucrt) pour calculer le nom mutilé ; pwd[i]&0x3f == (nom'[i%L]>>(i/L))&0x3f, M>=3L ; petik_ -> _nol@DowwV`Bw{[KPa"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T15:53:37Z"

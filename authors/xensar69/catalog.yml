@@ -5,8 +5,17 @@ by_id:
     path: "authors/xensar69/695197010c16072f40f5a538/original/gate.exe"
     title: "xEnsar69's Determinism"
 
+  69523d82044ecfaf9923f9ca:
+    sha256: "215500fc552496e76ff93002510691fdadc7b7b405edc1b34cb949b2d0ece7cf"
+    path: "authors/xensar69/69523d82044ecfaf9923f9ca/original/gate.exe"
+    title: "xEnsar69's Determinism2"
+
 by_sha256:
   f6a4d7420a65189520b65a8b65262271f7c20bde54e8bf43eebab99b5b7dc6c6:
     id: 695197010c16072f40f5a538
     path: "authors/xensar69/695197010c16072f40f5a538/original/gate.exe"
     page: https://crackmes.one/crackme/695197010c16072f40f5a538
+  215500fc552496e76ff93002510691fdadc7b7b405edc1b34cb949b2d0ece7cf:
+    id: 69523d82044ecfaf9923f9ca
+    path: "authors/xensar69/69523d82044ecfaf9923f9ca/original/gate.exe"
+    page: https://crackmes.one/crackme/69523d82044ecfaf9923f9ca
