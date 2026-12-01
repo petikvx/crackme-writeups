@@ -298,7 +298,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [fatih](authors/fatih/README.md) | Fatih | 1 (S-BOX) | 1 / 1 |
 | [vilxd](authors/vilxd/README.md) | vilxd | 4 (points + CRACK ME DLL + crack the points + decode me) | 4 / 4 |
 | [mesit21](authors/mesit21/README.md) | mesit21 | 1 (the stary console) | 1 / 1 |
-| [mazzotti](authors/mazzotti/README.md) | Mazzotti | 6 (patch-me + multi-layer + cortisol + getting started keygen + back to the beginning + rage) | 6 / 6 |
+| [mazzotti](authors/mazzotti/README.md) | Mazzotti | 7 (patch-me + multi-layer + cortisol + getting started keygen + back to the beginning + rage + spaghetti) | 7 / 7 |
 | [fourexp](authors/fourexp/README.md) | fourexp | 1 (fourexps hard crackme) | 1 / 1 |
 | [23x41](authors/23x41/README.md) | 23x41 | 5 (Secure Vault + DPRK + Maze + Gate + Vault) | 5 / 5 |
 | [pera](authors/pera/README.md) | Pera | 2 (Simple keygenme + Tiktok comment) | 2 / 2 |
@@ -502,6 +502,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [Mazzotti's Spaghetti Keygen](authors/mazzotti/6a37c6686840520e01b21f11/) | Mazzotti |
 | 2026-12-01 | [CorpCons's CrackMePlease](authors/corpcons/69723a0e9bf7b8997653a68b/) | CorpCons |
 | 2026-12-01 | [xEnsar69's Determinism2](authors/xensar69/69523d82044ecfaf9923f9ca/) | xEnsar69 |
 | 2026-12-01 | [karity's karity (H)](authors/karity/6a4e2253c630e9c9509785ca/) | karity |

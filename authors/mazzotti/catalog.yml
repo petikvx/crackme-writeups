@@ -30,6 +30,16 @@ by_id:
     path: "authors/mazzotti/6a357cd98a86e4c2c55254d8/original/crackme"
     title: "Mazzotti's Rage keygen"
 
+  6a37c6686840520e01b21f11:
+    sha256: "c2e781f3a1839bcaf24908850317774790da82b0ae4576bb228e59b943c598b4"
+    path: "authors/mazzotti/6a37c6686840520e01b21f11/original/test_test"
+    title: "Mazzotti's Spaghetti Keygen"
+
+  6a3bdedb6840520e01b21f5f:
+    sha256: "7e0f1b93b315021f8aa08b8b0c5d9e472aed82a0fd586e7ab5897a6e1f4bf83e"
+    path: "authors/mazzotti/6a3bdedb6840520e01b21f5f/original/Relax_keygen.zip"
+    title: "Mazzotti's Relax Keygen"
+
 by_sha256:
   75474ed0a59dd35b6e2ce5f974097c29cb464c5937c6a9702bf96439049e09f7:
     id: 6a6ef28bdf981859694943d5
@@ -55,3 +65,11 @@ by_sha256:
     id: 6a357cd98a86e4c2c55254d8
     path: "authors/mazzotti/6a357cd98a86e4c2c55254d8/original/crackme"
     page: https://crackmes.one/crackme/6a357cd98a86e4c2c55254d8
+  c2e781f3a1839bcaf24908850317774790da82b0ae4576bb228e59b943c598b4:
+    id: 6a37c6686840520e01b21f11
+    path: "authors/mazzotti/6a37c6686840520e01b21f11/original/test_test"
+    page: https://crackmes.one/crackme/6a37c6686840520e01b21f11
+  7e0f1b93b315021f8aa08b8b0c5d9e472aed82a0fd586e7ab5897a6e1f4bf83e:
+    id: 6a3bdedb6840520e01b21f5f
+    path: "authors/mazzotti/6a3bdedb6840520e01b21f5f/original/Relax_keygen.zip"
+    page: https://crackmes.one/crackme/6a3bdedb6840520e01b21f5f

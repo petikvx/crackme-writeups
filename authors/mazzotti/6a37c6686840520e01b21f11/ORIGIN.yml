@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a37c6686840520e01b21f11
+
+urls:
+  page: https://crackmes.one/crackme/6a37c6686840520e01b21f11
+  download: https://crackmes.one/download/crackme/6a37c6686840520e01b21f11
+
+title: "Mazzotti's Spaghetti Keygen"
+author_on_site: "Mazzotti"
+author_local: "mazzotti"
+
+platform: "Unix/linux etc."
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/test_test"
+  name: "test_test"
+  sha256: "c2e781f3a1839bcaf24908850317774790da82b0ae4576bb228e59b943c598b4"
+  md5: "9d86cd44d6e9ae0d3c213858a91f9d7b"
+  size_bytes: 24600
+
+status: solved
+solution_summary: "mot de passe = 'P' répété (8..123), seul alphabet accepté par le prédicat 0x2f92 ; ex. PPPPPPPP (pas de user, petik non applicable)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T17:39:21Z"
