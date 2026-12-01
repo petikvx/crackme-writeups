@@ -380,7 +380,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [nx3n](authors/nx3n/README.md) | nx3n | 1 (Find a password) | 1 / 1 |
 | [brandon_w](authors/brandon_w/README.md) | brandon_w | 1 (simple windows crackme) | 1 / 1 |
 | [kcgaming](authors/kcgaming/README.md) | kcgaming | 1 (very simple keycheck) | 1 / 1 |
-| [whekkees](authors/whekkees/README.md) | whekkees | 3 (my first simple crack me, very easy crack me $$$, new crack me) | 3 / 3 |
+| [whekkees](authors/whekkees/README.md) | whekkees | 4 (my first simple crack me, very easy crack me $$$, new crack me, my first low) | 4 / 4 |
 | [white_canary](authors/white_canary/README.md) | White_Canary | 2 (Adversarial Mind, TooManyChecks) | 2 / 2 |
 | [n0sync_](authors/n0sync_/README.md) | n0sync_ | 1 (Complex) | 1 / 1 |
 | [rm7rv](authors/rm7rv/README.md) | rm7rv | 1 (my first crackme) | 1 / 1 |
@@ -485,6 +485,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [whekkees's my first low](authors/whekkees/69b182b8ddd6176826ae894b/) | whekkees |
 | 2026-12-01 | [Moonlight's Nebula](authors/moonlight/69b02a0a0f5b9757a6a5f7ea/) | Moonlight |
 | 2026-12-01 | [kendinikaybet's WhoKnocks ?](authors/kendinikaybet/69a3f47818b5d7ee47093563/) | kendinikaybet |
 | 2026-11-25 | [MoonWare's .NET Framework](authors/moonware/6afa127e4b6d53e8802ed627/) | MoonWare |

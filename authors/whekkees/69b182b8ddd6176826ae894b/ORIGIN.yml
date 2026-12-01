@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69b182b8ddd6176826ae894b
+
+urls:
+  page: https://crackmes.one/crackme/69b182b8ddd6176826ae894b
+  download: https://crackmes.one/download/crackme/69b182b8ddd6176826ae894b
+
+title: "whekkees's my first low"
+author_on_site: "whekkees"
+author_local: "whekkees"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme2.exe"
+  name: "crackme2.exe"
+  sha256: "1df748d64705afedbec3d984cf1a6589f6ecd2e2e5235682474f69c24a3881f2"
+  md5: "35a68aff19e3db556d1383a1062c6eda"
+  size_bytes: 19968
+
+status: solved
+solution_summary: "login secret / password bdhrlj (6 octets, XOR 0x55 vs immediates sur pile @ 0x1400012a0)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T00:42:14Z"
