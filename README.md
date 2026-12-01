@@ -466,6 +466,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [hossam-zaid](authors/hossam-zaid/README.md) | Hossam.Zaid | 1 (Crack ID & Password) | 1 / 1 |
 | [theswedishlord](authors/theswedishlord/README.md) | TheSwedishLord | 1 (SirCrackaLot v2) | 1 / 1 |
 | [kendinikaybet](authors/kendinikaybet/README.md) | kendinikaybet | 1 (WhoKnocks ?) | 1 / 1 |
+| [smidge](authors/smidge/README.md) | Smidge | 1 (Smidge's crackme) | 1 / 1 |
 
 ## Mis de côté (PARKED — y revenir)
 
@@ -491,6 +492,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [Smidge's crackme](authors/smidge/6a007506d7ff92e1214c0085/) | Smidge |
 | 2026-12-01 | [Ben_Lolo's DebugMe](authors/ben_lolo/69f50fd517539b5175d12188/) | Ben_Lolo |
 | 2026-12-01 | [ryndrka's Enigma CrackMe v1.0](authors/ryndrka/69e588308afd9d6c48b48962/) | ryndrka |
 | 2026-12-01 | [FTSyxcal's FTSyxcals Basic CrackMe C# Version](authors/ftsyxcal/69e54087643676f8bb961d69/) | FTSyxcal |

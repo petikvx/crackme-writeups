@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a007506d7ff92e1214c0085
+
+urls:
+  page: https://crackmes.one/crackme/6a007506d7ff92e1214c0085
+  download: https://crackmes.one/download/crackme/6a007506d7ff92e1214c0085
+
+title: "Smidge's Smidge&#39;s crackme"
+author_on_site: "Smidge"
+author_local: "smidge"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme.exe"
+  name: "crackme.exe"
+  sha256: "99671e81c735319f6c5afa6816892a37293c8c1f314d63aa516e97e222311260"
+  md5: "1c1b352b20fcae4370f50d9e75bbeb9c"
+  size_bytes: 1070592
+
+status: solved
+solution_summary: "keygen : password = user + gen + reverse(user), gen = 10 car. de la table .data tirés par mt19937(67)+uniform_int(0,53) = XhbIUNFEZj ; petik→petikXhbIUNFEZjkitep"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T05:33:51Z"

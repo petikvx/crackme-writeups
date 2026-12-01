@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a007506d7ff92e1214c0085:
+    sha256: "99671e81c735319f6c5afa6816892a37293c8c1f314d63aa516e97e222311260"
+    path: "authors/smidge/6a007506d7ff92e1214c0085/original/crackme.exe"
+    title: "Smidge's Smidge&#39;s crackme"
+
+by_sha256:
+  99671e81c735319f6c5afa6816892a37293c8c1f314d63aa516e97e222311260:
+    id: 6a007506d7ff92e1214c0085
+    path: "authors/smidge/6a007506d7ff92e1214c0085/original/crackme.exe"
+    page: https://crackmes.one/crackme/6a007506d7ff92e1214c0085
