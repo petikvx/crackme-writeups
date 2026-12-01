@@ -20,6 +20,11 @@ by_id:
     path: "authors/Lacks/6a5158ee71ee08cad748dcc9/original/UltimateBoss.exe"
     title: "Lacks's Ultimate Boss Level"
 
+  6a526f062c3088f968e13447:
+    sha256: "430f24c70305ae53e396d586c9f9b5d5aa7bb41cb504252d86fe086758066b1d"
+    path: "authors/Lacks/6a526f062c3088f968e13447/original/UltimateRealBoss.exe"
+    title: "Lacks's Ultimate Ultimate Boss Crackme"
+
 by_sha256:
   489aaa8d0feaea9aad011be74bfbf2177fd4e7569849beb600ed271ca03940d4:
     id: 6a512980234391ae74f63ae8
@@ -37,3 +42,7 @@ by_sha256:
     id: 6a5158ee71ee08cad748dcc9
     path: "authors/Lacks/6a5158ee71ee08cad748dcc9/original/UltimateBoss.exe"
     page: https://crackmes.one/crackme/6a5158ee71ee08cad748dcc9
+  430f24c70305ae53e396d586c9f9b5d5aa7bb41cb504252d86fe086758066b1d:
+    id: 6a526f062c3088f968e13447
+    path: "authors/Lacks/6a526f062c3088f968e13447/original/UltimateRealBoss.exe"
+    page: https://crackmes.one/crackme/6a526f062c3088f968e13447

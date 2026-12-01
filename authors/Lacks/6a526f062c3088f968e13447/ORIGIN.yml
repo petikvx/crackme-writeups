@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a526f062c3088f968e13447
+
+urls:
+  page: https://crackmes.one/crackme/6a526f062c3088f968e13447
+  download: https://crackmes.one/download/crackme/6a526f062c3088f968e13447
+
+title: "Lacks's Ultimate Ultimate Boss Crackme"
+author_on_site: "Lacks"
+author_local: "Lacks"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/UltimateRealBoss.exe"
+  name: "UltimateRealBoss.exe"
+  sha256: "430f24c70305ae53e396d586c9f9b5d5aa7bb41cb504252d86fe086758066b1d"
+  md5: "a090701d0294ca99842b58857e8b8b96"
+  size_bytes: 30208
+
+status: solved
+solution_summary: "Keygen : nom puis 152 u32 ; a[0]=31*sum(nom), a[i]=((i+0x1337)^a[i-1])+123*i ; petik→16771,21302,16645,… (validé par émulation du validateur, pas de run Wine)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T09:42:19Z"

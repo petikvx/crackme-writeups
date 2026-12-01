@@ -401,7 +401,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [eilay_yosfan](authors/eilay_yosfan/README.md) | Eilay_Yosfan | 1 (3OutOf6) | 1 / 1 |
 | [nullerf](authors/nullerf/README.md) | NullerF | 2 (Easiest + Simple_GUI_crackme) | 2 / 2 |
 | [qpdudusydi](authors/qpdudusydi/README.md) | qpdudusydi | 2 (Very Easy, XOR Easy) | 2 / 2 |
-| [Lacks](authors/Lacks/README.md) | Lacks | 4 (Lacks's Level 1 + Level 2 + Level 3 + Ultimate Boss Level) | 4 / 4 |
+| [Lacks](authors/Lacks/README.md) | Lacks | 5 (Lacks's Level 1 + Level 2 + Level 3 + Ultimate Boss Level + Ultimate Ultimate Boss) | 5 / 5 |
 | [ended](authors/ended/README.md) | ended | 1 (catgirl.crack) | 1 / 1 |
 | [badengineer](authors/badengineer/README.md) | BadEngineer | 4 (First Crackme, BeginnerFriendly, EasiestEver, PlsCrackMe) | 4 / 4 |
 | [sarahmills](authors/sarahmills/README.md) | sarahmills | 1 (Gopher Secrets) | 1 / 1 |
@@ -496,6 +496,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [Lacks's Ultimate Ultimate Boss Crackme](authors/Lacks/6a526f062c3088f968e13447/) | Lacks |
 | 2026-12-01 | [relunsec's JavyFlag](authors/relunsec/6a1ec0cad7ff92e1214c0283/) | relunsec |
 | 2026-12-01 | [LongWiner123's Hard CME 2](authors/longwiner123/6a1e809417539b5175d12423/) | LongWiner123 |
 | 2026-12-01 | [LongWiner123's Hard CME](authors/longwiner123/6a1daa532b3df128c1df5d3f/) | LongWiner123 |
