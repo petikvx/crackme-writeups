@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69f50fd517539b5175d12188:
+    sha256: "1ad23c5e6780abcf4cfe353d77e6af622b8b63b455ac670038e808d1177f4a77"
+    path: "authors/ben_lolo/69f50fd517539b5175d12188/original/DebugMe"
+    title: "Ben_Lolo's DebugMe"
+
+by_sha256:
+  1ad23c5e6780abcf4cfe353d77e6af622b8b63b455ac670038e808d1177f4a77:
+    id: 69f50fd517539b5175d12188
+    path: "authors/ben_lolo/69f50fd517539b5175d12188/original/DebugMe"
+    page: https://crackmes.one/crackme/69f50fd517539b5175d12188

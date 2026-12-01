@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69f50fd517539b5175d12188
+
+urls:
+  page: https://crackmes.one/crackme/69f50fd517539b5175d12188
+  download: https://crackmes.one/download/crackme/69f50fd517539b5175d12188
+
+title: "Ben_Lolo's DebugMe"
+author_on_site: "Ben_Lolo"
+author_local: "ben_lolo"
+
+platform: "Unix/linux etc."
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/DebugMe"
+  name: "DebugMe"
+  sha256: "1ad23c5e6780abcf4cfe353d77e6af622b8b63b455ac670038e808d1177f4a77"
+  md5: "27b77808e2aa49546fa346382a9c97f2"
+  size_bytes: 14552
+
+status: solved
+solution_summary: "argv[1] = TracerPid du process (PID du debugger) ; SIGFPE injecté sous ptrace pour passer stage 1 ; tools/debugme-solve.py --check"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T04:40:09Z"
