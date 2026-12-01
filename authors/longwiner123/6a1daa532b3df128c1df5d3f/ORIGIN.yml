@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a1daa532b3df128c1df5d3f
+
+urls:
+  page: https://crackmes.one/crackme/6a1daa532b3df128c1df5d3f
+  download: https://crackmes.one/download/crackme/6a1daa532b3df128c1df5d3f
+
+title: "LongWiner123's Hard CME"
+author_on_site: "LongWiner123"
+author_local: "longwiner123"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crack.7z"
+  name: "crack.7z"
+  sha256: "19f71953c17aadc490bfd9bd5bf4dfa78104d8b6004399a51144f6b08b6126b3"
+  md5: "76ccdf4dd87cb4028d55d26206505030"
+  size_bytes: 67971
+
+status: solved
+solution_summary: "keygen : petik→92D006EB3EF68BB4 ; serial = f(((L<<48)^(D<<32)^(O<<16)^f(hash(user))) + len*0x12345678), f = S-box AES + ARX"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T07:40:34Z"
