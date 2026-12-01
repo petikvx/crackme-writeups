@@ -401,7 +401,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [eilay_yosfan](authors/eilay_yosfan/README.md) | Eilay_Yosfan | 1 (3OutOf6) | 1 / 1 |
 | [nullerf](authors/nullerf/README.md) | NullerF | 2 (Easiest + Simple_GUI_crackme) | 2 / 2 |
 | [qpdudusydi](authors/qpdudusydi/README.md) | qpdudusydi | 2 (Very Easy, XOR Easy) | 2 / 2 |
-| [Lacks](authors/Lacks/README.md) | Lacks | 5 (Lacks's Level 1 + Level 2 + Level 3 + Ultimate Boss Level + Ultimate Ultimate Boss) | 5 / 5 |
+| [Lacks](authors/Lacks/README.md) | Lacks | 6 (Lacks's Level 1 + Level 2 + Level 3 + Level 8 + Ultimate Boss Level + Ultimate Ultimate Boss) | 6 / 6 |
 | [ended](authors/ended/README.md) | ended | 1 (catgirl.crack) | 1 / 1 |
 | [badengineer](authors/badengineer/README.md) | BadEngineer | 4 (First Crackme, BeginnerFriendly, EasiestEver, PlsCrackMe) | 4 / 4 |
 | [sarahmills](authors/sarahmills/README.md) | sarahmills | 1 (Gopher Secrets) | 1 / 1 |
@@ -497,6 +497,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [Lacks's Level 8](authors/Lacks/6a512af62c3088f968e1341f/) | Lacks |
 | 2026-12-01 | [Zextey's NeuroBoost Pro v1.0](authors/zextey/6a525648a6d88566c06d767e/) | Zextey |
 | 2026-12-01 | [Lacks's Ultimate Ultimate Boss Crackme](authors/Lacks/6a526f062c3088f968e13447/) | Lacks |
 | 2026-12-01 | [relunsec's JavyFlag](authors/relunsec/6a1ec0cad7ff92e1214c0283/) | relunsec |

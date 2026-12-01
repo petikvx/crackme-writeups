@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a512af62c3088f968e1341f
+
+urls:
+  page: https://crackmes.one/crackme/6a512af62c3088f968e1341f
+  download: https://crackmes.one/download/crackme/6a512af62c3088f968e1341f
+
+title: "Lacks's Level 8"
+author_on_site: "Lacks"
+author_local: "Lacks"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/level8.exe"
+  name: "level8.exe"
+  sha256: "47606916018b3c1d72bf6382db6d233e1c56031010d36c3d87b18934bf50cb5d"
+  md5: "9db11bb602d847ff07cbef506f2c33b1"
+  size_bytes: 21504
+
+status: solved
+solution_summary: "Mot de passe `matrix` (6 lettres) : mini-VM 18 instructions load/xor/cmp, chaque char = arg_cmp ^ arg_xor. Pas de nom d'utilisateur."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T10:41:47Z"
