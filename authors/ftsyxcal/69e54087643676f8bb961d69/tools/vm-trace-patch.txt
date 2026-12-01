@@ -1,0 +1,9 @@
+Patch appliqué au runtime SolasVirt décompilé (VMInterpreter.ExecuteCall), juste après
+`object value = DelegateCache.GetOrCreate(importIdx, method)(array);` :
+
+    System.Console.Error.WriteLine("[CALL] "+method.DeclaringType+"::"+method.Name+"("
+      +string.Join(", ", System.Linq.Enumerable.Select(array, a=>a==null?"null":"'"+a+"'"))
+      +") -> "+(value==null?"null":"'"+value+"'"));
+
+Corrections de compilation : retirer RefSafetyRules de AssemblyInfo.cs ; `_handlers[(int)val]` ligne ~1436 ;
+csproj : <Reference><HintPath> vers SolasVirt.Core / SolasC.Runtime / SolasC.Compiler (autres ressources embarquées).

@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69e588308afd9d6c48b48962
+
+urls:
+  page: https://crackmes.one/crackme/69e588308afd9d6c48b48962
+  download: https://crackmes.one/download/crackme/69e588308afd9d6c48b48962
+
+title: "ryndrka's Enigma CrackMe v1.0"
+author_on_site: "ryndrka"
+author_local: "ryndrka"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/enigma_crackme.zip"
+  name: "enigma_crackme.zip"
+  sha256: "231aef200c967549339f059aa1ed6c19e84bbd5512df0a76b5a9356ff8537571"
+  md5: "52bec2899efa4d562ac606ccbb27d35e"
+  size_bytes: 408246
+
+status: solved
+solution_summary: "Keygen : h=FNV-1a(name)+xorshift16 ; w0=mix(h), w1=mix(h^a5a5a5a5), w2=mix(h^w0) (16 bits), w3=w0^w1^w2 ; petik→0736-44CF-E8EB-AB12"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T03:37:43Z"

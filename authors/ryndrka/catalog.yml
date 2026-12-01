@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69e588308afd9d6c48b48962:
+    sha256: "231aef200c967549339f059aa1ed6c19e84bbd5512df0a76b5a9356ff8537571"
+    path: "authors/ryndrka/69e588308afd9d6c48b48962/original/enigma_crackme.zip"
+    title: "ryndrka's Enigma CrackMe v1.0"
+
+by_sha256:
+  231aef200c967549339f059aa1ed6c19e84bbd5512df0a76b5a9356ff8537571:
+    id: 69e588308afd9d6c48b48962
+    path: "authors/ryndrka/69e588308afd9d6c48b48962/original/enigma_crackme.zip"
+    page: https://crackmes.one/crackme/69e588308afd9d6c48b48962

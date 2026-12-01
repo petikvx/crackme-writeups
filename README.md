@@ -350,6 +350,8 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [zerglzero](authors/zerglzero/README.md) | ZerglZero | 1 (The First iOS Crackme) | 1 / 1 |
 | [hekliet](authors/hekliet/README.md) | hekliet | 1 (hekliet keygenme #1) | 1 / 1 |
 | [awaplay](authors/awaplay/README.md) | awaplay | 1 (OBSCURA) | 1 / 1 |
+| [ryndrka](authors/ryndrka/README.md) | ryndrka | 1 (Enigma CrackMe v1.0) | 1 / 1 |
+| [ftsyxcal](authors/ftsyxcal/README.md) | FTSyxcal | 1 (FTSyxcals Basic CrackMe C# Version) | 1 / 1 |
 | [codergithub](authors/codergithub/README.md) | codergithub | 1 (VBO) | 1 / 1 |
 | [sally1337](authors/sally1337/README.md) | sally1337 | 1 (Nexus! Lite) | 1 / 1 |
 | [prolokmn2](authors/prolokmn2/README.md) | prolokmn2 | 3 (Figger V2, Figger, FiggerC) | 3 / 3 |
@@ -488,6 +490,8 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [ryndrka's Enigma CrackMe v1.0](authors/ryndrka/69e588308afd9d6c48b48962/) | ryndrka |
+| 2026-12-01 | [FTSyxcal's FTSyxcals Basic CrackMe C# Version](authors/ftsyxcal/69e54087643676f8bb961d69/) | FTSyxcal |
 | 2026-12-01 | [ZerglZero's The First iOS Crackme](authors/zerglzero/69bca57849fa49a2a2602210/) | ZerglZero |
 | 2026-12-01 | [CodeBrewBeans's The Barista's Secret](authors/codebrewbeans/69b878e2ddd6176826ae8a22/) | CodeBrewBeans |
 | 2026-12-01 | [hekliet's hekliet keygenme #1](authors/hekliet/69b854d8f2d49d8512f64a7c/) | hekliet |

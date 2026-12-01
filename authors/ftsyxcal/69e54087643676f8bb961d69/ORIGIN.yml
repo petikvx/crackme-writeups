@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69e54087643676f8bb961d69
+
+urls:
+  page: https://crackmes.one/crackme/69e54087643676f8bb961d69
+  download: https://crackmes.one/download/crackme/69e54087643676f8bb961d69
+
+title: "FTSyxcal's FTSyxcals Basic CrackMe C# Version"
+author_on_site: "FTSyxcal"
+author_local: "ftsyxcal"
+
+platform: "Windows"
+arch: "x86"
+language: "C# (.NET 8, protégé par VM SolasVirt)"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/FTSyxcals_Basic_CrackMe_C_Version.zip"
+  name: "FTSyxcals_Basic_CrackMe_C_Version.zip"
+  sha256: "7e7c0010914111085e00578b5f4f3b0553e41e32e7b0d4abb431eb7f0d59c1c0"
+  md5: "00cef9a2cf6574a602ef8122d1700272"
+  size_bytes: 8293127
+
+status: solved
+solution_summary: "credentials fixes (pas de keygen) : user 'FTSyxcals basic crack meeee' / serial ZnRzeXhjYWxzYmFzaWNjcmFja21 ; petik refusé (String.Equals Ordinal sur littéraux dans la VM)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T03:35:04Z"

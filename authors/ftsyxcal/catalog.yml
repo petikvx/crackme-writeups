@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69e54087643676f8bb961d69:
+    sha256: "7e7c0010914111085e00578b5f4f3b0553e41e32e7b0d4abb431eb7f0d59c1c0"
+    path: "authors/ftsyxcal/69e54087643676f8bb961d69/original/FTSyxcals_Basic_CrackMe_C_Version.zip"
+    title: "FTSyxcal's FTSyxcals Basic CrackMe C# Version"
+
+by_sha256:
+  7e7c0010914111085e00578b5f4f3b0553e41e32e7b0d4abb431eb7f0d59c1c0:
+    id: 69e54087643676f8bb961d69
+    path: "authors/ftsyxcal/69e54087643676f8bb961d69/original/FTSyxcals_Basic_CrackMe_C_Version.zip"
+    page: https://crackmes.one/crackme/69e54087643676f8bb961d69
