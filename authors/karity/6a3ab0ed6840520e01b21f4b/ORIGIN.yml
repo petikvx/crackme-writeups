@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a3ab0ed6840520e01b21f4b
+
+urls:
+  page: https://crackmes.one/crackme/6a3ab0ed6840520e01b21f4b
+  download: https://crackmes.one/download/crackme/6a3ab0ed6840520e01b21f4b
+
+title: "karity's karity"
+author_on_site: "karity"
+author_local: "karity"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C (MinGW)"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/karity-crackme-F.exe"
+  name: "karity-crackme-F.exe"
+  sha256: "362c21c8c37086d2590491abb12d3f2846a9252c5514147efa36aeac333c5440"
+  md5: "b7080e2bd03194ed92788d6ffffde81a"
+  size_bytes: 92672
+
+status: solved
+solution_summary: "KARITY{1nv3rt_th3_n0rm_fl0w!!} : 5 rounds de mini-réseau (30x30 puis 15x15+ReLU+résiduel, mod 256) inversés + système linéaire mod 256"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T13:40:03Z"

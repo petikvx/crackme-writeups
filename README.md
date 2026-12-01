@@ -139,7 +139,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [lambogames](authors/lambogames/README.md) | Lambogames | 1 (Hide and C#) | 1 / 1 |
 | [corpcons](authors/corpcons/README.md) | CorpCons | 1 (EasyVM) | 1 / 1 |
 | [openwiredsource](authors/openwiredsource/README.md) | OpenWiredSource | 1 (The Wired) | 1 / 1 |
-| [karity](authors/karity/README.md) | karity | 1 (karity's karity) | 1 / 1 |
+| [karity](authors/karity/README.md) | karity | 4 (karity's karity ×4 : E, I, A, F) | 4 / 4 |
 | [pavler](authors/pavler/README.md) | pavler | 1 (pavler6) | 1 / 1 |
 | [deluks](authors/deluks/README.md) | DeLuks | 1 (Chamber of Reflections) | 1 / 1 |
 | [biglsim04](authors/biglsim04/README.md) | Biglsim04 | 1 (puzzle) | 1 / 1 |
@@ -500,6 +500,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [karity's karity (F)](authors/karity/6a3ab0ed6840520e01b21f4b/) | karity |
 | 2026-12-01 | [Desync's C# .NET Extended Obfuscation & Protection](authors/desync/6a2c24c78a86e4c2c552541a/) | Desync |
 | 2026-12-01 | [khanfuze's CM1_AntiDisassemblyDemo](authors/khanfuze/6a26fb1be13aafcf3f84fa9a/) | khanfuze |
 | 2026-12-01 | [deo's Low cortisol crack me](authors/deo/6a2546b9cfb8af60da6bf9ee/) | deo |
