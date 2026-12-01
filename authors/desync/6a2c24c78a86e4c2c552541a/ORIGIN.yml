@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a2c24c78a86e4c2c552541a
+
+urls:
+  page: https://crackmes.one/crackme/6a2c24c78a86e4c2c552541a
+  download: https://crackmes.one/download/crackme/6a2c24c78a86e4c2c552541a
+
+title: "Desync's C# .NET Extended Obfuscation &amp;amp; Protection"
+author_on_site: "Desync"
+author_local: "desync"
+
+platform: "Windows"
+arch: "x86"
+language: "C# .NET (WinForms, protégé)"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/CrackMes_protected.exe"
+  name: "CrackMes_protected.exe"
+  sha256: "f6469b1c98d98e41aa027fb7370935131583f4fed961bfbccae27302802b476c"
+  md5: "9e5235b6f21c2f204542f4b6f294a2b7"
+  size_bytes: 141972
+
+status: solved
+solution_summary: "Loader NSH3 (5 couches crypto + IL wipé) déballé statiquement en Python ; WinForms interne compare le textbox à `crackedatfortnite` (mot de passe fixe, pas de user)."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T12:38:02Z"
