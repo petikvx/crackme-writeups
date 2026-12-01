@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a525648a6d88566c06d767e
+
+urls:
+  page: https://crackmes.one/crackme/6a525648a6d88566c06d767e
+  download: https://crackmes.one/download/crackme/6a525648a6d88566c06d767e
+
+title: "Zextey's NeuroBoost Pro v1.0"
+author_on_site: "Zextey"
+author_local: "zextey"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/NeuroBoost.exe"
+  name: "NeuroBoost.exe"
+  sha256: "2f3a6255bb9edbb955f5a7c502f31a8d450606ff3c954df94da316e812c24cd7"
+  md5: "894856267021ba0f0d6f1a64a44583cb"
+  size_bytes: 168448
+
+status: solved
+solution_summary: "Clé PRO GOLD-CORE-BST4-99 (insensible à la casse) : base64(ASCII(upper(clé))) == R09MRC1DT1JFLUJTVDQtOTk= ; pas de nom d'utilisateur"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T09:44:16Z"

@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a525648a6d88566c06d767e:
+    sha256: "2f3a6255bb9edbb955f5a7c502f31a8d450606ff3c954df94da316e812c24cd7"
+    path: "authors/zextey/6a525648a6d88566c06d767e/original/NeuroBoost.exe"
+    title: "Zextey's NeuroBoost Pro v1.0"
+
+by_sha256:
+  2f3a6255bb9edbb955f5a7c502f31a8d450606ff3c954df94da316e812c24cd7:
+    id: 6a525648a6d88566c06d767e
+    path: "authors/zextey/6a525648a6d88566c06d767e/original/NeuroBoost.exe"
+    page: https://crackmes.one/crackme/6a525648a6d88566c06d767e

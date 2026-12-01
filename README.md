@@ -471,6 +471,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [theswedishlord](authors/theswedishlord/README.md) | TheSwedishLord | 1 (SirCrackaLot v2) | 1 / 1 |
 | [kendinikaybet](authors/kendinikaybet/README.md) | kendinikaybet | 1 (WhoKnocks ?) | 1 / 1 |
 | [smidge](authors/smidge/README.md) | Smidge | 1 (Smidge's crackme) | 1 / 1 |
+| [zextey](authors/zextey/README.md) | Zextey | 1 (NeuroBoost Pro v1.0) | 1 / 1 |
 
 ## Mis de côté (PARKED — y revenir)
 
@@ -496,6 +497,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [Zextey's NeuroBoost Pro v1.0](authors/zextey/6a525648a6d88566c06d767e/) | Zextey |
 | 2026-12-01 | [Lacks's Ultimate Ultimate Boss Crackme](authors/Lacks/6a526f062c3088f968e13447/) | Lacks |
 | 2026-12-01 | [relunsec's JavyFlag](authors/relunsec/6a1ec0cad7ff92e1214c0283/) | relunsec |
 | 2026-12-01 | [LongWiner123's Hard CME 2](authors/longwiner123/6a1e809417539b5175d12423/) | LongWiner123 |

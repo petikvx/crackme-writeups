@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>test_app_for_obf</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>11.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="-PrivateImplementationDetails-Hostbyh" />
+    <None Remove="Descriptorcjw.Bridgenlk" />
+    <EmbeddedResource Include="-PrivateImplementationDetails-Hostbyh" LogicalName="&lt;PrivateImplementationDetails&gt;Hostbyh" />
+    <EmbeddedResource Include="Descriptorcjw.Bridgenlk" LogicalName="Descriptorcjw.Bridgenlk" />
+  </ItemGroup>
+  <ItemGroup />
+</Project>
