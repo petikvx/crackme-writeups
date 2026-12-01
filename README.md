@@ -473,6 +473,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [kendinikaybet](authors/kendinikaybet/README.md) | kendinikaybet | 1 (WhoKnocks ?) | 1 / 1 |
 | [smidge](authors/smidge/README.md) | Smidge | 1 (Smidge's crackme) | 1 / 1 |
 | [zextey](authors/zextey/README.md) | Zextey | 1 (NeuroBoost Pro v1.0) | 1 / 1 |
+| [khanfuze](authors/khanfuze/README.md) | khanfuze | 1 (CM1_AntiDisassemblyDemo) | 1 / 1 |
 
 ## Mis de côté (PARKED — y revenir)
 
@@ -498,6 +499,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [khanfuze's CM1_AntiDisassemblyDemo](authors/khanfuze/6a26fb1be13aafcf3f84fa9a/) | khanfuze |
 | 2026-12-01 | [deo's Low cortisol crack me](authors/deo/6a2546b9cfb8af60da6bf9ee/) | deo |
 | 2026-12-01 | [Lacks's Level 9](authors/Lacks/6a512b0ba6d88566c06d765f/) | Lacks |
 | 2026-12-01 | [Lacks's Level 8](authors/Lacks/6a512af62c3088f968e1341f/) | Lacks |

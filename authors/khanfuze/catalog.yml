@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a26fb1be13aafcf3f84fa9a:
+    sha256: "333d6ae261b2f96ffd48036a4e828091a32d4e1c6b5f43ceee0e693707a5ed5d"
+    path: "authors/khanfuze/6a26fb1be13aafcf3f84fa9a/original/CM1_AntiDisassembly.exe"
+    title: "khanfuze's CM1_AntiDisassemblyDemo"
+
+by_sha256:
+  333d6ae261b2f96ffd48036a4e828091a32d4e1c6b5f43ceee0e693707a5ed5d:
+    id: 6a26fb1be13aafcf3f84fa9a
+    path: "authors/khanfuze/6a26fb1be13aafcf3f84fa9a/original/CM1_AntiDisassembly.exe"
+    page: https://crackmes.one/crackme/6a26fb1be13aafcf3f84fa9a

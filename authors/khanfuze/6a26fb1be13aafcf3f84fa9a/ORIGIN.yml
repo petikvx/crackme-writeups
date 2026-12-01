@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a26fb1be13aafcf3f84fa9a
+
+urls:
+  page: https://crackmes.one/crackme/6a26fb1be13aafcf3f84fa9a
+  download: https://crackmes.one/download/crackme/6a26fb1be13aafcf3f84fa9a
+
+title: "khanfuze's CM1_AntiDisassemblyDemo"
+author_on_site: "khanfuze"
+author_local: "khanfuze"
+
+platform: "Windows"
+arch: "x86"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/CM1_AntiDisassembly.exe"
+  name: "CM1_AntiDisassembly.exe"
+  sha256: "333d6ae261b2f96ffd48036a4e828091a32d4e1c6b5f43ceee0e693707a5ed5d"
+  md5: "5b1308ad649267f2f28d3ce5db6fa0e1"
+  size_bytes: 140800
+
+status: solved
+solution_summary: "Mot de passe fixe Ant1D3buggerAndAnt1D1sass3mblerD3mo (35 car., tableau de dwords dont certains calculés par pow(); check atteint via div/0 + SEH + push/ret). Pas de user."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T11:36:18Z"
