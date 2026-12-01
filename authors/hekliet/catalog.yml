@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69b854d8f2d49d8512f64a7c:
+    sha256: "64d0f5395d97db9347aa0b132f179f607ac02d36f6907f20ba61732ccd19d8ed"
+    path: "authors/hekliet/69b854d8f2d49d8512f64a7c/original/hkl-kgm1.zip"
+    title: "hekliet's hekliet keygenme #1"
+
+by_sha256:
+  64d0f5395d97db9347aa0b132f179f607ac02d36f6907f20ba61732ccd19d8ed:
+    id: 69b854d8f2d49d8512f64a7c
+    path: "authors/hekliet/69b854d8f2d49d8512f64a7c/original/hkl-kgm1.zip"
+    page: https://crackmes.one/crackme/69b854d8f2d49d8512f64a7c

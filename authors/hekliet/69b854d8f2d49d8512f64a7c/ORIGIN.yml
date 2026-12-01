@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69b854d8f2d49d8512f64a7c
+
+urls:
+  page: https://crackmes.one/crackme/69b854d8f2d49d8512f64a7c
+  download: https://crackmes.one/download/crackme/69b854d8f2d49d8512f64a7c
+
+title: "hekliet's hekliet keygenme #1"
+author_on_site: "hekliet"
+author_local: "hekliet"
+
+platform: "Linux ELF64 + Windows PE64 (ZIP)"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/hkl-kgm1.zip"
+  name: "hkl-kgm1.zip"
+  sha256: "64d0f5395d97db9347aa0b132f179f607ac02d36f6907f20ba61732ccd19d8ed"
+  md5: "a3b09eef3a89ca189a99b4ace950af15"
+  size_bytes: 133887
+
+status: solved
+solution_summary: "keygen : a,b depuis XOR moitiés du nom ; clé = bits double des racines de x^2+a x+b (tools/keygen.py)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T01:40:15Z"

@@ -346,6 +346,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [acidbyte](authors/acidbyte/README.md) | AcidByte | 1 (Acid's First Crackme) | 1 / 1 |
 | [softwarebreaker](authors/softwarebreaker/README.md) | SoftwareBreaker | 1 (SoftwareBreaker's License Checker) | 1 / 1 |
 | [genass3](authors/genass3/README.md) | genass3 | 1 (Continental) | 1 / 1 |
+| [hekliet](authors/hekliet/README.md) | hekliet | 1 (hekliet keygenme #1) | 1 / 1 |
 | [awaplay](authors/awaplay/README.md) | awaplay | 1 (OBSCURA) | 1 / 1 |
 | [codergithub](authors/codergithub/README.md) | codergithub | 1 (VBO) | 1 / 1 |
 | [sally1337](authors/sally1337/README.md) | sally1337 | 1 (Nexus! Lite) | 1 / 1 |
@@ -485,6 +486,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [hekliet's hekliet keygenme #1](authors/hekliet/69b854d8f2d49d8512f64a7c/) | hekliet |
 | 2026-12-01 | [whekkees's crack me by whekees](authors/whekkees/69b46e26ddd6176826ae8993/) | whekkees |
 | 2026-12-01 | [whekkees's my first low](authors/whekkees/69b182b8ddd6176826ae894b/) | whekkees |
 | 2026-12-01 | [Moonlight's Nebula](authors/moonlight/69b02a0a0f5b9757a6a5f7ea/) | Moonlight |
