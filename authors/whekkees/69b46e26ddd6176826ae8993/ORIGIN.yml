@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69b46e26ddd6176826ae8993
+
+urls:
+  page: https://crackmes.one/crackme/69b46e26ddd6176826ae8993
+  download: https://crackmes.one/download/crackme/69b46e26ddd6176826ae8993
+
+title: "whekkees's crack me by whekees"
+author_on_site: "whekkees"
+author_local: "whekkees"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme5.exe"
+  name: "crackme5.exe"
+  sha256: "cfebda4d9e118a2788cb8aa823c0dc18b5a0774ef10c578d75be8d29de6901ed"
+  md5: "328587bed0372436ee513be32a19dd2b"
+  size_bytes: 20992
+
+status: solved
+solution_summary: "serial SANC-CRAC-KME1 : blob 14 octets @ 0x140001514 déchiffré par chaîne XOR 0x55 ; AAAA-BBBB-CCCC / 1111-2222-3333 = leurres (test 0xdeadbeef jamais vrai)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T01:40:13Z"

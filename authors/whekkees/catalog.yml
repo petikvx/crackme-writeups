@@ -25,6 +25,11 @@ by_id:
     path: "authors/whekkees/69b182b8ddd6176826ae894b/original/crackme2.exe"
     title: "whekkees's my first low"
 
+  69b46e26ddd6176826ae8993:
+    sha256: "cfebda4d9e118a2788cb8aa823c0dc18b5a0774ef10c578d75be8d29de6901ed"
+    path: "authors/whekkees/69b46e26ddd6176826ae8993/original/crackme5.exe"
+    title: "whekkees's crack me by whekees"
+
 by_sha256:
   f5c035dcf70db04111097c92f90b94f70bb2eebf79f1cfcf119b019bfc6bfb17:
     id: 69b18083ddd6176826ae8947
@@ -46,3 +51,7 @@ by_sha256:
     id: 69b182b8ddd6176826ae894b
     path: "authors/whekkees/69b182b8ddd6176826ae894b/original/crackme2.exe"
     page: https://crackmes.one/crackme/69b182b8ddd6176826ae894b
+  cfebda4d9e118a2788cb8aa823c0dc18b5a0774ef10c578d75be8d29de6901ed:
+    id: 69b46e26ddd6176826ae8993
+    path: "authors/whekkees/69b46e26ddd6176826ae8993/original/crackme5.exe"
+    page: https://crackmes.one/crackme/69b46e26ddd6176826ae8993
