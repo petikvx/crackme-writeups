@@ -402,6 +402,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [nullerf](authors/nullerf/README.md) | NullerF | 2 (Easiest + Simple_GUI_crackme) | 2 / 2 |
 | [qpdudusydi](authors/qpdudusydi/README.md) | qpdudusydi | 2 (Very Easy, XOR Easy) | 2 / 2 |
 | [Lacks](authors/Lacks/README.md) | Lacks | 7 (Lacks's Level 1 + Level 2 + Level 3 + Level 8 + Level 9 + Ultimate Boss Level + Ultimate Ultimate Boss) | 7 / 7 |
+| [deo](authors/deo/README.md) | deo | 2 (DEOBF ME + Low cortisol crack me) | 2 / 2 |
 | [ended](authors/ended/README.md) | ended | 1 (catgirl.crack) | 1 / 1 |
 | [badengineer](authors/badengineer/README.md) | BadEngineer | 4 (First Crackme, BeginnerFriendly, EasiestEver, PlsCrackMe) | 4 / 4 |
 | [sarahmills](authors/sarahmills/README.md) | sarahmills | 1 (Gopher Secrets) | 1 / 1 |
@@ -497,6 +498,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [deo's Low cortisol crack me](authors/deo/6a2546b9cfb8af60da6bf9ee/) | deo |
 | 2026-12-01 | [Lacks's Level 9](authors/Lacks/6a512b0ba6d88566c06d765f/) | Lacks |
 | 2026-12-01 | [Lacks's Level 8](authors/Lacks/6a512af62c3088f968e1341f/) | Lacks |
 | 2026-12-01 | [Zextey's NeuroBoost Pro v1.0](authors/zextey/6a525648a6d88566c06d767e/) | Zextey |

@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a2546b9cfb8af60da6bf9ee
+
+urls:
+  page: https://crackmes.one/crackme/6a2546b9cfb8af60da6bf9ee
+  download: https://crackmes.one/download/crackme/6a2546b9cfb8af60da6bf9ee
+
+title: "deo's Low cortisol crack me"
+author_on_site: "deo"
+author_local: "deo"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme5.exe"
+  name: "crackme5.exe"
+  sha256: "11eddafe4da31d0420c9f4ce1f93291beab498fe12bd16c1a4fe7d149456baba"
+  md5: "86a74e43df8c8207e1548df2fdf2131e"
+  size_bytes: 16896
+
+status: solved
+solution_summary: "Pas de keygen, valeurs fixes : user qP9xLz / PIN 7184 / serial m4X9-88wQ-1cZ5 (petik refusé). .data = shellcode : RC4 (clé centralCEE_33x000333) → mini-VM 16 ops ; prédicat bijectif inversé (tools/deo-cortisol-solve.py). Message FLAG{8f2d5e9b_4a1c_7d3f}"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T11:33:36Z"

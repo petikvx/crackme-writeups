@@ -5,8 +5,17 @@ by_id:
     path: "authors/deo/6af9c31f2c7537120cbe8b07/original/download.bin"
     title: "deo's DEOBF ME"
 
+  6a2546b9cfb8af60da6bf9ee:
+    sha256: "11eddafe4da31d0420c9f4ce1f93291beab498fe12bd16c1a4fe7d149456baba"
+    path: "authors/deo/6a2546b9cfb8af60da6bf9ee/original/crackme5.exe"
+    title: "deo's Low cortisol crack me"
+
 by_sha256:
   d0638eda36d4ff8a7d266037936d7328265644561c128195d219c922ab33b6ef:
     id: 6af9c31f2c7537120cbe8b07
     path: "authors/deo/6af9c31f2c7537120cbe8b07/original/download.bin"
     page: https://crackmes.one/crackme/6af9c31f2c7537120cbe8b07
+  11eddafe4da31d0420c9f4ce1f93291beab498fe12bd16c1a4fe7d149456baba:
+    id: 6a2546b9cfb8af60da6bf9ee
+    path: "authors/deo/6a2546b9cfb8af60da6bf9ee/original/crackme5.exe"
+    page: https://crackmes.one/crackme/6a2546b9cfb8af60da6bf9ee
