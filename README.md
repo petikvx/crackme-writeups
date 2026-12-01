@@ -350,6 +350,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [zerglzero](authors/zerglzero/README.md) | ZerglZero | 1 (The First iOS Crackme) | 1 / 1 |
 | [hekliet](authors/hekliet/README.md) | hekliet | 1 (hekliet keygenme #1) | 1 / 1 |
 | [awaplay](authors/awaplay/README.md) | awaplay | 1 (OBSCURA) | 1 / 1 |
+| [adminx](authors/adminx/README.md) | AdminX | 1 (NeuroVault) | 1 / 1 |
 | [ben_lolo](authors/ben_lolo/README.md) | Ben_Lolo | 1 (DebugMe) | 1 / 1 |
 | [ryndrka](authors/ryndrka/README.md) | ryndrka | 1 (Enigma CrackMe v1.0) | 1 / 1 |
 | [ftsyxcal](authors/ftsyxcal/README.md) | FTSyxcal | 1 (FTSyxcals Basic CrackMe C# Version) | 1 / 1 |
@@ -492,6 +493,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [AdminX's NeuroVault](authors/adminx/6a0368f48fab7bbca2730160/) | AdminX |
 | 2026-12-01 | [Smidge's crackme](authors/smidge/6a007506d7ff92e1214c0085/) | Smidge |
 | 2026-12-01 | [Ben_Lolo's DebugMe](authors/ben_lolo/69f50fd517539b5175d12188/) | Ben_Lolo |
 | 2026-12-01 | [ryndrka's Enigma CrackMe v1.0](authors/ryndrka/69e588308afd9d6c48b48962/) | ryndrka |
