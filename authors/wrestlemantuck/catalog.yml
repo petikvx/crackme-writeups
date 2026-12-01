@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a0d4b013fba64e45dceab0d:
+    sha256: "ce669c6b3b478f2177ce0469ad50ba9b30614ba328ad058583520868ea5a5250"
+    path: "authors/wrestlemantuck/6a0d4b013fba64e45dceab0d/original/wrestlecrackme.zip"
+    title: "wrestlemantuck's Medium Crackme"
+
+by_sha256:
+  ce669c6b3b478f2177ce0469ad50ba9b30614ba328ad058583520868ea5a5250:
+    id: 6a0d4b013fba64e45dceab0d
+    path: "authors/wrestlemantuck/6a0d4b013fba64e45dceab0d/original/wrestlecrackme.zip"
+    page: https://crackmes.one/crackme/6a0d4b013fba64e45dceab0d

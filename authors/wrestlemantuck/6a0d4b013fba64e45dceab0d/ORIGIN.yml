@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a0d4b013fba64e45dceab0d
+
+urls:
+  page: https://crackmes.one/crackme/6a0d4b013fba64e45dceab0d
+  download: https://crackmes.one/download/crackme/6a0d4b013fba64e45dceab0d
+
+title: "wrestlemantuck's Medium Crackme"
+author_on_site: "wrestlemantuck"
+author_local: "wrestlemantuck"
+
+platform: "Windows PE64 apphost + .NET (net10.0) DLL"
+arch: ""
+language: "C# (.NET)"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/wrestlecrackme.zip"
+  name: "wrestlecrackme.zip"
+  sha256: "ce669c6b3b478f2177ce0469ad50ba9b30614ba328ad058583520868ea5a5250"
+  md5: "32317f9e32575e25ea1ca3f837c03bfa"
+  size_bytes: 76649
+
+status: solved
+solution_summary: "keygen : serial = SHA256(user[i] ^ (0x5A+i))[:8] en hex MAJ (user >= 4 car.) ; petik -> 59D64045A4873356"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T07:38:07Z"
