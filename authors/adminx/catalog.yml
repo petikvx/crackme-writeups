@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a0368f48fab7bbca2730160:
+    sha256: "55b066d9d5618b680e351a9ebf58f677308b17985037650f735a7d19ff66b28f"
+    path: "authors/adminx/6a0368f48fab7bbca2730160/original/nv.zip"
+    title: "AdminX's NeuroVault"
+
+by_sha256:
+  55b066d9d5618b680e351a9ebf58f677308b17985037650f735a7d19ff66b28f:
+    id: 6a0368f48fab7bbca2730160
+    path: "authors/adminx/6a0368f48fab7bbca2730160/original/nv.zip"
+    page: https://crackmes.one/crackme/6a0368f48fab7bbca2730160
