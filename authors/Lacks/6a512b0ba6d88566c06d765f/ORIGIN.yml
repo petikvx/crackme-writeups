@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a512b0ba6d88566c06d765f
+
+urls:
+  page: https://crackmes.one/crackme/6a512b0ba6d88566c06d765f
+  download: https://crackmes.one/download/crackme/6a512b0ba6d88566c06d765f
+
+title: "Lacks's Level 9"
+author_on_site: "Lacks"
+author_local: "Lacks"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/level9.exe"
+  name: "level9.exe"
+  sha256: "cde4b2e87bf06a4001f730cfd4243b1c659ad82e15024a19f8cd5033a7ee25d8"
+  md5: "6aa31f70b8eb3f98c15a87e2fae5d07b"
+  size_bytes: 20480
+
+status: solved
+solution_summary: "Mot de passe `lrys'ume` (8 car.) : a,b = u32 LE ; s=a+b, d=b^s, c=(d+0x1337)^s ; c==0x656d4278 et d+c==0x22f8d52c, inversion directe. Pas de nom d'utilisateur."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T10:43:40Z"
