@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69b878e2ddd6176826ae8a22
+
+urls:
+  page: https://crackmes.one/crackme/69b878e2ddd6176826ae8a22
+  download: https://crackmes.one/download/crackme/69b878e2ddd6176826ae8a22
+
+title: "CodeBrewBeans's The Barista&#39;s Secret"
+author_on_site: "CodeBrewBeans"
+author_local: "codebrewbeans"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/cb_baristas_secret_x64.exe"
+  name: "cb_baristas_secret_x64.exe"
+  sha256: "535513fb15d79c00d4076c19ac28e24bb21d57ec446a050db24e4ea1c2057cb4"
+  md5: "071b3f15932c49607acf27a2a760c092"
+  size_bytes: 82274
+
+status: solved
+solution_summary: "Clé BREW-AAAAAAAA-BBBBBBBB-CCCCCCCC : B=A^0xc0ffee42, C=0xcafebabe^'espr'^'esso'^'arab', brew_hash(A||B)&0xfffff==0xdecaf (brute-force A). Ex. BREW-001454BF-C0EBBAFD-B59CC8DF (pas de username)."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T02:36:07Z"

@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69bca57849fa49a2a2602210:
+    sha256: "06c5427680d52e79f26b47d1a63de737adb5f3691e49964182aa646490d3987a"
+    path: "authors/zerglzero/69bca57849fa49a2a2602210/original/iOSCrackme.ipa"
+    title: "ZerglZero's The First iOS Crackme"
+
+by_sha256:
+  06c5427680d52e79f26b47d1a63de737adb5f3691e49964182aa646490d3987a:
+    id: 69bca57849fa49a2a2602210
+    path: "authors/zerglzero/69bca57849fa49a2a2602210/original/iOSCrackme.ipa"
+    page: https://crackmes.one/crackme/69bca57849fa49a2a2602210

@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69bca57849fa49a2a2602210
+
+urls:
+  page: https://crackmes.one/crackme/69bca57849fa49a2a2602210
+  download: https://crackmes.one/download/crackme/69bca57849fa49a2a2602210
+
+title: "ZerglZero's The First iOS Crackme"
+author_on_site: "ZerglZero"
+author_local: "zerglzero"
+
+platform: "iOS"
+arch: "arm64"
+language: "Objective-C"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/iOSCrackme.ipa"
+  name: "iOSCrackme.ipa"
+  sha256: "06c5427680d52e79f26b47d1a63de737adb5f3691e49964182aa646490d3987a"
+  md5: "afa6f92764663ed865f0de971ac80115"
+  size_bytes: 37712
+
+status: solved
+solution_summary: "Clé constante CM-7F3A-X9Z2-K4Q8 : 5 stages (len 17, CM-/tirets/alnum, somme indices pairs 0x242, XOR blob avec 0xac+i, FNV-1a modifié 0x7db85890). Pas de user."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T02:37:24Z"
