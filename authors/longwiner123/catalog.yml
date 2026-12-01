@@ -5,8 +5,17 @@ by_id:
     path: "authors/longwiner123/6a1daa532b3df128c1df5d3f/original/crack.7z"
     title: "LongWiner123's Hard CME"
 
+  6a1e809417539b5175d12423:
+    sha256: "b8e169b56a21712dd569a6d014f03022e17c33f899e417e900feb11c7d17649f"
+    path: "authors/longwiner123/6a1e809417539b5175d12423/original/crackme.7z"
+    title: "LongWiner123's Hard CME 2"
+
 by_sha256:
   19f71953c17aadc490bfd9bd5bf4dfa78104d8b6004399a51144f6b08b6126b3:
     id: 6a1daa532b3df128c1df5d3f
     path: "authors/longwiner123/6a1daa532b3df128c1df5d3f/original/crack.7z"
     page: https://crackmes.one/crackme/6a1daa532b3df128c1df5d3f
+  b8e169b56a21712dd569a6d014f03022e17c33f899e417e900feb11c7d17649f:
+    id: 6a1e809417539b5175d12423
+    path: "authors/longwiner123/6a1e809417539b5175d12423/original/crackme.7z"
+    page: https://crackmes.one/crackme/6a1e809417539b5175d12423

@@ -148,7 +148,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [monsignor](authors/monsignor/README.md) | Monsignor | 1 (Monsignor's Monsignors Crackme) | 1 / 1 |
 | [tdaron](authors/tdaron/README.md) | tdaron | 1 (Use your brain) | 1 / 1 |
 | [pipedown](authors/pipedown/README.md) | pipedown | 1 (I need to be honest) | 1 / 1 |
-| [longwiner123](authors/longwiner123/README.md) | LongWiner123 | 1 (Hard CME) | 1 / 1 |
+| [longwiner123](authors/longwiner123/README.md) | LongWiner123 | 2 (Hard CME, Hard CME 2) | 2 / 2 |
 | [wrestlemantuck](authors/wrestlemantuck/README.md) | wrestlemantuck | 1 (Medium Crackme) | 1 / 1 |
 | [jeffli6789](authors/jeffli6789/README.md) | jeffli6789 | 7 (wallpaper + x86 + Maze + Orbit Fold + Date of Birth + bubbly + FLRSCRNSVR) | 7 / 7 |
 | [cr-ck_god001](authors/cr-ck_god001/README.md) | Cr@ck_God001 | 1 (Crackme GUI) | 1 / 1 |
@@ -495,6 +495,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [LongWiner123's Hard CME 2](authors/longwiner123/6a1e809417539b5175d12423/) | LongWiner123 |
 | 2026-12-01 | [LongWiner123's Hard CME](authors/longwiner123/6a1daa532b3df128c1df5d3f/) | LongWiner123 |
 | 2026-12-01 | [wrestlemantuck's Medium Crackme](authors/wrestlemantuck/6a0d4b013fba64e45dceab0d/) | wrestlemantuck |
 | 2026-12-01 | [AdminX's NeuroVault](authors/adminx/6a0368f48fab7bbca2730160/) | AdminX |
