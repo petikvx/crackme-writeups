@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a5101752c3088f968e13412:
+    sha256: "9d866aec2d1a022a3b2c80e0abd40ed516fe0345b47bcd6291ab533d230ad255"
+    path: "authors/sothug/6a5101752c3088f968e13412/original/keygenme.exe"
+    title: "SoThUg's 1/10 C++ KeygenMe"
+
+by_sha256:
+  9d866aec2d1a022a3b2c80e0abd40ed516fe0345b47bcd6291ab533d230ad255:
+    id: 6a5101752c3088f968e13412
+    path: "authors/sothug/6a5101752c3088f968e13412/original/keygenme.exe"
+    page: https://crackmes.one/crackme/6a5101752c3088f968e13412

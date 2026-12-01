@@ -35,6 +35,11 @@ by_id:
     path: "authors/Lacks/6a512b0ba6d88566c06d765f/original/level9.exe"
     title: "Lacks's Level 9"
 
+  6a512a7b71ee08cad748dcb6:
+    sha256: "7757c4fe43e428d98819869f97a9aa06db33b80ecc2a67ccdf4498a782ba642e"
+    path: "authors/Lacks/6a512a7b71ee08cad748dcb6/original/level5.exe"
+    title: "Lacks's Level 5"
+
 by_sha256:
   489aaa8d0feaea9aad011be74bfbf2177fd4e7569849beb600ed271ca03940d4:
     id: 6a512980234391ae74f63ae8
@@ -64,3 +69,7 @@ by_sha256:
     id: 6a512b0ba6d88566c06d765f
     path: "authors/Lacks/6a512b0ba6d88566c06d765f/original/level9.exe"
     page: https://crackmes.one/crackme/6a512b0ba6d88566c06d765f
+  7757c4fe43e428d98819869f97a9aa06db33b80ecc2a67ccdf4498a782ba642e:
+    id: 6a512a7b71ee08cad748dcb6
+    path: "authors/Lacks/6a512a7b71ee08cad748dcb6/original/level5.exe"
+    page: https://crackmes.one/crackme/6a512a7b71ee08cad748dcb6

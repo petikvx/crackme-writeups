@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a5101752c3088f968e13412
+
+urls:
+  page: https://crackmes.one/crackme/6a5101752c3088f968e13412
+  download: https://crackmes.one/download/crackme/6a5101752c3088f968e13412
+
+title: "SoThUg's 1/10 C++ KeygenMe"
+author_on_site: "SoThUg"
+author_local: "sothug"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C++ (MSVC)"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/keygenme.exe"
+  name: "keygenme.exe"
+  sha256: "9d866aec2d1a022a3b2c80e0abd40ed516fe0345b47bcd6291ab533d230ad255"
+  md5: "d58668be4de4dd817c25f14bfea5917e"
+  size_bytes: 233472
+
+status: solved
+solution_summary: "Keygen name->serial : nom en MAJUSCULES (4..28 car., lettre+chiffre) -> hash maison 16 octets + CRC16 -> base32 custom (29 car.) + car. de contrôle ; petik1 -> D4MBJSCVV5NYF9HT5XD4WP658AS3LB (tools/sothug-solve.py, émulation Unicorn de 0x140004880)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T18:43:12Z"

@@ -15,3 +15,4 @@ Voir [`author.yml`](author.yml) · [`catalog.yml`](catalog.yml).
 | 5 | [Lacks's Ultimate Ultimate Boss Crackme](6a526f062c3088f968e13447/) | [`6a526f06…`](https://crackmes.one/crackme/6a526f062c3088f968e13447) | Windows PE64 console (MSVC) | **solved** — keygen `petik→16771 / 21302 / 16645…` (152 u32) |
 | 6 | [Lacks's Level 8](6a512af62c3088f968e1341f/) | [`6a512af6…`](https://crackmes.one/crackme/6a512af62c3088f968e1341f) | Windows PE64 console (MSVC) | **solved** — `matrix` |
 | 7 | [Lacks's Level 9](6a512b0ba6d88566c06d765f/) | [`6a512b0b…`](https://crackmes.one/crackme/6a512b0ba6d88566c06d765f) | Windows PE64 console (MSVC) | **solved** — `lrys'ume` |
+| 8 | [Lacks's Level 5](6a512a7b71ee08cad748dcb6/) | [`6a512a7b…`](https://crackmes.one/crackme/6a512a7b71ee08cad748dcb6) | Windows PE64 console (MSVC) | **solved** — keygen `1700 / 5565` → `Victory!` |

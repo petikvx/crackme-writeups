@@ -401,7 +401,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [eilay_yosfan](authors/eilay_yosfan/README.md) | Eilay_Yosfan | 1 (3OutOf6) | 1 / 1 |
 | [nullerf](authors/nullerf/README.md) | NullerF | 2 (Easiest + Simple_GUI_crackme) | 2 / 2 |
 | [qpdudusydi](authors/qpdudusydi/README.md) | qpdudusydi | 2 (Very Easy, XOR Easy) | 2 / 2 |
-| [Lacks](authors/Lacks/README.md) | Lacks | 7 (Lacks's Level 1 + Level 2 + Level 3 + Level 8 + Level 9 + Ultimate Boss Level + Ultimate Ultimate Boss) | 7 / 7 |
+| [Lacks](authors/Lacks/README.md) | Lacks | 8 (Lacks's Level 1 + Level 2 + Level 3 + Level 5 + Level 8 + Level 9 + Ultimate Boss Level + Ultimate Ultimate Boss) | 8 / 8 |
 | [deo](authors/deo/README.md) | deo | 2 (DEOBF ME + Low cortisol crack me) | 2 / 2 |
 | [ended](authors/ended/README.md) | ended | 1 (catgirl.crack) | 1 / 1 |
 | [badengineer](authors/badengineer/README.md) | BadEngineer | 4 (First Crackme, BeginnerFriendly, EasiestEver, PlsCrackMe) | 4 / 4 |
@@ -461,6 +461,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [iamwololo](authors/iamwololo/README.md) | iamwololo | 1 (Matryoshka) | 1 / 1 |
 | [janicious](authors/janicious/README.md) | janicious | 1 (WinAPI GUI Crackme) | 1 / 1 |
 | [p-ssvv0rol](authors/p-ssvv0rol/README.md) | P@ssvv0Rol | 1 (B64crk) | 1 / 1 |
+| [sothug](authors/sothug/README.md) | SoThUg | 1 (1/10 C++ KeygenMe) | 1 / 1 |
 | [oqra1](authors/oqra1/README.md) | oqra1 | 1 (selfkey) | 1 / 1 |
 | [worrydonot](authors/worrydonot/README.md) | worrydonot | 1 (worrydonot's Crackme For Beginners) | 1 / 1 |
 | [koboldschwaengel](authors/koboldschwaengel/README.md) | koboldschwaengel | 3 (Where is the challange?, Medium, APicturePerfectPassword) | 3 / 3 |
@@ -502,6 +503,8 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [Lacks's Level 5](authors/Lacks/6a512a7b71ee08cad748dcb6/) | Lacks |
+| 2026-12-01 | [SoThUg's 1/10 C++ KeygenMe](authors/sothug/6a5101752c3088f968e13412/) | SoThUg |
 | 2026-12-01 | [Mazzotti's Spaghetti Keygen](authors/mazzotti/6a37c6686840520e01b21f11/) | Mazzotti |
 | 2026-12-01 | [CorpCons's CrackMePlease](authors/corpcons/69723a0e9bf7b8997653a68b/) | CorpCons |
 | 2026-12-01 | [xEnsar69's Determinism2](authors/xensar69/69523d82044ecfaf9923f9ca/) | xEnsar69 |
