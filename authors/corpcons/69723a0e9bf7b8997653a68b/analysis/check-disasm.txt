@@ -1,0 +1,1978 @@
+
+original/CrackMePlease.exe:     file format pei-x86-64
+
+
+Disassembly of section .text:
+
+0000000140128800 <.text+0x2b800>:
+   140128800:	85 08                	test   DWORD PTR [rax],ecx
+   140128802:	01 00                	add    DWORD PTR [rax],eax
+   140128804:	00 8b 95 04 01 00    	add    BYTE PTR [rbx+0x10495],cl
+   14012880a:	00 8b 8d 08 01 00    	add    BYTE PTR [rbx+0x1088d],cl
+   140128810:	00 e8                	add    al,ch
+   140128812:	df 70 fd             	fbstp  TBYTE PTR [rax-0x3]
+   140128815:	ff 0f                	dec    DWORD PTR [rdi]
+   140128817:	b6 c0                	mov    dh,0xc0
+   140128819:	85 c0                	test   eax,eax
+   14012881b:	74 04                	je     0x140128821
+   14012881d:	eb 29                	jmp    0x140128848
+   14012881f:	eb 22                	jmp    0x140128843
+   140128821:	48 8b 85 38 01 00 00 	mov    rax,QWORD PTR [rbp+0x138]
+   140128828:	48 ff c0             	inc    rax
+   14012882b:	48 89 85 38 01 00 00 	mov    QWORD PTR [rbp+0x138],rax
+   140128832:	48 8b 85 40 01 00 00 	mov    rax,QWORD PTR [rbp+0x140]
+   140128839:	48 ff c8             	dec    rax
+   14012883c:	48 89 85 40 01 00 00 	mov    QWORD PTR [rbp+0x140],rax
+   140128843:	e9 cd fe ff ff       	jmp    0x140128715
+   140128848:	48 8b 85 40 01 00 00 	mov    rax,QWORD PTR [rbp+0x140]
+   14012884f:	48 8b 4d 08          	mov    rcx,QWORD PTR [rbp+0x8]
+   140128853:	48 2b c8             	sub    rcx,rax
+   140128856:	48 8b c1             	mov    rax,rcx
+   140128859:	48 8d a5 18 01 00 00 	lea    rsp,[rbp+0x118]
+   140128860:	5f                   	pop    rdi
+   140128861:	5d                   	pop    rbp
+   140128862:	c3                   	ret
+   140128863:	cc                   	int3
+   140128864:	cc                   	int3
+   140128865:	cc                   	int3
+   140128866:	cc                   	int3
+   140128867:	cc                   	int3
+   140128868:	cc                   	int3
+   140128869:	cc                   	int3
+   14012886a:	cc                   	int3
+   14012886b:	cc                   	int3
+   14012886c:	cc                   	int3
+   14012886d:	cc                   	int3
+   14012886e:	cc                   	int3
+   14012886f:	cc                   	int3
+   140128870:	cc                   	int3
+   140128871:	cc                   	int3
+   140128872:	cc                   	int3
+   140128873:	cc                   	int3
+   140128874:	cc                   	int3
+   140128875:	cc                   	int3
+   140128876:	cc                   	int3
+   140128877:	cc                   	int3
+   140128878:	cc                   	int3
+   140128879:	cc                   	int3
+   14012887a:	cc                   	int3
+   14012887b:	cc                   	int3
+   14012887c:	cc                   	int3
+   14012887d:	cc                   	int3
+   14012887e:	cc                   	int3
+   14012887f:	cc                   	int3
+   140128880:	cc                   	int3
+   140128881:	cc                   	int3
+   140128882:	cc                   	int3
+   140128883:	cc                   	int3
+   140128884:	cc                   	int3
+   140128885:	cc                   	int3
+   140128886:	cc                   	int3
+   140128887:	cc                   	int3
+   140128888:	cc                   	int3
+   140128889:	cc                   	int3
+   14012888a:	cc                   	int3
+   14012888b:	cc                   	int3
+   14012888c:	cc                   	int3
+   14012888d:	cc                   	int3
+   14012888e:	cc                   	int3
+   14012888f:	cc                   	int3
+   140128890:	cc                   	int3
+   140128891:	cc                   	int3
+   140128892:	cc                   	int3
+   140128893:	cc                   	int3
+   140128894:	cc                   	int3
+   140128895:	cc                   	int3
+   140128896:	cc                   	int3
+   140128897:	cc                   	int3
+   140128898:	cc                   	int3
+   140128899:	cc                   	int3
+   14012889a:	cc                   	int3
+   14012889b:	cc                   	int3
+   14012889c:	cc                   	int3
+   14012889d:	cc                   	int3
+   14012889e:	cc                   	int3
+   14012889f:	cc                   	int3
+   1401288a0:	cc                   	int3
+   1401288a1:	cc                   	int3
+   1401288a2:	cc                   	int3
+   1401288a3:	cc                   	int3
+   1401288a4:	cc                   	int3
+   1401288a5:	cc                   	int3
+   1401288a6:	cc                   	int3
+   1401288a7:	cc                   	int3
+   1401288a8:	cc                   	int3
+   1401288a9:	cc                   	int3
+   1401288aa:	cc                   	int3
+   1401288ab:	cc                   	int3
+   1401288ac:	cc                   	int3
+   1401288ad:	cc                   	int3
+   1401288ae:	cc                   	int3
+   1401288af:	cc                   	int3
+   1401288b0:	cc                   	int3
+   1401288b1:	cc                   	int3
+   1401288b2:	cc                   	int3
+   1401288b3:	cc                   	int3
+   1401288b4:	cc                   	int3
+   1401288b5:	cc                   	int3
+   1401288b6:	cc                   	int3
+   1401288b7:	cc                   	int3
+   1401288b8:	cc                   	int3
+   1401288b9:	cc                   	int3
+   1401288ba:	cc                   	int3
+   1401288bb:	cc                   	int3
+   1401288bc:	cc                   	int3
+   1401288bd:	cc                   	int3
+   1401288be:	cc                   	int3
+   1401288bf:	cc                   	int3
+   1401288c0:	cc                   	int3
+   1401288c1:	cc                   	int3
+   1401288c2:	cc                   	int3
+   1401288c3:	cc                   	int3
+   1401288c4:	cc                   	int3
+   1401288c5:	cc                   	int3
+   1401288c6:	cc                   	int3
+   1401288c7:	cc                   	int3
+   1401288c8:	cc                   	int3
+   1401288c9:	cc                   	int3
+   1401288ca:	cc                   	int3
+   1401288cb:	cc                   	int3
+   1401288cc:	cc                   	int3
+   1401288cd:	cc                   	int3
+   1401288ce:	cc                   	int3
+   1401288cf:	cc                   	int3
+   1401288d0:	c2 00 00             	ret    0x0
+   1401288d3:	cc                   	int3
+   1401288d4:	cc                   	int3
+   1401288d5:	cc                   	int3
+   1401288d6:	cc                   	int3
+   1401288d7:	cc                   	int3
+   1401288d8:	cc                   	int3
+   1401288d9:	cc                   	int3
+   1401288da:	cc                   	int3
+   1401288db:	cc                   	int3
+   1401288dc:	cc                   	int3
+   1401288dd:	cc                   	int3
+   1401288de:	cc                   	int3
+   1401288df:	cc                   	int3
+   1401288e0:	40 55                	rex push rbp
+   1401288e2:	57                   	push   rdi
+   1401288e3:	48 81 ec e8 00 00 00 	sub    rsp,0xe8
+   1401288ea:	48 8d 6c 24 20       	lea    rbp,[rsp+0x20]
+   1401288ef:	48 8d 0d 2b b7 25 00 	lea    rcx,[rip+0x25b72b]        # 0x140384021
+   1401288f6:	e8 51 50 fd ff       	call   0x1400fd94c
+   1401288fb:	90                   	nop
+   1401288fc:	48 8d 05 85 f1 23 00 	lea    rax,[rip+0x23f185]        # 0x140367a88
+   140128903:	48 8d a5 c8 00 00 00 	lea    rsp,[rbp+0xc8]
+   14012890a:	5f                   	pop    rdi
+   14012890b:	5d                   	pop    rbp
+   14012890c:	c3                   	ret
+   14012890d:	cc                   	int3
+   14012890e:	cc                   	int3
+   14012890f:	cc                   	int3
+   140128910:	cc                   	int3
+   140128911:	cc                   	int3
+   140128912:	cc                   	int3
+   140128913:	cc                   	int3
+   140128914:	cc                   	int3
+   140128915:	cc                   	int3
+   140128916:	cc                   	int3
+   140128917:	cc                   	int3
+   140128918:	cc                   	int3
+   140128919:	cc                   	int3
+   14012891a:	cc                   	int3
+   14012891b:	cc                   	int3
+   14012891c:	cc                   	int3
+   14012891d:	cc                   	int3
+   14012891e:	cc                   	int3
+   14012891f:	cc                   	int3
+   140128920:	4c 89 4c 24 20       	mov    QWORD PTR [rsp+0x20],r9
+   140128925:	4c 89 44 24 18       	mov    QWORD PTR [rsp+0x18],r8
+   14012892a:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   14012892f:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140128934:	55                   	push   rbp
+   140128935:	57                   	push   rdi
+   140128936:	48 81 ec 18 01 00 00 	sub    rsp,0x118
+   14012893d:	48 8d 6c 24 30       	lea    rbp,[rsp+0x30]
+   140128942:	48 8d 0d da b6 25 00 	lea    rcx,[rip+0x25b6da]        # 0x140384023
+   140128949:	e8 fe 4f fd ff       	call   0x1400fd94c
+   14012894e:	90                   	nop
+   14012894f:	e8 57 78 fd ff       	call   0x1401001ab
+   140128954:	48 8b 8d 20 01 00 00 	mov    rcx,QWORD PTR [rbp+0x120]
+   14012895b:	48 89 4c 24 28       	mov    QWORD PTR [rsp+0x28],rcx
+   140128960:	48 8b 8d 18 01 00 00 	mov    rcx,QWORD PTR [rbp+0x118]
+   140128967:	48 89 4c 24 20       	mov    QWORD PTR [rsp+0x20],rcx
+   14012896c:	4c 8b 8d 10 01 00 00 	mov    r9,QWORD PTR [rbp+0x110]
+   140128973:	4c 8b 85 08 01 00 00 	mov    r8,QWORD PTR [rbp+0x108]
+   14012897a:	48 8b 95 00 01 00 00 	mov    rdx,QWORD PTR [rbp+0x100]
+   140128981:	48 8b 08             	mov    rcx,QWORD PTR [rax]
+   140128984:	e8 76 92 fd ff       	call   0x140101bff
+   140128989:	89 45 04             	mov    DWORD PTR [rbp+0x4],eax
+   14012898c:	83 7d 04 00          	cmp    DWORD PTR [rbp+0x4],0x0
+   140128990:	7d 0c                	jge    0x14012899e
+   140128992:	c7 85 d4 00 00 00 ff 	mov    DWORD PTR [rbp+0xd4],0xffffffff
+   140128999:	ff ff ff 
+   14012899c:	eb 09                	jmp    0x1401289a7
+   14012899e:	8b 45 04             	mov    eax,DWORD PTR [rbp+0x4]
+   1401289a1:	89 85 d4 00 00 00    	mov    DWORD PTR [rbp+0xd4],eax
+   1401289a7:	8b 85 d4 00 00 00    	mov    eax,DWORD PTR [rbp+0xd4]
+   1401289ad:	48 8d a5 e8 00 00 00 	lea    rsp,[rbp+0xe8]
+   1401289b4:	5f                   	pop    rdi
+   1401289b5:	5d                   	pop    rbp
+   1401289b6:	c3                   	ret
+   1401289b7:	cc                   	int3
+   1401289b8:	cc                   	int3
+   1401289b9:	cc                   	int3
+   1401289ba:	cc                   	int3
+   1401289bb:	cc                   	int3
+   1401289bc:	cc                   	int3
+   1401289bd:	cc                   	int3
+   1401289be:	cc                   	int3
+   1401289bf:	cc                   	int3
+   1401289c0:	cc                   	int3
+   1401289c1:	cc                   	int3
+   1401289c2:	cc                   	int3
+   1401289c3:	cc                   	int3
+   1401289c4:	cc                   	int3
+   1401289c5:	cc                   	int3
+   1401289c6:	cc                   	int3
+   1401289c7:	cc                   	int3
+   1401289c8:	cc                   	int3
+   1401289c9:	cc                   	int3
+   1401289ca:	cc                   	int3
+   1401289cb:	cc                   	int3
+   1401289cc:	cc                   	int3
+   1401289cd:	cc                   	int3
+   1401289ce:	cc                   	int3
+   1401289cf:	cc                   	int3
+   1401289d0:	cc                   	int3
+   1401289d1:	cc                   	int3
+   1401289d2:	cc                   	int3
+   1401289d3:	cc                   	int3
+   1401289d4:	cc                   	int3
+   1401289d5:	cc                   	int3
+   1401289d6:	cc                   	int3
+   1401289d7:	cc                   	int3
+   1401289d8:	cc                   	int3
+   1401289d9:	cc                   	int3
+   1401289da:	cc                   	int3
+   1401289db:	cc                   	int3
+   1401289dc:	cc                   	int3
+   1401289dd:	cc                   	int3
+   1401289de:	cc                   	int3
+   1401289df:	cc                   	int3
+   1401289e0:	f2 0f 11 44 24 08    	movsd  QWORD PTR [rsp+0x8],xmm0
+   1401289e6:	55                   	push   rbp
+   1401289e7:	57                   	push   rdi
+   1401289e8:	48 81 ec f8 00 00 00 	sub    rsp,0xf8
+   1401289ef:	48 8d 6c 24 30       	lea    rbp,[rsp+0x30]
+   1401289f4:	48 8d 0d 16 b6 25 00 	lea    rcx,[rip+0x25b616]        # 0x140384011
+   1401289fb:	e8 4c 4f fd ff       	call   0x1400fd94c
+   140128a00:	90                   	nop
+   140128a01:	f2 0f 10 85 e0 00 00 	movsd  xmm0,QWORD PTR [rbp+0xe0]
+   140128a08:	00 
+   140128a09:	e8 06 50 fd ff       	call   0x1400fda14
+   140128a0e:	48 8d a5 c8 00 00 00 	lea    rsp,[rbp+0xc8]
+   140128a15:	5f                   	pop    rdi
+   140128a16:	5d                   	pop    rbp
+   140128a17:	c3                   	ret
+   140128a18:	cc                   	int3
+   140128a19:	cc                   	int3
+   140128a1a:	cc                   	int3
+   140128a1b:	cc                   	int3
+   140128a1c:	cc                   	int3
+   140128a1d:	cc                   	int3
+   140128a1e:	cc                   	int3
+   140128a1f:	cc                   	int3
+   140128a20:	cc                   	int3
+   140128a21:	cc                   	int3
+   140128a22:	cc                   	int3
+   140128a23:	cc                   	int3
+   140128a24:	cc                   	int3
+   140128a25:	cc                   	int3
+   140128a26:	cc                   	int3
+   140128a27:	cc                   	int3
+   140128a28:	cc                   	int3
+   140128a29:	cc                   	int3
+   140128a2a:	cc                   	int3
+   140128a2b:	cc                   	int3
+   140128a2c:	cc                   	int3
+   140128a2d:	cc                   	int3
+   140128a2e:	cc                   	int3
+   140128a2f:	cc                   	int3
+   140128a30:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140128a35:	f2 0f 11 44 24 08    	movsd  QWORD PTR [rsp+0x8],xmm0
+   140128a3b:	55                   	push   rbp
+   140128a3c:	57                   	push   rdi
+   140128a3d:	48 81 ec f8 00 00 00 	sub    rsp,0xf8
+   140128a44:	48 8d 6c 24 30       	lea    rbp,[rsp+0x30]
+   140128a49:	48 8d 0d c1 b5 25 00 	lea    rcx,[rip+0x25b5c1]        # 0x140384011
+   140128a50:	e8 f7 4e fd ff       	call   0x1400fd94c
+   140128a55:	90                   	nop
+   140128a56:	48 8b 95 e8 00 00 00 	mov    rdx,QWORD PTR [rbp+0xe8]
+   140128a5d:	f2 0f 10 85 e0 00 00 	movsd  xmm0,QWORD PTR [rbp+0xe0]
+   140128a64:	00 
+   140128a65:	e8 9d 8e fd ff       	call   0x140101907
+   140128a6a:	48 8d a5 c8 00 00 00 	lea    rsp,[rbp+0xc8]
+   140128a71:	5f                   	pop    rdi
+   140128a72:	5d                   	pop    rbp
+   140128a73:	c3                   	ret
+   140128a74:	cc                   	int3
+   140128a75:	cc                   	int3
+   140128a76:	cc                   	int3
+   140128a77:	cc                   	int3
+   140128a78:	cc                   	int3
+   140128a79:	cc                   	int3
+   140128a7a:	cc                   	int3
+   140128a7b:	cc                   	int3
+   140128a7c:	cc                   	int3
+   140128a7d:	cc                   	int3
+   140128a7e:	cc                   	int3
+   140128a7f:	cc                   	int3
+   140128a80:	cc                   	int3
+   140128a81:	cc                   	int3
+   140128a82:	cc                   	int3
+   140128a83:	cc                   	int3
+   140128a84:	cc                   	int3
+   140128a85:	cc                   	int3
+   140128a86:	cc                   	int3
+   140128a87:	cc                   	int3
+   140128a88:	cc                   	int3
+   140128a89:	cc                   	int3
+   140128a8a:	cc                   	int3
+   140128a8b:	cc                   	int3
+   140128a8c:	cc                   	int3
+   140128a8d:	cc                   	int3
+   140128a8e:	cc                   	int3
+   140128a8f:	cc                   	int3
+   140128a90:	40 55                	rex push rbp
+   140128a92:	57                   	push   rdi
+   140128a93:	48 81 ec d8 07 00 00 	sub    rsp,0x7d8
+   140128a9a:	48 8d 6c 24 20       	lea    rbp,[rsp+0x20]
+   140128a9f:	48 8d 7c 24 20       	lea    rdi,[rsp+0x20]
+   140128aa4:	b9 5e 01 00 00       	mov    ecx,0x15e
+   140128aa9:	b8 cc cc cc cc       	mov    eax,0xcccccccc
+   140128aae:	f3 ab                	rep stos DWORD PTR es:[rdi],eax
+   140128ab0:	48 8b 05 c9 c5 23 00 	mov    rax,QWORD PTR [rip+0x23c5c9]        # 0x140365080
+   140128ab7:	48 33 c5             	xor    rax,rbp
+   140128aba:	48 89 85 a8 07 00 00 	mov    QWORD PTR [rbp+0x7a8],rax
+   140128ac1:	48 8d 0d 49 b6 25 00 	lea    rcx,[rip+0x25b649]        # 0x140384111
+   140128ac8:	e8 7f 4e fd ff       	call   0x1400fd94c
+   140128acd:	90                   	nop
+   140128ace:	48 8d 15 f3 a1 1e 00 	lea    rdx,[rip+0x1ea1f3]        # 0x140312cc8
+   140128ad5:	48 8d 4d 08          	lea    rcx,[rbp+0x8]
+   140128ad9:	e8 e5 63 fd ff       	call   0x1400feec3
+   140128ade:	90                   	nop
+   140128adf:	48 8d 15 fa a1 1e 00 	lea    rdx,[rip+0x1ea1fa]        # 0x140312ce0
+   140128ae6:	48 8d 4d 48          	lea    rcx,[rbp+0x48]
+   140128aea:	e8 d4 63 fd ff       	call   0x1400feec3
+   140128aef:	90                   	nop
+   140128af0:	48 8d 15 01 a2 1e 00 	lea    rdx,[rip+0x1ea201]        # 0x140312cf8
+   140128af7:	48 8d 8d 88 00 00 00 	lea    rcx,[rbp+0x88]
+   140128afe:	e8 c0 63 fd ff       	call   0x1400feec3
+   140128b03:	90                   	nop
+   140128b04:	48 8d 15 15 a2 1e 00 	lea    rdx,[rip+0x1ea215]        # 0x140312d20
+   140128b0b:	48 8d 8d c8 00 00 00 	lea    rcx,[rbp+0xc8]
+   140128b12:	e8 ac 63 fd ff       	call   0x1400feec3
+   140128b17:	90                   	nop
+   140128b18:	48 8d 15 21 a2 1e 00 	lea    rdx,[rip+0x1ea221]        # 0x140312d40
+   140128b1f:	48 8d 8d 08 01 00 00 	lea    rcx,[rbp+0x108]
+   140128b26:	e8 98 63 fd ff       	call   0x1400feec3
+   140128b2b:	90                   	nop
+   140128b2c:	48 8d 15 2d a2 1e 00 	lea    rdx,[rip+0x1ea22d]        # 0x140312d60
+   140128b33:	48 8d 8d 48 01 00 00 	lea    rcx,[rbp+0x148]
+   140128b3a:	e8 84 63 fd ff       	call   0x1400feec3
+   140128b3f:	90                   	nop
+   140128b40:	48 8d 8d 88 01 00 00 	lea    rcx,[rbp+0x188]
+   140128b47:	e8 c3 80 fd ff       	call   0x140100c0f
+   140128b4c:	90                   	nop
+   140128b4d:	48 8d 85 08 04 00 00 	lea    rax,[rbp+0x408]
+   140128b54:	48 89 85 48 04 00 00 	mov    QWORD PTR [rbp+0x448],rax
+   140128b5b:	48 8d 95 c8 00 00 00 	lea    rdx,[rbp+0xc8]
+   140128b62:	48 8b 8d 48 04 00 00 	mov    rcx,QWORD PTR [rbp+0x448]
+   140128b69:	e8 88 67 fd ff       	call   0x1400ff2f6
+   140128b6e:	48 89 85 78 07 00 00 	mov    QWORD PTR [rbp+0x778],rax
+   140128b75:	48 8b 95 78 07 00 00 	mov    rdx,QWORD PTR [rbp+0x778]
+   140128b7c:	48 8d 8d 68 04 00 00 	lea    rcx,[rbp+0x468]
+   140128b83:	e8 84 74 fd ff       	call   0x14010000c
+   140128b88:	48 89 85 80 07 00 00 	mov    QWORD PTR [rbp+0x780],rax
+   140128b8f:	48 8b 85 80 07 00 00 	mov    rax,QWORD PTR [rbp+0x780]
+   140128b96:	48 89 85 88 07 00 00 	mov    QWORD PTR [rbp+0x788],rax
+   140128b9d:	48 8b 95 88 07 00 00 	mov    rdx,QWORD PTR [rbp+0x788]
+   140128ba4:	48 8d 0d 85 f3 23 00 	lea    rcx,[rip+0x23f385]        # 0x140367f30
+   140128bab:	e8 11 8d fd ff       	call   0x1401018c1
+   140128bb0:	90                   	nop
+   140128bb1:	48 8d 8d 68 04 00 00 	lea    rcx,[rbp+0x468]
+   140128bb8:	e8 0a a0 fd ff       	call   0x140102bc7
+   140128bbd:	90                   	nop
+   140128bbe:	48 8d 95 88 01 00 00 	lea    rdx,[rbp+0x188]
+   140128bc5:	48 8d 0d 64 f2 23 00 	lea    rcx,[rip+0x23f264]        # 0x140367e30
+   140128bcc:	e8 d0 66 fd ff       	call   0x1400ff2a1
+   140128bd1:	90                   	nop
+   140128bd2:	48 8d 85 c8 04 00 00 	lea    rax,[rbp+0x4c8]
+   140128bd9:	48 89 85 08 05 00 00 	mov    QWORD PTR [rbp+0x508],rax
+   140128be0:	48 8d 55 48          	lea    rdx,[rbp+0x48]
+   140128be4:	48 8b 8d 08 05 00 00 	mov    rcx,QWORD PTR [rbp+0x508]
+   140128beb:	e8 06 67 fd ff       	call   0x1400ff2f6
+   140128bf0:	48 89 85 78 07 00 00 	mov    QWORD PTR [rbp+0x778],rax
+   140128bf7:	48 8b 95 78 07 00 00 	mov    rdx,QWORD PTR [rbp+0x778]
+   140128bfe:	48 8d 8d 28 05 00 00 	lea    rcx,[rbp+0x528]
+   140128c05:	e8 02 74 fd ff       	call   0x14010000c
+   140128c0a:	48 89 85 80 07 00 00 	mov    QWORD PTR [rbp+0x780],rax
+   140128c11:	48 8b 95 80 07 00 00 	mov    rdx,QWORD PTR [rbp+0x780]
+   140128c18:	48 8d 8d 88 01 00 00 	lea    rcx,[rbp+0x188]
+   140128c1f:	e8 1c 6d fd ff       	call   0x1400ff940
+   140128c24:	88 85 a4 04 00 00    	mov    BYTE PTR [rbp+0x4a4],al
+   140128c2a:	48 8d 8d 28 05 00 00 	lea    rcx,[rbp+0x528]
+   140128c31:	e8 91 9f fd ff       	call   0x140102bc7
+   140128c36:	0f b6 85 a4 04 00 00 	movzx  eax,BYTE PTR [rbp+0x4a4]
+   140128c3d:	85 c0                	test   eax,eax
+   140128c3f:	0f 84 8b 00 00 00    	je     0x140128cd0
+   140128c45:	48 8d 85 68 05 00 00 	lea    rax,[rbp+0x568]
+   140128c4c:	48 89 85 a8 05 00 00 	mov    QWORD PTR [rbp+0x5a8],rax
+   140128c53:	48 8d 95 88 00 00 00 	lea    rdx,[rbp+0x88]
+   140128c5a:	48 8b 8d a8 05 00 00 	mov    rcx,QWORD PTR [rbp+0x5a8]
+   140128c61:	e8 90 66 fd ff       	call   0x1400ff2f6
+   140128c66:	48 89 85 78 07 00 00 	mov    QWORD PTR [rbp+0x778],rax
+   140128c6d:	48 8b 95 78 07 00 00 	mov    rdx,QWORD PTR [rbp+0x778]
+   140128c74:	48 8d 8d c8 05 00 00 	lea    rcx,[rbp+0x5c8]
+   140128c7b:	e8 8c 73 fd ff       	call   0x14010000c
+   140128c80:	48 89 85 80 07 00 00 	mov    QWORD PTR [rbp+0x780],rax
+   140128c87:	48 8b 85 80 07 00 00 	mov    rax,QWORD PTR [rbp+0x780]
+   140128c8e:	48 89 85 88 07 00 00 	mov    QWORD PTR [rbp+0x788],rax
+   140128c95:	48 8b 95 88 07 00 00 	mov    rdx,QWORD PTR [rbp+0x788]
+   140128c9c:	48 8d 0d 8d f2 23 00 	lea    rcx,[rip+0x23f28d]        # 0x140367f30
+   140128ca3:	e8 19 8c fd ff       	call   0x1401018c1
+   140128ca8:	48 89 85 90 07 00 00 	mov    QWORD PTR [rbp+0x790],rax
+   140128caf:	48 8d 15 53 94 fd ff 	lea    rdx,[rip+0xfffffffffffd9453]        # 0x140102109
+   140128cb6:	48 8b 8d 90 07 00 00 	mov    rcx,QWORD PTR [rbp+0x790]
+   140128cbd:	e8 f6 5d fd ff       	call   0x1400feab8
+   140128cc2:	90                   	nop
+   140128cc3:	48 8d 8d c8 05 00 00 	lea    rcx,[rbp+0x5c8]
+   140128cca:	e8 f8 9e fd ff       	call   0x140102bc7
+   140128ccf:	90                   	nop
+   140128cd0:	48 8d 8d 28 06 00 00 	lea    rcx,[rbp+0x628]
+   140128cd7:	e8 51 7f fd ff       	call   0x140100c2d
+   140128cdc:	48 89 85 78 07 00 00 	mov    QWORD PTR [rbp+0x778],rax
+   140128ce3:	48 8b 85 78 07 00 00 	mov    rax,QWORD PTR [rbp+0x778]
+   140128cea:	48 89 85 80 07 00 00 	mov    QWORD PTR [rbp+0x780],rax
+   140128cf1:	4c 8b 85 80 07 00 00 	mov    r8,QWORD PTR [rbp+0x780]
+   140128cf8:	48 8d 95 08 01 00 00 	lea    rdx,[rbp+0x108]
+   140128cff:	48 8d 8d 68 06 00 00 	lea    rcx,[rbp+0x668]
+   140128d06:	e8 ae 61 fd ff       	call   0x1400feeb9
+   140128d0b:	48 89 85 88 07 00 00 	mov    QWORD PTR [rbp+0x788],rax
+   140128d12:	48 8b 95 88 07 00 00 	mov    rdx,QWORD PTR [rbp+0x788]
+   140128d19:	48 8d 8d 88 01 00 00 	lea    rcx,[rbp+0x188]
+   140128d20:	e8 1b 6c fd ff       	call   0x1400ff940
+   140128d25:	88 85 04 06 00 00    	mov    BYTE PTR [rbp+0x604],al
+   140128d2b:	48 8d 8d 68 06 00 00 	lea    rcx,[rbp+0x668]
+   140128d32:	e8 90 9e fd ff       	call   0x140102bc7
+   140128d37:	90                   	nop
+   140128d38:	48 8d 8d 28 06 00 00 	lea    rcx,[rbp+0x628]
+   140128d3f:	e8 83 9e fd ff       	call   0x140102bc7
+   140128d44:	0f b6 85 04 06 00 00 	movzx  eax,BYTE PTR [rbp+0x604]
+   140128d4b:	85 c0                	test   eax,eax
+   140128d4d:	0f 84 c0 00 00 00    	je     0x140128e13
+   140128d53:	48 8d 85 a8 06 00 00 	lea    rax,[rbp+0x6a8]
+   140128d5a:	48 89 85 e8 06 00 00 	mov    QWORD PTR [rbp+0x6e8],rax
+   140128d61:	48 8d 8d 08 07 00 00 	lea    rcx,[rbp+0x708]
+   140128d68:	e8 c0 7e fd ff       	call   0x140100c2d
+   140128d6d:	48 89 85 78 07 00 00 	mov    QWORD PTR [rbp+0x778],rax
+   140128d74:	48 8b 85 78 07 00 00 	mov    rax,QWORD PTR [rbp+0x778]
+   140128d7b:	48 89 85 80 07 00 00 	mov    QWORD PTR [rbp+0x780],rax
+   140128d82:	4c 8b 85 80 07 00 00 	mov    r8,QWORD PTR [rbp+0x780]
+   140128d89:	48 8d 95 48 01 00 00 	lea    rdx,[rbp+0x148]
+   140128d90:	48 8b 8d e8 06 00 00 	mov    rcx,QWORD PTR [rbp+0x6e8]
+   140128d97:	e8 1d 61 fd ff       	call   0x1400feeb9
+   140128d9c:	48 89 85 88 07 00 00 	mov    QWORD PTR [rbp+0x788],rax
+   140128da3:	48 8b 95 88 07 00 00 	mov    rdx,QWORD PTR [rbp+0x788]
+   140128daa:	48 8d 8d 48 07 00 00 	lea    rcx,[rbp+0x748]
+   140128db1:	e8 56 72 fd ff       	call   0x14010000c
+   140128db6:	48 89 85 90 07 00 00 	mov    QWORD PTR [rbp+0x790],rax
+   140128dbd:	48 8b 85 90 07 00 00 	mov    rax,QWORD PTR [rbp+0x790]
+   140128dc4:	48 89 85 98 07 00 00 	mov    QWORD PTR [rbp+0x798],rax
+   140128dcb:	48 8b 95 98 07 00 00 	mov    rdx,QWORD PTR [rbp+0x798]
+   140128dd2:	48 8d 0d 57 f1 23 00 	lea    rcx,[rip+0x23f157]        # 0x140367f30
+   140128dd9:	e8 e3 8a fd ff       	call   0x1401018c1
+   140128dde:	48 89 85 a0 07 00 00 	mov    QWORD PTR [rbp+0x7a0],rax
+   140128de5:	48 8d 15 1d 93 fd ff 	lea    rdx,[rip+0xfffffffffffd931d]        # 0x140102109
+   140128dec:	48 8b 8d a0 07 00 00 	mov    rcx,QWORD PTR [rbp+0x7a0]
+   140128df3:	e8 c0 5c fd ff       	call   0x1400feab8
+   140128df8:	90                   	nop
+   140128df9:	48 8d 8d 48 07 00 00 	lea    rcx,[rbp+0x748]
+   140128e00:	e8 c2 9d fd ff       	call   0x140102bc7
+   140128e05:	90                   	nop
+   140128e06:	48 8d 8d 08 07 00 00 	lea    rcx,[rbp+0x708]
+   140128e0d:	e8 b5 9d fd ff       	call   0x140102bc7
+   140128e12:	90                   	nop
+   140128e13:	48 8d 0d ee 9f 1e 00 	lea    rcx,[rip+0x1e9fee]        # 0x140312e08
+   140128e1a:	e8 55 55 fd ff       	call   0x1400fe374
+   140128e1f:	90                   	nop
+   140128e20:	48 8d 8d 88 01 00 00 	lea    rcx,[rbp+0x188]
+   140128e27:	e8 9b 9d fd ff       	call   0x140102bc7
+   140128e2c:	90                   	nop
+   140128e2d:	48 8d 8d 48 01 00 00 	lea    rcx,[rbp+0x148]
+   140128e34:	e8 8e 9d fd ff       	call   0x140102bc7
+   140128e39:	90                   	nop
+   140128e3a:	48 8d 8d 08 01 00 00 	lea    rcx,[rbp+0x108]
+   140128e41:	e8 81 9d fd ff       	call   0x140102bc7
+   140128e46:	90                   	nop
+   140128e47:	48 8d 8d c8 00 00 00 	lea    rcx,[rbp+0xc8]
+   140128e4e:	e8 74 9d fd ff       	call   0x140102bc7
+   140128e53:	90                   	nop
+   140128e54:	48 8d 8d 88 00 00 00 	lea    rcx,[rbp+0x88]
+   140128e5b:	e8 67 9d fd ff       	call   0x140102bc7
+   140128e60:	90                   	nop
+   140128e61:	48 8d 4d 48          	lea    rcx,[rbp+0x48]
+   140128e65:	e8 5d 9d fd ff       	call   0x140102bc7
+   140128e6a:	90                   	nop
+   140128e6b:	48 8d 4d 08          	lea    rcx,[rbp+0x8]
+   140128e6f:	e8 53 9d fd ff       	call   0x140102bc7
+   140128e74:	90                   	nop
+   140128e75:	33 c0                	xor    eax,eax
+   140128e77:	8b f8                	mov    edi,eax
+   140128e79:	48 8d 4d e0          	lea    rcx,[rbp-0x20]
+   140128e7d:	48 8d 15 cc 7a 1e 00 	lea    rdx,[rip+0x1e7acc]        # 0x140310950
+   140128e84:	e8 ed 8e fd ff       	call   0x140101d76
+   140128e89:	8b c7                	mov    eax,edi
+   140128e8b:	48 8b 8d a8 07 00 00 	mov    rcx,QWORD PTR [rbp+0x7a8]
+   140128e92:	48 33 cd             	xor    rcx,rbp
+   140128e95:	e8 fa 8e fd ff       	call   0x140101d94
+   140128e9a:	48 8d a5 b8 07 00 00 	lea    rsp,[rbp+0x7b8]
+   140128ea1:	5f                   	pop    rdi
+   140128ea2:	5d                   	pop    rbp
+   140128ea3:	c3                   	ret
+   140128ea4:	cc                   	int3
+   140128ea5:	cc                   	int3
+   140128ea6:	cc                   	int3
+   140128ea7:	cc                   	int3
+   140128ea8:	cc                   	int3
+   140128ea9:	cc                   	int3
+   140128eaa:	cc                   	int3
+   140128eab:	cc                   	int3
+   140128eac:	cc                   	int3
+   140128ead:	cc                   	int3
+   140128eae:	cc                   	int3
+   140128eaf:	cc                   	int3
+   140128eb0:	cc                   	int3
+   140128eb1:	cc                   	int3
+   140128eb2:	cc                   	int3
+   140128eb3:	cc                   	int3
+   140128eb4:	cc                   	int3
+   140128eb5:	cc                   	int3
+   140128eb6:	cc                   	int3
+   140128eb7:	cc                   	int3
+   140128eb8:	cc                   	int3
+   140128eb9:	cc                   	int3
+   140128eba:	cc                   	int3
+   140128ebb:	cc                   	int3
+   140128ebc:	cc                   	int3
+   140128ebd:	cc                   	int3
+   140128ebe:	cc                   	int3
+   140128ebf:	cc                   	int3
+   140128ec0:	cc                   	int3
+   140128ec1:	cc                   	int3
+   140128ec2:	cc                   	int3
+   140128ec3:	cc                   	int3
+   140128ec4:	cc                   	int3
+   140128ec5:	cc                   	int3
+   140128ec6:	cc                   	int3
+   140128ec7:	cc                   	int3
+   140128ec8:	cc                   	int3
+   140128ec9:	cc                   	int3
+   140128eca:	cc                   	int3
+   140128ecb:	cc                   	int3
+   140128ecc:	cc                   	int3
+   140128ecd:	cc                   	int3
+   140128ece:	cc                   	int3
+   140128ecf:	cc                   	int3
+   140128ed0:	cc                   	int3
+   140128ed1:	cc                   	int3
+   140128ed2:	cc                   	int3
+   140128ed3:	cc                   	int3
+   140128ed4:	cc                   	int3
+   140128ed5:	cc                   	int3
+   140128ed6:	cc                   	int3
+   140128ed7:	cc                   	int3
+   140128ed8:	cc                   	int3
+   140128ed9:	cc                   	int3
+   140128eda:	cc                   	int3
+   140128edb:	cc                   	int3
+   140128edc:	cc                   	int3
+   140128edd:	cc                   	int3
+   140128ede:	cc                   	int3
+   140128edf:	cc                   	int3
+   140128ee0:	cc                   	int3
+   140128ee1:	cc                   	int3
+   140128ee2:	cc                   	int3
+   140128ee3:	cc                   	int3
+   140128ee4:	cc                   	int3
+   140128ee5:	cc                   	int3
+   140128ee6:	cc                   	int3
+   140128ee7:	cc                   	int3
+   140128ee8:	cc                   	int3
+   140128ee9:	cc                   	int3
+   140128eea:	cc                   	int3
+   140128eeb:	cc                   	int3
+   140128eec:	cc                   	int3
+   140128eed:	cc                   	int3
+   140128eee:	cc                   	int3
+   140128eef:	cc                   	int3
+   140128ef0:	cc                   	int3
+   140128ef1:	cc                   	int3
+   140128ef2:	cc                   	int3
+   140128ef3:	cc                   	int3
+   140128ef4:	cc                   	int3
+   140128ef5:	cc                   	int3
+   140128ef6:	cc                   	int3
+   140128ef7:	cc                   	int3
+   140128ef8:	cc                   	int3
+   140128ef9:	cc                   	int3
+   140128efa:	cc                   	int3
+   140128efb:	cc                   	int3
+   140128efc:	cc                   	int3
+   140128efd:	cc                   	int3
+   140128efe:	cc                   	int3
+   140128eff:	cc                   	int3
+   140128f00:	cc                   	int3
+   140128f01:	cc                   	int3
+   140128f02:	cc                   	int3
+   140128f03:	cc                   	int3
+   140128f04:	cc                   	int3
+   140128f05:	cc                   	int3
+   140128f06:	cc                   	int3
+   140128f07:	cc                   	int3
+   140128f08:	cc                   	int3
+   140128f09:	cc                   	int3
+   140128f0a:	cc                   	int3
+   140128f0b:	cc                   	int3
+   140128f0c:	cc                   	int3
+   140128f0d:	cc                   	int3
+   140128f0e:	cc                   	int3
+   140128f0f:	cc                   	int3
+   140128f10:	cc                   	int3
+   140128f11:	cc                   	int3
+   140128f12:	cc                   	int3
+   140128f13:	cc                   	int3
+   140128f14:	cc                   	int3
+   140128f15:	cc                   	int3
+   140128f16:	cc                   	int3
+   140128f17:	cc                   	int3
+   140128f18:	cc                   	int3
+   140128f19:	cc                   	int3
+   140128f1a:	cc                   	int3
+   140128f1b:	cc                   	int3
+   140128f1c:	cc                   	int3
+   140128f1d:	cc                   	int3
+   140128f1e:	cc                   	int3
+   140128f1f:	cc                   	int3
+   140128f20:	cc                   	int3
+   140128f21:	cc                   	int3
+   140128f22:	cc                   	int3
+   140128f23:	cc                   	int3
+   140128f24:	cc                   	int3
+   140128f25:	cc                   	int3
+   140128f26:	cc                   	int3
+   140128f27:	cc                   	int3
+   140128f28:	cc                   	int3
+   140128f29:	cc                   	int3
+   140128f2a:	cc                   	int3
+   140128f2b:	cc                   	int3
+   140128f2c:	cc                   	int3
+   140128f2d:	cc                   	int3
+   140128f2e:	cc                   	int3
+   140128f2f:	cc                   	int3
+   140128f30:	cc                   	int3
+   140128f31:	cc                   	int3
+   140128f32:	cc                   	int3
+   140128f33:	cc                   	int3
+   140128f34:	cc                   	int3
+   140128f35:	cc                   	int3
+   140128f36:	cc                   	int3
+   140128f37:	cc                   	int3
+   140128f38:	cc                   	int3
+   140128f39:	cc                   	int3
+   140128f3a:	cc                   	int3
+   140128f3b:	cc                   	int3
+   140128f3c:	cc                   	int3
+   140128f3d:	cc                   	int3
+   140128f3e:	cc                   	int3
+   140128f3f:	cc                   	int3
+   140128f40:	cc                   	int3
+   140128f41:	cc                   	int3
+   140128f42:	cc                   	int3
+   140128f43:	cc                   	int3
+   140128f44:	cc                   	int3
+   140128f45:	cc                   	int3
+   140128f46:	cc                   	int3
+   140128f47:	cc                   	int3
+   140128f48:	cc                   	int3
+   140128f49:	cc                   	int3
+   140128f4a:	cc                   	int3
+   140128f4b:	cc                   	int3
+   140128f4c:	cc                   	int3
+   140128f4d:	cc                   	int3
+   140128f4e:	cc                   	int3
+   140128f4f:	cc                   	int3
+   140128f50:	cc                   	int3
+   140128f51:	cc                   	int3
+   140128f52:	cc                   	int3
+   140128f53:	cc                   	int3
+   140128f54:	cc                   	int3
+   140128f55:	cc                   	int3
+   140128f56:	cc                   	int3
+   140128f57:	cc                   	int3
+   140128f58:	cc                   	int3
+   140128f59:	cc                   	int3
+   140128f5a:	cc                   	int3
+   140128f5b:	cc                   	int3
+   140128f5c:	cc                   	int3
+   140128f5d:	cc                   	int3
+   140128f5e:	cc                   	int3
+   140128f5f:	cc                   	int3
+   140128f60:	cc                   	int3
+   140128f61:	cc                   	int3
+   140128f62:	cc                   	int3
+   140128f63:	cc                   	int3
+   140128f64:	cc                   	int3
+   140128f65:	cc                   	int3
+   140128f66:	cc                   	int3
+   140128f67:	cc                   	int3
+   140128f68:	cc                   	int3
+   140128f69:	cc                   	int3
+   140128f6a:	cc                   	int3
+   140128f6b:	cc                   	int3
+   140128f6c:	cc                   	int3
+   140128f6d:	cc                   	int3
+   140128f6e:	cc                   	int3
+   140128f6f:	cc                   	int3
+   140128f70:	cc                   	int3
+   140128f71:	cc                   	int3
+   140128f72:	cc                   	int3
+   140128f73:	cc                   	int3
+   140128f74:	cc                   	int3
+   140128f75:	cc                   	int3
+   140128f76:	cc                   	int3
+   140128f77:	cc                   	int3
+   140128f78:	cc                   	int3
+   140128f79:	cc                   	int3
+   140128f7a:	cc                   	int3
+   140128f7b:	cc                   	int3
+   140128f7c:	cc                   	int3
+   140128f7d:	cc                   	int3
+   140128f7e:	cc                   	int3
+   140128f7f:	cc                   	int3
+   140128f80:	cc                   	int3
+   140128f81:	cc                   	int3
+   140128f82:	cc                   	int3
+   140128f83:	cc                   	int3
+   140128f84:	cc                   	int3
+   140128f85:	cc                   	int3
+   140128f86:	cc                   	int3
+   140128f87:	cc                   	int3
+   140128f88:	cc                   	int3
+   140128f89:	cc                   	int3
+   140128f8a:	cc                   	int3
+   140128f8b:	cc                   	int3
+   140128f8c:	cc                   	int3
+   140128f8d:	cc                   	int3
+   140128f8e:	cc                   	int3
+   140128f8f:	cc                   	int3
+   140128f90:	cc                   	int3
+   140128f91:	cc                   	int3
+   140128f92:	cc                   	int3
+   140128f93:	cc                   	int3
+   140128f94:	cc                   	int3
+   140128f95:	cc                   	int3
+   140128f96:	cc                   	int3
+   140128f97:	cc                   	int3
+   140128f98:	cc                   	int3
+   140128f99:	cc                   	int3
+   140128f9a:	cc                   	int3
+   140128f9b:	cc                   	int3
+   140128f9c:	cc                   	int3
+   140128f9d:	cc                   	int3
+   140128f9e:	cc                   	int3
+   140128f9f:	cc                   	int3
+   140128fa0:	cc                   	int3
+   140128fa1:	cc                   	int3
+   140128fa2:	cc                   	int3
+   140128fa3:	cc                   	int3
+   140128fa4:	cc                   	int3
+   140128fa5:	cc                   	int3
+   140128fa6:	cc                   	int3
+   140128fa7:	cc                   	int3
+   140128fa8:	cc                   	int3
+   140128fa9:	cc                   	int3
+   140128faa:	cc                   	int3
+   140128fab:	cc                   	int3
+   140128fac:	cc                   	int3
+   140128fad:	cc                   	int3
+   140128fae:	cc                   	int3
+   140128faf:	cc                   	int3
+   140128fb0:	4c 89 44 24 18       	mov    QWORD PTR [rsp+0x18],r8
+   140128fb5:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140128fba:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140128fbf:	4c 89 4c 24 20       	mov    QWORD PTR [rsp+0x20],r9
+   140128fc4:	55                   	push   rbp
+   140128fc5:	57                   	push   rdi
+   140128fc6:	48 81 ec 58 01 00 00 	sub    rsp,0x158
+   140128fcd:	48 8d 6c 24 30       	lea    rbp,[rsp+0x30]
+   140128fd2:	48 8d 7c 24 30       	lea    rdi,[rsp+0x30]
+   140128fd7:	b9 1a 00 00 00       	mov    ecx,0x1a
+   140128fdc:	b8 cc cc cc cc       	mov    eax,0xcccccccc
+   140128fe1:	f3 ab                	rep stos DWORD PTR es:[rdi],eax
+   140128fe3:	48 8b 8c 24 78 01 00 	mov    rcx,QWORD PTR [rsp+0x178]
+   140128fea:	00 
+   140128feb:	48 8b 05 8e c0 23 00 	mov    rax,QWORD PTR [rip+0x23c08e]        # 0x140365080
+   140128ff2:	48 33 c5             	xor    rax,rbp
+   140128ff5:	48 89 85 18 01 00 00 	mov    QWORD PTR [rbp+0x118],rax
+   140128ffc:	48 8d 0d 20 b0 25 00 	lea    rcx,[rip+0x25b020]        # 0x140384023
+   140129003:	e8 44 49 fd ff       	call   0x1400fd94c
+   140129008:	90                   	nop
+   140129009:	48 8d 85 58 01 00 00 	lea    rax,[rbp+0x158]
+   140129010:	48 89 45 28          	mov    QWORD PTR [rbp+0x28],rax
+   140129014:	48 8b 45 28          	mov    rax,QWORD PTR [rbp+0x28]
+   140129018:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   14012901d:	45 33 c9             	xor    r9d,r9d
+   140129020:	4c 8b 85 50 01 00 00 	mov    r8,QWORD PTR [rbp+0x150]
+   140129027:	48 8b 95 48 01 00 00 	mov    rdx,QWORD PTR [rbp+0x148]
+   14012902e:	48 8b 8d 40 01 00 00 	mov    rcx,QWORD PTR [rbp+0x140]
+   140129035:	e8 a7 81 fd ff       	call   0x1401011e1
+   14012903a:	89 45 04             	mov    DWORD PTR [rbp+0x4],eax
+   14012903d:	48 c7 45 28 00 00 00 	mov    QWORD PTR [rbp+0x28],0x0
+   140129044:	00 
+   140129045:	8b 45 04             	mov    eax,DWORD PTR [rbp+0x4]
+   140129048:	8b f8                	mov    edi,eax
+   14012904a:	48 8d 4d d0          	lea    rcx,[rbp-0x30]
+   14012904e:	48 8d 15 5b 65 1e 00 	lea    rdx,[rip+0x1e655b]        # 0x14030f5b0
+   140129055:	e8 1c 8d fd ff       	call   0x140101d76
+   14012905a:	8b c7                	mov    eax,edi
+   14012905c:	48 8b 8d 18 01 00 00 	mov    rcx,QWORD PTR [rbp+0x118]
+   140129063:	48 33 cd             	xor    rcx,rbp
+   140129066:	e8 29 8d fd ff       	call   0x140101d94
+   14012906b:	48 8d a5 28 01 00 00 	lea    rsp,[rbp+0x128]
+   140129072:	5f                   	pop    rdi
+   140129073:	5d                   	pop    rbp
+   140129074:	c3                   	ret
+   140129075:	cc                   	int3
+   140129076:	cc                   	int3
+   140129077:	cc                   	int3
+   140129078:	cc                   	int3
+   140129079:	cc                   	int3
+   14012907a:	cc                   	int3
+   14012907b:	cc                   	int3
+   14012907c:	cc                   	int3
+   14012907d:	cc                   	int3
+   14012907e:	cc                   	int3
+   14012907f:	cc                   	int3
+   140129080:	cc                   	int3
+   140129081:	cc                   	int3
+   140129082:	cc                   	int3
+   140129083:	cc                   	int3
+   140129084:	cc                   	int3
+   140129085:	cc                   	int3
+   140129086:	cc                   	int3
+   140129087:	cc                   	int3
+   140129088:	cc                   	int3
+   140129089:	cc                   	int3
+   14012908a:	cc                   	int3
+   14012908b:	cc                   	int3
+   14012908c:	cc                   	int3
+   14012908d:	cc                   	int3
+   14012908e:	cc                   	int3
+   14012908f:	cc                   	int3
+   140129090:	cc                   	int3
+   140129091:	cc                   	int3
+   140129092:	cc                   	int3
+   140129093:	cc                   	int3
+   140129094:	cc                   	int3
+   140129095:	cc                   	int3
+   140129096:	cc                   	int3
+   140129097:	cc                   	int3
+   140129098:	cc                   	int3
+   140129099:	cc                   	int3
+   14012909a:	cc                   	int3
+   14012909b:	cc                   	int3
+   14012909c:	cc                   	int3
+   14012909d:	cc                   	int3
+   14012909e:	cc                   	int3
+   14012909f:	cc                   	int3
+   1401290a0:	cc                   	int3
+   1401290a1:	cc                   	int3
+   1401290a2:	cc                   	int3
+   1401290a3:	cc                   	int3
+   1401290a4:	cc                   	int3
+   1401290a5:	cc                   	int3
+   1401290a6:	ff 25 54 8f 25 00    	jmp    QWORD PTR [rip+0x258f54]        # 0x140382000
+   1401290ac:	cc                   	int3
+   1401290ad:	cc                   	int3
+   1401290ae:	cc                   	int3
+   1401290af:	cc                   	int3
+   1401290b0:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401290b5:	48 83 ec 48          	sub    rsp,0x48
+   1401290b9:	48 8d 05 6c bf 23 00 	lea    rax,[rip+0x23bf6c]        # 0x14036502c
+   1401290c0:	b9 01 00 00 00       	mov    ecx,0x1
+   1401290c5:	f0 0f c1 08          	lock xadd DWORD PTR [rax],ecx
+   1401290c9:	ff c1                	inc    ecx
+   1401290cb:	8b c1                	mov    eax,ecx
+   1401290cd:	85 c0                	test   eax,eax
+   1401290cf:	75 59                	jne    0x14012912a
+   1401290d1:	48 8d 05 28 ea 23 00 	lea    rax,[rip+0x23ea28]        # 0x140367b00
+   1401290d8:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+   1401290dd:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+   1401290e2:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   1401290e7:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+   1401290ec:	48 05 40 01 00 00    	add    rax,0x140
+   1401290f2:	48 89 44 24 30       	mov    QWORD PTR [rsp+0x30],rax
+   1401290f7:	eb 0e                	jmp    0x140129107
+   1401290f9:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+   1401290fe:	48 83 c0 28          	add    rax,0x28
+   140129102:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   140129107:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   14012910c:	48 39 44 24 20       	cmp    QWORD PTR [rsp+0x20],rax
+   140129111:	74 17                	je     0x14012912a
+   140129113:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+   140129118:	48 89 44 24 38       	mov    QWORD PTR [rsp+0x38],rax
+   14012911d:	48 8b 4c 24 38       	mov    rcx,QWORD PTR [rsp+0x38]
+   140129122:	e8 0c 93 fd ff       	call   0x140102433
+   140129127:	90                   	nop
+   140129128:	eb cf                	jmp    0x1401290f9
+   14012912a:	48 8b 44 24 50       	mov    rax,QWORD PTR [rsp+0x50]
+   14012912f:	48 83 c4 48          	add    rsp,0x48
+   140129133:	c3                   	ret
+   140129134:	cc                   	int3
+   140129135:	cc                   	int3
+   140129136:	cc                   	int3
+   140129137:	cc                   	int3
+   140129138:	cc                   	int3
+   140129139:	cc                   	int3
+   14012913a:	cc                   	int3
+   14012913b:	cc                   	int3
+   14012913c:	cc                   	int3
+   14012913d:	cc                   	int3
+   14012913e:	cc                   	int3
+   14012913f:	cc                   	int3
+   140129140:	cc                   	int3
+   140129141:	cc                   	int3
+   140129142:	cc                   	int3
+   140129143:	cc                   	int3
+   140129144:	cc                   	int3
+   140129145:	cc                   	int3
+   140129146:	cc                   	int3
+   140129147:	cc                   	int3
+   140129148:	cc                   	int3
+   140129149:	cc                   	int3
+   14012914a:	cc                   	int3
+   14012914b:	cc                   	int3
+   14012914c:	cc                   	int3
+   14012914d:	cc                   	int3
+   14012914e:	cc                   	int3
+   14012914f:	cc                   	int3
+   140129150:	cc                   	int3
+   140129151:	cc                   	int3
+   140129152:	cc                   	int3
+   140129153:	cc                   	int3
+   140129154:	cc                   	int3
+   140129155:	cc                   	int3
+   140129156:	cc                   	int3
+   140129157:	cc                   	int3
+   140129158:	cc                   	int3
+   140129159:	cc                   	int3
+   14012915a:	cc                   	int3
+   14012915b:	cc                   	int3
+   14012915c:	cc                   	int3
+   14012915d:	cc                   	int3
+   14012915e:	cc                   	int3
+   14012915f:	cc                   	int3
+   140129160:	89 54 24 10          	mov    DWORD PTR [rsp+0x10],edx
+   140129164:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140129169:	48 83 ec 28          	sub    rsp,0x28
+   14012916d:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129172:	8b 4c 24 38          	mov    ecx,DWORD PTR [rsp+0x38]
+   140129176:	89 08                	mov    DWORD PTR [rax],ecx
+   140129178:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   14012917d:	83 38 00             	cmp    DWORD PTR [rax],0x0
+   140129180:	75 08                	jne    0x14012918a
+   140129182:	e8 b0 93 fd ff       	call   0x140102537
+   140129187:	90                   	nop
+   140129188:	eb 2c                	jmp    0x1401291b6
+   14012918a:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   14012918f:	83 38 08             	cmp    DWORD PTR [rax],0x8
+   140129192:	7d 22                	jge    0x1401291b6
+   140129194:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129199:	48 63 00             	movsxd rax,DWORD PTR [rax]
+   14012919c:	48 6b c0 28          	imul   rax,rax,0x28
+   1401291a0:	48 8d 0d 59 e9 23 00 	lea    rcx,[rip+0x23e959]        # 0x140367b00
+   1401291a7:	48 03 c8             	add    rcx,rax
+   1401291aa:	48 8b c1             	mov    rax,rcx
+   1401291ad:	48 8b c8             	mov    rcx,rax
+   1401291b0:	e8 3d 79 fd ff       	call   0x140100af2
+   1401291b5:	90                   	nop
+   1401291b6:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401291bb:	48 83 c4 28          	add    rsp,0x28
+   1401291bf:	c3                   	ret
+   1401291c0:	cc                   	int3
+   1401291c1:	cc                   	int3
+   1401291c2:	cc                   	int3
+   1401291c3:	cc                   	int3
+   1401291c4:	cc                   	int3
+   1401291c5:	cc                   	int3
+   1401291c6:	cc                   	int3
+   1401291c7:	cc                   	int3
+   1401291c8:	cc                   	int3
+   1401291c9:	cc                   	int3
+   1401291ca:	cc                   	int3
+   1401291cb:	cc                   	int3
+   1401291cc:	cc                   	int3
+   1401291cd:	cc                   	int3
+   1401291ce:	cc                   	int3
+   1401291cf:	cc                   	int3
+   1401291d0:	cc                   	int3
+   1401291d1:	cc                   	int3
+   1401291d2:	cc                   	int3
+   1401291d3:	cc                   	int3
+   1401291d4:	cc                   	int3
+   1401291d5:	cc                   	int3
+   1401291d6:	cc                   	int3
+   1401291d7:	cc                   	int3
+   1401291d8:	cc                   	int3
+   1401291d9:	cc                   	int3
+   1401291da:	cc                   	int3
+   1401291db:	cc                   	int3
+   1401291dc:	cc                   	int3
+   1401291dd:	cc                   	int3
+   1401291de:	cc                   	int3
+   1401291df:	cc                   	int3
+   1401291e0:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401291e5:	48 83 ec 28          	sub    rsp,0x28
+   1401291e9:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401291ee:	c7 00 00 00 00 00    	mov    DWORD PTR [rax],0x0
+   1401291f4:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401291f9:	83 38 00             	cmp    DWORD PTR [rax],0x0
+   1401291fc:	75 08                	jne    0x140129206
+   1401291fe:	e8 34 93 fd ff       	call   0x140102537
+   140129203:	90                   	nop
+   140129204:	eb 1f                	jmp    0x140129225
+   140129206:	b8 28 00 00 00       	mov    eax,0x28
+   14012920b:	48 6b c0 00          	imul   rax,rax,0x0
+   14012920f:	48 8d 0d ea e8 23 00 	lea    rcx,[rip+0x23e8ea]        # 0x140367b00
+   140129216:	48 03 c8             	add    rcx,rax
+   140129219:	48 8b c1             	mov    rax,rcx
+   14012921c:	48 8b c8             	mov    rcx,rax
+   14012921f:	e8 ce 78 fd ff       	call   0x140100af2
+   140129224:	90                   	nop
+   140129225:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   14012922a:	48 83 c4 28          	add    rsp,0x28
+   14012922e:	c3                   	ret
+   14012922f:	cc                   	int3
+   140129230:	cc                   	int3
+   140129231:	cc                   	int3
+   140129232:	cc                   	int3
+   140129233:	cc                   	int3
+   140129234:	cc                   	int3
+   140129235:	cc                   	int3
+   140129236:	cc                   	int3
+   140129237:	cc                   	int3
+   140129238:	cc                   	int3
+   140129239:	cc                   	int3
+   14012923a:	cc                   	int3
+   14012923b:	cc                   	int3
+   14012923c:	cc                   	int3
+   14012923d:	cc                   	int3
+   14012923e:	cc                   	int3
+   14012923f:	cc                   	int3
+   140129240:	cc                   	int3
+   140129241:	cc                   	int3
+   140129242:	cc                   	int3
+   140129243:	cc                   	int3
+   140129244:	cc                   	int3
+   140129245:	cc                   	int3
+   140129246:	cc                   	int3
+   140129247:	cc                   	int3
+   140129248:	cc                   	int3
+   140129249:	cc                   	int3
+   14012924a:	cc                   	int3
+   14012924b:	cc                   	int3
+   14012924c:	cc                   	int3
+   14012924d:	cc                   	int3
+   14012924e:	cc                   	int3
+   14012924f:	cc                   	int3
+   140129250:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140129255:	48 83 ec 48          	sub    rsp,0x48
+   140129259:	48 8d 05 cc bd 23 00 	lea    rax,[rip+0x23bdcc]        # 0x14036502c
+   140129260:	b9 ff ff ff ff       	mov    ecx,0xffffffff
+   140129265:	f0 0f c1 08          	lock xadd DWORD PTR [rax],ecx
+   140129269:	ff c9                	dec    ecx
+   14012926b:	8b c1                	mov    eax,ecx
+   14012926d:	85 c0                	test   eax,eax
+   14012926f:	7d 59                	jge    0x1401292ca
+   140129271:	48 8d 05 88 e8 23 00 	lea    rax,[rip+0x23e888]        # 0x140367b00
+   140129278:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+   14012927d:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+   140129282:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   140129287:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+   14012928c:	48 05 40 01 00 00    	add    rax,0x140
+   140129292:	48 89 44 24 30       	mov    QWORD PTR [rsp+0x30],rax
+   140129297:	eb 0e                	jmp    0x1401292a7
+   140129299:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+   14012929e:	48 83 c0 28          	add    rax,0x28
+   1401292a2:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   1401292a7:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401292ac:	48 39 44 24 20       	cmp    QWORD PTR [rsp+0x20],rax
+   1401292b1:	74 17                	je     0x1401292ca
+   1401292b3:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+   1401292b8:	48 89 44 24 38       	mov    QWORD PTR [rsp+0x38],rax
+   1401292bd:	48 8b 4c 24 38       	mov    rcx,QWORD PTR [rsp+0x38]
+   1401292c2:	e8 7a 6a fd ff       	call   0x1400ffd41
+   1401292c7:	90                   	nop
+   1401292c8:	eb cf                	jmp    0x140129299
+   1401292ca:	48 83 c4 48          	add    rsp,0x48
+   1401292ce:	c3                   	ret
+   1401292cf:	cc                   	int3
+   1401292d0:	cc                   	int3
+   1401292d1:	cc                   	int3
+   1401292d2:	cc                   	int3
+   1401292d3:	cc                   	int3
+   1401292d4:	cc                   	int3
+   1401292d5:	cc                   	int3
+   1401292d6:	cc                   	int3
+   1401292d7:	cc                   	int3
+   1401292d8:	cc                   	int3
+   1401292d9:	cc                   	int3
+   1401292da:	cc                   	int3
+   1401292db:	cc                   	int3
+   1401292dc:	cc                   	int3
+   1401292dd:	cc                   	int3
+   1401292de:	cc                   	int3
+   1401292df:	cc                   	int3
+   1401292e0:	cc                   	int3
+   1401292e1:	cc                   	int3
+   1401292e2:	cc                   	int3
+   1401292e3:	cc                   	int3
+   1401292e4:	cc                   	int3
+   1401292e5:	cc                   	int3
+   1401292e6:	cc                   	int3
+   1401292e7:	cc                   	int3
+   1401292e8:	cc                   	int3
+   1401292e9:	cc                   	int3
+   1401292ea:	cc                   	int3
+   1401292eb:	cc                   	int3
+   1401292ec:	cc                   	int3
+   1401292ed:	cc                   	int3
+   1401292ee:	cc                   	int3
+   1401292ef:	cc                   	int3
+   1401292f0:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401292f5:	48 83 ec 28          	sub    rsp,0x28
+   1401292f9:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401292fe:	83 38 00             	cmp    DWORD PTR [rax],0x0
+   140129301:	75 08                	jne    0x14012930b
+   140129303:	e8 83 84 fd ff       	call   0x14010178b
+   140129308:	90                   	nop
+   140129309:	eb 2c                	jmp    0x140129337
+   14012930b:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129310:	83 38 08             	cmp    DWORD PTR [rax],0x8
+   140129313:	7d 22                	jge    0x140129337
+   140129315:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   14012931a:	48 63 00             	movsxd rax,DWORD PTR [rax]
+   14012931d:	48 6b c0 28          	imul   rax,rax,0x28
+   140129321:	48 8d 0d d8 e7 23 00 	lea    rcx,[rip+0x23e7d8]        # 0x140367b00
+   140129328:	48 03 c8             	add    rcx,rax
+   14012932b:	48 8b c1             	mov    rax,rcx
+   14012932e:	48 8b c8             	mov    rcx,rax
+   140129331:	e8 ca 5f fd ff       	call   0x1400ff300
+   140129336:	90                   	nop
+   140129337:	48 83 c4 28          	add    rsp,0x28
+   14012933b:	c3                   	ret
+   14012933c:	cc                   	int3
+   14012933d:	cc                   	int3
+   14012933e:	cc                   	int3
+   14012933f:	cc                   	int3
+   140129340:	cc                   	int3
+   140129341:	cc                   	int3
+   140129342:	cc                   	int3
+   140129343:	cc                   	int3
+   140129344:	cc                   	int3
+   140129345:	cc                   	int3
+   140129346:	cc                   	int3
+   140129347:	cc                   	int3
+   140129348:	cc                   	int3
+   140129349:	cc                   	int3
+   14012934a:	cc                   	int3
+   14012934b:	cc                   	int3
+   14012934c:	cc                   	int3
+   14012934d:	cc                   	int3
+   14012934e:	cc                   	int3
+   14012934f:	cc                   	int3
+   140129350:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140129355:	48 83 ec 48          	sub    rsp,0x48
+   140129359:	48 8d 05 cc bc 23 00 	lea    rax,[rip+0x23bccc]        # 0x14036502c
+   140129360:	b9 01 00 00 00       	mov    ecx,0x1
+   140129365:	f0 0f c1 08          	lock xadd DWORD PTR [rax],ecx
+   140129369:	ff c1                	inc    ecx
+   14012936b:	8b c1                	mov    eax,ecx
+   14012936d:	85 c0                	test   eax,eax
+   14012936f:	75 59                	jne    0x1401293ca
+   140129371:	48 8d 05 88 e7 23 00 	lea    rax,[rip+0x23e788]        # 0x140367b00
+   140129378:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+   14012937d:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+   140129382:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   140129387:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+   14012938c:	48 05 40 01 00 00    	add    rax,0x140
+   140129392:	48 89 44 24 30       	mov    QWORD PTR [rsp+0x30],rax
+   140129397:	eb 0e                	jmp    0x1401293a7
+   140129399:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+   14012939e:	48 83 c0 28          	add    rax,0x28
+   1401293a2:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   1401293a7:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401293ac:	48 39 44 24 20       	cmp    QWORD PTR [rsp+0x20],rax
+   1401293b1:	74 17                	je     0x1401293ca
+   1401293b3:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+   1401293b8:	48 89 44 24 38       	mov    QWORD PTR [rsp+0x38],rax
+   1401293bd:	48 8b 4c 24 38       	mov    rcx,QWORD PTR [rsp+0x38]
+   1401293c2:	e8 6c 90 fd ff       	call   0x140102433
+   1401293c7:	90                   	nop
+   1401293c8:	eb cf                	jmp    0x140129399
+   1401293ca:	48 83 c4 48          	add    rsp,0x48
+   1401293ce:	c3                   	ret
+   1401293cf:	cc                   	int3
+   1401293d0:	cc                   	int3
+   1401293d1:	cc                   	int3
+   1401293d2:	cc                   	int3
+   1401293d3:	cc                   	int3
+   1401293d4:	cc                   	int3
+   1401293d5:	cc                   	int3
+   1401293d6:	cc                   	int3
+   1401293d7:	cc                   	int3
+   1401293d8:	cc                   	int3
+   1401293d9:	cc                   	int3
+   1401293da:	cc                   	int3
+   1401293db:	cc                   	int3
+   1401293dc:	cc                   	int3
+   1401293dd:	cc                   	int3
+   1401293de:	cc                   	int3
+   1401293df:	cc                   	int3
+   1401293e0:	cc                   	int3
+   1401293e1:	cc                   	int3
+   1401293e2:	cc                   	int3
+   1401293e3:	cc                   	int3
+   1401293e4:	cc                   	int3
+   1401293e5:	cc                   	int3
+   1401293e6:	cc                   	int3
+   1401293e7:	cc                   	int3
+   1401293e8:	cc                   	int3
+   1401293e9:	cc                   	int3
+   1401293ea:	cc                   	int3
+   1401293eb:	cc                   	int3
+   1401293ec:	cc                   	int3
+   1401293ed:	cc                   	int3
+   1401293ee:	cc                   	int3
+   1401293ef:	cc                   	int3
+   1401293f0:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401293f5:	48 83 ec 48          	sub    rsp,0x48
+   1401293f9:	48 8d 05 2c bc 23 00 	lea    rax,[rip+0x23bc2c]        # 0x14036502c
+   140129400:	b9 ff ff ff ff       	mov    ecx,0xffffffff
+   140129405:	f0 0f c1 08          	lock xadd DWORD PTR [rax],ecx
+   140129409:	ff c9                	dec    ecx
+   14012940b:	8b c1                	mov    eax,ecx
+   14012940d:	85 c0                	test   eax,eax
+   14012940f:	7d 59                	jge    0x14012946a
+   140129411:	48 8d 05 e8 e6 23 00 	lea    rax,[rip+0x23e6e8]        # 0x140367b00
+   140129418:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+   14012941d:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+   140129422:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   140129427:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+   14012942c:	48 05 40 01 00 00    	add    rax,0x140
+   140129432:	48 89 44 24 30       	mov    QWORD PTR [rsp+0x30],rax
+   140129437:	eb 0e                	jmp    0x140129447
+   140129439:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+   14012943e:	48 83 c0 28          	add    rax,0x28
+   140129442:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+   140129447:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   14012944c:	48 39 44 24 20       	cmp    QWORD PTR [rsp+0x20],rax
+   140129451:	74 17                	je     0x14012946a
+   140129453:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+   140129458:	48 89 44 24 38       	mov    QWORD PTR [rsp+0x38],rax
+   14012945d:	48 8b 4c 24 38       	mov    rcx,QWORD PTR [rsp+0x38]
+   140129462:	e8 da 68 fd ff       	call   0x1400ffd41
+   140129467:	90                   	nop
+   140129468:	eb cf                	jmp    0x140129439
+   14012946a:	48 83 c4 48          	add    rsp,0x48
+   14012946e:	c3                   	ret
+   14012946f:	cc                   	int3
+   140129470:	cc                   	int3
+   140129471:	cc                   	int3
+   140129472:	cc                   	int3
+   140129473:	cc                   	int3
+   140129474:	cc                   	int3
+   140129475:	cc                   	int3
+   140129476:	cc                   	int3
+   140129477:	cc                   	int3
+   140129478:	cc                   	int3
+   140129479:	cc                   	int3
+   14012947a:	cc                   	int3
+   14012947b:	cc                   	int3
+   14012947c:	cc                   	int3
+   14012947d:	cc                   	int3
+   14012947e:	cc                   	int3
+   14012947f:	cc                   	int3
+   140129480:	cc                   	int3
+   140129481:	cc                   	int3
+   140129482:	cc                   	int3
+   140129483:	cc                   	int3
+   140129484:	cc                   	int3
+   140129485:	cc                   	int3
+   140129486:	cc                   	int3
+   140129487:	cc                   	int3
+   140129488:	cc                   	int3
+   140129489:	cc                   	int3
+   14012948a:	cc                   	int3
+   14012948b:	cc                   	int3
+   14012948c:	cc                   	int3
+   14012948d:	cc                   	int3
+   14012948e:	cc                   	int3
+   14012948f:	cc                   	int3
+   140129490:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140129495:	48 83 ec 28          	sub    rsp,0x28
+   140129499:	b8 28 00 00 00       	mov    eax,0x28
+   14012949e:	48 6b c0 00          	imul   rax,rax,0x0
+   1401294a2:	48 8d 0d 57 e6 23 00 	lea    rcx,[rip+0x23e657]        # 0x140367b00
+   1401294a9:	48 03 c8             	add    rcx,rax
+   1401294ac:	48 8b c1             	mov    rax,rcx
+   1401294af:	48 8b c8             	mov    rcx,rax
+   1401294b2:	e8 3b 76 fd ff       	call   0x140100af2
+   1401294b7:	90                   	nop
+   1401294b8:	48 83 c4 28          	add    rsp,0x28
+   1401294bc:	c3                   	ret
+   1401294bd:	cc                   	int3
+   1401294be:	cc                   	int3
+   1401294bf:	cc                   	int3
+   1401294c0:	cc                   	int3
+   1401294c1:	cc                   	int3
+   1401294c2:	cc                   	int3
+   1401294c3:	cc                   	int3
+   1401294c4:	cc                   	int3
+   1401294c5:	cc                   	int3
+   1401294c6:	cc                   	int3
+   1401294c7:	cc                   	int3
+   1401294c8:	cc                   	int3
+   1401294c9:	cc                   	int3
+   1401294ca:	cc                   	int3
+   1401294cb:	cc                   	int3
+   1401294cc:	cc                   	int3
+   1401294cd:	cc                   	int3
+   1401294ce:	cc                   	int3
+   1401294cf:	cc                   	int3
+   1401294d0:	89 54 24 10          	mov    DWORD PTR [rsp+0x10],edx
+   1401294d4:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401294d9:	48 83 ec 28          	sub    rsp,0x28
+   1401294dd:	83 7c 24 38 00       	cmp    DWORD PTR [rsp+0x38],0x0
+   1401294e2:	75 08                	jne    0x1401294ec
+   1401294e4:	e8 4e 90 fd ff       	call   0x140102537
+   1401294e9:	90                   	nop
+   1401294ea:	eb 30                	jmp    0x14012951c
+   1401294ec:	8b 44 24 38          	mov    eax,DWORD PTR [rsp+0x38]
+   1401294f0:	83 e0 07             	and    eax,0x7
+   1401294f3:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   1401294f8:	89 01                	mov    DWORD PTR [rcx],eax
+   1401294fa:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401294ff:	48 63 00             	movsxd rax,DWORD PTR [rax]
+   140129502:	48 6b c0 28          	imul   rax,rax,0x28
+   140129506:	48 8d 0d f3 e5 23 00 	lea    rcx,[rip+0x23e5f3]        # 0x140367b00
+   14012950d:	48 03 c8             	add    rcx,rax
+   140129510:	48 8b c1             	mov    rax,rcx
+   140129513:	48 8b c8             	mov    rcx,rax
+   140129516:	e8 d7 75 fd ff       	call   0x140100af2
+   14012951b:	90                   	nop
+   14012951c:	48 83 c4 28          	add    rsp,0x28
+   140129520:	c3                   	ret
+   140129521:	cc                   	int3
+   140129522:	cc                   	int3
+   140129523:	cc                   	int3
+   140129524:	cc                   	int3
+   140129525:	cc                   	int3
+   140129526:	cc                   	int3
+   140129527:	cc                   	int3
+   140129528:	cc                   	int3
+   140129529:	cc                   	int3
+   14012952a:	cc                   	int3
+   14012952b:	cc                   	int3
+   14012952c:	cc                   	int3
+   14012952d:	cc                   	int3
+   14012952e:	cc                   	int3
+   14012952f:	cc                   	int3
+   140129530:	cc                   	int3
+   140129531:	cc                   	int3
+   140129532:	cc                   	int3
+   140129533:	cc                   	int3
+   140129534:	cc                   	int3
+   140129535:	cc                   	int3
+   140129536:	cc                   	int3
+   140129537:	cc                   	int3
+   140129538:	cc                   	int3
+   140129539:	cc                   	int3
+   14012953a:	cc                   	int3
+   14012953b:	cc                   	int3
+   14012953c:	cc                   	int3
+   14012953d:	cc                   	int3
+   14012953e:	cc                   	int3
+   14012953f:	cc                   	int3
+   140129540:	89 4c 24 08          	mov    DWORD PTR [rsp+0x8],ecx
+   140129544:	48 83 ec 28          	sub    rsp,0x28
+   140129548:	83 7c 24 30 00       	cmp    DWORD PTR [rsp+0x30],0x0
+   14012954d:	75 08                	jne    0x140129557
+   14012954f:	e8 e3 8f fd ff       	call   0x140102537
+   140129554:	90                   	nop
+   140129555:	eb 23                	jmp    0x14012957a
+   140129557:	8b 44 24 30          	mov    eax,DWORD PTR [rsp+0x30]
+   14012955b:	83 e0 07             	and    eax,0x7
+   14012955e:	48 98                	cdqe
+   140129560:	48 6b c0 28          	imul   rax,rax,0x28
+   140129564:	48 8d 0d 95 e5 23 00 	lea    rcx,[rip+0x23e595]        # 0x140367b00
+   14012956b:	48 03 c8             	add    rcx,rax
+   14012956e:	48 8b c1             	mov    rax,rcx
+   140129571:	48 8b c8             	mov    rcx,rax
+   140129574:	e8 79 75 fd ff       	call   0x140100af2
+   140129579:	90                   	nop
+   14012957a:	48 83 c4 28          	add    rsp,0x28
+   14012957e:	c3                   	ret
+   14012957f:	cc                   	int3
+   140129580:	cc                   	int3
+   140129581:	cc                   	int3
+   140129582:	cc                   	int3
+   140129583:	cc                   	int3
+   140129584:	cc                   	int3
+   140129585:	cc                   	int3
+   140129586:	cc                   	int3
+   140129587:	cc                   	int3
+   140129588:	cc                   	int3
+   140129589:	cc                   	int3
+   14012958a:	cc                   	int3
+   14012958b:	cc                   	int3
+   14012958c:	cc                   	int3
+   14012958d:	cc                   	int3
+   14012958e:	cc                   	int3
+   14012958f:	cc                   	int3
+   140129590:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140129595:	48 83 ec 28          	sub    rsp,0x28
+   140129599:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   14012959e:	48 63 00             	movsxd rax,DWORD PTR [rax]
+   1401295a1:	48 6b c0 28          	imul   rax,rax,0x28
+   1401295a5:	48 8d 0d 54 e5 23 00 	lea    rcx,[rip+0x23e554]        # 0x140367b00
+   1401295ac:	48 03 c8             	add    rcx,rax
+   1401295af:	48 8b c1             	mov    rax,rcx
+   1401295b2:	48 8b c8             	mov    rcx,rax
+   1401295b5:	e8 46 5d fd ff       	call   0x1400ff300
+   1401295ba:	90                   	nop
+   1401295bb:	48 83 c4 28          	add    rsp,0x28
+   1401295bf:	c3                   	ret
+   1401295c0:	cc                   	int3
+   1401295c1:	cc                   	int3
+   1401295c2:	cc                   	int3
+   1401295c3:	cc                   	int3
+   1401295c4:	cc                   	int3
+   1401295c5:	cc                   	int3
+   1401295c6:	cc                   	int3
+   1401295c7:	cc                   	int3
+   1401295c8:	cc                   	int3
+   1401295c9:	cc                   	int3
+   1401295ca:	cc                   	int3
+   1401295cb:	cc                   	int3
+   1401295cc:	cc                   	int3
+   1401295cd:	cc                   	int3
+   1401295ce:	cc                   	int3
+   1401295cf:	cc                   	int3
+   1401295d0:	89 4c 24 08          	mov    DWORD PTR [rsp+0x8],ecx
+   1401295d4:	48 83 ec 28          	sub    rsp,0x28
+   1401295d8:	83 7c 24 30 00       	cmp    DWORD PTR [rsp+0x30],0x0
+   1401295dd:	75 08                	jne    0x1401295e7
+   1401295df:	e8 a7 81 fd ff       	call   0x14010178b
+   1401295e4:	90                   	nop
+   1401295e5:	eb 23                	jmp    0x14012960a
+   1401295e7:	8b 44 24 30          	mov    eax,DWORD PTR [rsp+0x30]
+   1401295eb:	83 e0 07             	and    eax,0x7
+   1401295ee:	48 98                	cdqe
+   1401295f0:	48 6b c0 28          	imul   rax,rax,0x28
+   1401295f4:	48 8d 0d 05 e5 23 00 	lea    rcx,[rip+0x23e505]        # 0x140367b00
+   1401295fb:	48 03 c8             	add    rcx,rax
+   1401295fe:	48 8b c1             	mov    rax,rcx
+   140129601:	48 8b c8             	mov    rcx,rax
+   140129604:	e8 f7 5c fd ff       	call   0x1400ff300
+   140129609:	90                   	nop
+   14012960a:	48 83 c4 28          	add    rsp,0x28
+   14012960e:	c3                   	ret
+   14012960f:	cc                   	int3
+   140129610:	cc                   	int3
+   140129611:	cc                   	int3
+   140129612:	cc                   	int3
+   140129613:	cc                   	int3
+   140129614:	cc                   	int3
+   140129615:	cc                   	int3
+   140129616:	cc                   	int3
+   140129617:	cc                   	int3
+   140129618:	cc                   	int3
+   140129619:	cc                   	int3
+   14012961a:	cc                   	int3
+   14012961b:	cc                   	int3
+   14012961c:	cc                   	int3
+   14012961d:	cc                   	int3
+   14012961e:	cc                   	int3
+   14012961f:	cc                   	int3
+   140129620:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140129625:	48 83 ec 28          	sub    rsp,0x28
+   140129629:	41 b8 01 00 00 00    	mov    r8d,0x1
+   14012962f:	48 8d 15 2a 9b 1e 00 	lea    rdx,[rip+0x1e9b2a]        # 0x140313160
+   140129636:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   14012963b:	e8 26 88 fd ff       	call   0x140101e66
+   140129640:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129645:	48 8d 0d 9c 8e 1e 00 	lea    rcx,[rip+0x1e8e9c]        # 0x1403124e8
+   14012964c:	48 89 08             	mov    QWORD PTR [rax],rcx
+   14012964f:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129654:	48 83 c4 28          	add    rsp,0x28
+   140129658:	c3                   	ret
+   140129659:	cc                   	int3
+   14012965a:	cc                   	int3
+   14012965b:	cc                   	int3
+   14012965c:	cc                   	int3
+   14012965d:	cc                   	int3
+   14012965e:	cc                   	int3
+   14012965f:	cc                   	int3
+   140129660:	cc                   	int3
+   140129661:	cc                   	int3
+   140129662:	cc                   	int3
+   140129663:	cc                   	int3
+   140129664:	cc                   	int3
+   140129665:	cc                   	int3
+   140129666:	cc                   	int3
+   140129667:	cc                   	int3
+   140129668:	cc                   	int3
+   140129669:	cc                   	int3
+   14012966a:	cc                   	int3
+   14012966b:	cc                   	int3
+   14012966c:	cc                   	int3
+   14012966d:	cc                   	int3
+   14012966e:	cc                   	int3
+   14012966f:	cc                   	int3
+   140129670:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140129675:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   14012967a:	48 83 ec 28          	sub    rsp,0x28
+   14012967e:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   140129683:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   140129688:	e8 7a 9b fd ff       	call   0x140103207
+   14012968d:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129692:	48 8d 0d e7 9a 1e 00 	lea    rcx,[rip+0x1e9ae7]        # 0x140313180
+   140129699:	48 89 08             	mov    QWORD PTR [rax],rcx
+   14012969c:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401296a1:	48 83 c4 28          	add    rsp,0x28
+   1401296a5:	c3                   	ret
+   1401296a6:	cc                   	int3
+   1401296a7:	cc                   	int3
+   1401296a8:	cc                   	int3
+   1401296a9:	cc                   	int3
+   1401296aa:	cc                   	int3
+   1401296ab:	cc                   	int3
+   1401296ac:	cc                   	int3
+   1401296ad:	cc                   	int3
+   1401296ae:	cc                   	int3
+   1401296af:	cc                   	int3
+   1401296b0:	cc                   	int3
+   1401296b1:	cc                   	int3
+   1401296b2:	cc                   	int3
+   1401296b3:	cc                   	int3
+   1401296b4:	cc                   	int3
+   1401296b5:	cc                   	int3
+   1401296b6:	cc                   	int3
+   1401296b7:	cc                   	int3
+   1401296b8:	cc                   	int3
+   1401296b9:	cc                   	int3
+   1401296ba:	cc                   	int3
+   1401296bb:	cc                   	int3
+   1401296bc:	cc                   	int3
+   1401296bd:	cc                   	int3
+   1401296be:	cc                   	int3
+   1401296bf:	cc                   	int3
+   1401296c0:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401296c5:	48 83 ec 28          	sub    rsp,0x28
+   1401296c9:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   1401296ce:	e8 9b 52 fd ff       	call   0x1400fe96e
+   1401296d3:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401296d8:	48 8d 0d a1 9a 1e 00 	lea    rcx,[rip+0x1e9aa1]        # 0x140313180
+   1401296df:	48 89 08             	mov    QWORD PTR [rax],rcx
+   1401296e2:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401296e7:	48 83 c4 28          	add    rsp,0x28
+   1401296eb:	c3                   	ret
+   1401296ec:	cc                   	int3
+   1401296ed:	cc                   	int3
+   1401296ee:	cc                   	int3
+   1401296ef:	cc                   	int3
+   1401296f0:	cc                   	int3
+   1401296f1:	cc                   	int3
+   1401296f2:	cc                   	int3
+   1401296f3:	cc                   	int3
+   1401296f4:	cc                   	int3
+   1401296f5:	cc                   	int3
+   1401296f6:	cc                   	int3
+   1401296f7:	cc                   	int3
+   1401296f8:	cc                   	int3
+   1401296f9:	cc                   	int3
+   1401296fa:	cc                   	int3
+   1401296fb:	cc                   	int3
+   1401296fc:	cc                   	int3
+   1401296fd:	cc                   	int3
+   1401296fe:	cc                   	int3
+   1401296ff:	cc                   	int3
+   140129700:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   140129705:	57                   	push   rdi
+   140129706:	48 8b 44 24 10       	mov    rax,QWORD PTR [rsp+0x10]
+   14012970b:	48 8d 0d 9e 8d 1e 00 	lea    rcx,[rip+0x1e8d9e]        # 0x1403124b0
+   140129712:	48 89 08             	mov    QWORD PTR [rax],rcx
+   140129715:	48 8b 44 24 10       	mov    rax,QWORD PTR [rsp+0x10]
+   14012971a:	48 83 c0 08          	add    rax,0x8
+   14012971e:	48 8b f8             	mov    rdi,rax
+   140129721:	33 c0                	xor    eax,eax
+   140129723:	b9 10 00 00 00       	mov    ecx,0x10
+   140129728:	f3 aa                	rep stos BYTE PTR es:[rdi],al
+   14012972a:	48 8b 44 24 10       	mov    rax,QWORD PTR [rsp+0x10]
+   14012972f:	5f                   	pop    rdi
+   140129730:	c3                   	ret
+   140129731:	cc                   	int3
+   140129732:	cc                   	int3
+   140129733:	cc                   	int3
+   140129734:	cc                   	int3
+   140129735:	cc                   	int3
+   140129736:	cc                   	int3
+   140129737:	cc                   	int3
+   140129738:	cc                   	int3
+   140129739:	cc                   	int3
+   14012973a:	cc                   	int3
+   14012973b:	cc                   	int3
+   14012973c:	cc                   	int3
+   14012973d:	cc                   	int3
+   14012973e:	cc                   	int3
+   14012973f:	cc                   	int3
+   140129740:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140129745:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   14012974a:	48 83 ec 28          	sub    rsp,0x28
+   14012974e:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   140129753:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   140129758:	e8 34 43 fd ff       	call   0x1400fda91
+   14012975d:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129762:	48 8d 0d 6f 9a 1e 00 	lea    rcx,[rip+0x1e9a6f]        # 0x1403131d8
+   140129769:	48 89 08             	mov    QWORD PTR [rax],rcx
+   14012976c:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129771:	48 83 c4 28          	add    rsp,0x28
+   140129775:	c3                   	ret
+   140129776:	cc                   	int3
+   140129777:	cc                   	int3
+   140129778:	cc                   	int3
+   140129779:	cc                   	int3
+   14012977a:	cc                   	int3
+   14012977b:	cc                   	int3
+   14012977c:	cc                   	int3
+   14012977d:	cc                   	int3
+   14012977e:	cc                   	int3
+   14012977f:	cc                   	int3
+   140129780:	cc                   	int3
+   140129781:	cc                   	int3
+   140129782:	cc                   	int3
+   140129783:	cc                   	int3
+   140129784:	cc                   	int3
+   140129785:	cc                   	int3
+   140129786:	cc                   	int3
+   140129787:	cc                   	int3
+   140129788:	cc                   	int3
+   140129789:	cc                   	int3
+   14012978a:	cc                   	int3
+   14012978b:	cc                   	int3
+   14012978c:	cc                   	int3
+   14012978d:	cc                   	int3
+   14012978e:	cc                   	int3
+   14012978f:	cc                   	int3
+   140129790:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140129795:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   14012979a:	48 83 ec 28          	sub    rsp,0x28
+   14012979e:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   1401297a3:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   1401297a8:	e8 7d 63 fd ff       	call   0x1400ffb2a
+   1401297ad:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401297b2:	48 8d 0d 1f 9a 1e 00 	lea    rcx,[rip+0x1e9a1f]        # 0x1403131d8
+   1401297b9:	48 89 08             	mov    QWORD PTR [rax],rcx
+   1401297bc:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401297c1:	48 83 c4 28          	add    rsp,0x28
+   1401297c5:	c3                   	ret
+   1401297c6:	cc                   	int3
+   1401297c7:	cc                   	int3
+   1401297c8:	cc                   	int3
+   1401297c9:	cc                   	int3
+   1401297ca:	cc                   	int3
+   1401297cb:	cc                   	int3
+   1401297cc:	cc                   	int3
+   1401297cd:	cc                   	int3
+   1401297ce:	cc                   	int3
+   1401297cf:	cc                   	int3
+   1401297d0:	cc                   	int3
+   1401297d1:	cc                   	int3
+   1401297d2:	cc                   	int3
+   1401297d3:	cc                   	int3
+   1401297d4:	cc                   	int3
+   1401297d5:	cc                   	int3
+   1401297d6:	cc                   	int3
+   1401297d7:	cc                   	int3
+   1401297d8:	cc                   	int3
+   1401297d9:	cc                   	int3
+   1401297da:	cc                   	int3
+   1401297db:	cc                   	int3
+   1401297dc:	cc                   	int3
+   1401297dd:	cc                   	int3
+   1401297de:	cc                   	int3
+   1401297df:	cc                   	int3
+   1401297e0:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   1401297e5:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401297ea:	48 83 ec 28          	sub    rsp,0x28
+   1401297ee:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   1401297f3:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   1401297f8:	e8 94 42 fd ff       	call   0x1400fda91
+   1401297fd:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129802:	48 8d 0d ef 99 1e 00 	lea    rcx,[rip+0x1e99ef]        # 0x1403131f8
+   140129809:	48 89 08             	mov    QWORD PTR [rax],rcx
+   14012980c:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129811:	48 83 c4 28          	add    rsp,0x28
+   140129815:	c3                   	ret
+   140129816:	cc                   	int3
+   140129817:	cc                   	int3
+   140129818:	cc                   	int3
+   140129819:	cc                   	int3
+   14012981a:	cc                   	int3
+   14012981b:	cc                   	int3
+   14012981c:	cc                   	int3
+   14012981d:	cc                   	int3
+   14012981e:	cc                   	int3
+   14012981f:	cc                   	int3
+   140129820:	cc                   	int3
+   140129821:	cc                   	int3
+   140129822:	cc                   	int3
+   140129823:	cc                   	int3
+   140129824:	cc                   	int3
+   140129825:	cc                   	int3
+   140129826:	cc                   	int3
+   140129827:	cc                   	int3
+   140129828:	cc                   	int3
+   140129829:	cc                   	int3
+   14012982a:	cc                   	int3
+   14012982b:	cc                   	int3
+   14012982c:	cc                   	int3
+   14012982d:	cc                   	int3
+   14012982e:	cc                   	int3
+   14012982f:	cc                   	int3
+   140129830:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140129835:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   14012983a:	48 83 ec 28          	sub    rsp,0x28
+   14012983e:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   140129843:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   140129848:	e8 dd 62 fd ff       	call   0x1400ffb2a
+   14012984d:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129852:	48 8d 0d 9f 99 1e 00 	lea    rcx,[rip+0x1e999f]        # 0x1403131f8
+   140129859:	48 89 08             	mov    QWORD PTR [rax],rcx
+   14012985c:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129861:	48 83 c4 28          	add    rsp,0x28
+   140129865:	c3                   	ret
+   140129866:	cc                   	int3
+   140129867:	cc                   	int3
+   140129868:	cc                   	int3
+   140129869:	cc                   	int3
+   14012986a:	cc                   	int3
+   14012986b:	cc                   	int3
+   14012986c:	cc                   	int3
+   14012986d:	cc                   	int3
+   14012986e:	cc                   	int3
+   14012986f:	cc                   	int3
+   140129870:	cc                   	int3
+   140129871:	cc                   	int3
+   140129872:	cc                   	int3
+   140129873:	cc                   	int3
+   140129874:	cc                   	int3
+   140129875:	cc                   	int3
+   140129876:	cc                   	int3
+   140129877:	cc                   	int3
+   140129878:	cc                   	int3
+   140129879:	cc                   	int3
+   14012987a:	cc                   	int3
+   14012987b:	cc                   	int3
+   14012987c:	cc                   	int3
+   14012987d:	cc                   	int3
+   14012987e:	cc                   	int3
+   14012987f:	cc                   	int3
+   140129880:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140129885:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   14012988a:	48 83 ec 28          	sub    rsp,0x28
+   14012988e:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   140129893:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   140129898:	e8 6a 99 fd ff       	call   0x140103207
+   14012989d:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401298a2:	48 8d 0d 0f 99 1e 00 	lea    rcx,[rip+0x1e990f]        # 0x1403131b8
+   1401298a9:	48 89 08             	mov    QWORD PTR [rax],rcx
+   1401298ac:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401298b1:	48 83 c4 28          	add    rsp,0x28
+   1401298b5:	c3                   	ret
+   1401298b6:	cc                   	int3
+   1401298b7:	cc                   	int3
+   1401298b8:	cc                   	int3
+   1401298b9:	cc                   	int3
+   1401298ba:	cc                   	int3
+   1401298bb:	cc                   	int3
+   1401298bc:	cc                   	int3
+   1401298bd:	cc                   	int3
+   1401298be:	cc                   	int3
+   1401298bf:	cc                   	int3
+   1401298c0:	cc                   	int3
+   1401298c1:	cc                   	int3
+   1401298c2:	cc                   	int3
+   1401298c3:	cc                   	int3
+   1401298c4:	cc                   	int3
+   1401298c5:	cc                   	int3
+   1401298c6:	cc                   	int3
+   1401298c7:	cc                   	int3
+   1401298c8:	cc                   	int3
+   1401298c9:	cc                   	int3
+   1401298ca:	cc                   	int3
+   1401298cb:	cc                   	int3
+   1401298cc:	cc                   	int3
+   1401298cd:	cc                   	int3
+   1401298ce:	cc                   	int3
+   1401298cf:	cc                   	int3
+   1401298d0:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   1401298d5:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401298da:	48 83 ec 28          	sub    rsp,0x28
+   1401298de:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   1401298e3:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   1401298e8:	e8 3e 4d fd ff       	call   0x1400fe62b
+   1401298ed:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401298f2:	48 8d 0d bf 98 1e 00 	lea    rcx,[rip+0x1e98bf]        # 0x1403131b8
+   1401298f9:	48 89 08             	mov    QWORD PTR [rax],rcx
+   1401298fc:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129901:	48 83 c4 28          	add    rsp,0x28
+   140129905:	c3                   	ret
+   140129906:	cc                   	int3
+   140129907:	cc                   	int3
+   140129908:	cc                   	int3
+   140129909:	cc                   	int3
+   14012990a:	cc                   	int3
+   14012990b:	cc                   	int3
+   14012990c:	cc                   	int3
+   14012990d:	cc                   	int3
+   14012990e:	cc                   	int3
+   14012990f:	cc                   	int3
+   140129910:	cc                   	int3
+   140129911:	cc                   	int3
+   140129912:	cc                   	int3
+   140129913:	cc                   	int3
+   140129914:	cc                   	int3
+   140129915:	cc                   	int3
+   140129916:	cc                   	int3
+   140129917:	cc                   	int3
+   140129918:	cc                   	int3
+   140129919:	cc                   	int3
+   14012991a:	cc                   	int3
+   14012991b:	cc                   	int3
+   14012991c:	cc                   	int3
+   14012991d:	cc                   	int3
+   14012991e:	cc                   	int3
+   14012991f:	cc                   	int3
+   140129920:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140129925:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   14012992a:	48 83 ec 28          	sub    rsp,0x28
+   14012992e:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   140129933:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   140129938:	e8 54 41 fd ff       	call   0x1400fda91
+   14012993d:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129942:	48 8d 0d cf 98 1e 00 	lea    rcx,[rip+0x1e98cf]        # 0x140313218
+   140129949:	48 89 08             	mov    QWORD PTR [rax],rcx
+   14012994c:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129951:	48 83 c4 28          	add    rsp,0x28
+   140129955:	c3                   	ret
+   140129956:	cc                   	int3
+   140129957:	cc                   	int3
+   140129958:	cc                   	int3
+   140129959:	cc                   	int3
+   14012995a:	cc                   	int3
+   14012995b:	cc                   	int3
+   14012995c:	cc                   	int3
+   14012995d:	cc                   	int3
+   14012995e:	cc                   	int3
+   14012995f:	cc                   	int3
+   140129960:	cc                   	int3
+   140129961:	cc                   	int3
+   140129962:	cc                   	int3
+   140129963:	cc                   	int3
+   140129964:	cc                   	int3
+   140129965:	cc                   	int3
+   140129966:	cc                   	int3
+   140129967:	cc                   	int3
+   140129968:	cc                   	int3
+   140129969:	cc                   	int3
+   14012996a:	cc                   	int3
+   14012996b:	cc                   	int3
+   14012996c:	cc                   	int3
+   14012996d:	cc                   	int3
+   14012996e:	cc                   	int3
+   14012996f:	cc                   	int3
+   140129970:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   140129975:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   14012997a:	48 83 ec 28          	sub    rsp,0x28
+   14012997e:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   140129983:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   140129988:	e8 9d 61 fd ff       	call   0x1400ffb2a
+   14012998d:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   140129992:	48 8d 0d 7f 98 1e 00 	lea    rcx,[rip+0x1e987f]        # 0x140313218
+   140129999:	48 89 08             	mov    QWORD PTR [rax],rcx
+   14012999c:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401299a1:	48 83 c4 28          	add    rsp,0x28
+   1401299a5:	c3                   	ret
+   1401299a6:	cc                   	int3
+   1401299a7:	cc                   	int3
+   1401299a8:	cc                   	int3
+   1401299a9:	cc                   	int3
+   1401299aa:	cc                   	int3
+   1401299ab:	cc                   	int3
+   1401299ac:	cc                   	int3
+   1401299ad:	cc                   	int3
+   1401299ae:	cc                   	int3
+   1401299af:	cc                   	int3
+   1401299b0:	cc                   	int3
+   1401299b1:	cc                   	int3
+   1401299b2:	cc                   	int3
+   1401299b3:	cc                   	int3
+   1401299b4:	cc                   	int3
+   1401299b5:	cc                   	int3
+   1401299b6:	cc                   	int3
+   1401299b7:	cc                   	int3
+   1401299b8:	cc                   	int3
+   1401299b9:	cc                   	int3
+   1401299ba:	cc                   	int3
+   1401299bb:	cc                   	int3
+   1401299bc:	cc                   	int3
+   1401299bd:	cc                   	int3
+   1401299be:	cc                   	int3
+   1401299bf:	cc                   	int3
+   1401299c0:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+   1401299c5:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+   1401299ca:	48 83 ec 28          	sub    rsp,0x28
+   1401299ce:	48 8b 54 24 38       	mov    rdx,QWORD PTR [rsp+0x38]
+   1401299d3:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+   1401299d8:	e8 92 3a fd ff       	call   0x1400fd46f
+   1401299dd:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401299e2:	48 8d 0d 4f 98 1e 00 	lea    rcx,[rip+0x1e984f]        # 0x140313238
+   1401299e9:	48 89 08             	mov    QWORD PTR [rax],rcx
+   1401299ec:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+   1401299f1:	48 83 c4 28          	add    rsp,0x28
+   1401299f5:	c3                   	ret
+   1401299f6:	cc                   	int3
+   1401299f7:	cc                   	int3
+   1401299f8:	cc                   	int3
+   1401299f9:	cc                   	int3
+   1401299fa:	cc                   	int3
+   1401299fb:	cc                   	int3
+   1401299fc:	cc                   	int3
+   1401299fd:	cc                   	int3
+   1401299fe:	cc                   	int3
+   1401299ff:	cc                   	int3

@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69723a0e9bf7b8997653a68b
+
+urls:
+  page: https://crackmes.one/crackme/69723a0e9bf7b8997653a68b
+  download: https://crackmes.one/download/crackme/69723a0e9bf7b8997653a68b
+
+title: "CorpCons's CrackMePlease"
+author_on_site: "CorpCons"
+author_local: "corpcons"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/CrackMePlease.exe"
+  name: "CrackMePlease.exe"
+  sha256: "326b5c0e79584c0f20a66d153278d3717b68695a89c6dfc6f47940f4be079085"
+  md5: "3ef2ac871e03d3e206f160276d6fdb86"
+  size_bytes: 2655232
+
+status: solved
+solution_summary: "password 58040d5b5c = unhex(cryptedkey) XOR hex(SHA-256(.text du binaire)) ; pas de user ; tout patch du .text change la clé"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T16:54:48Z"

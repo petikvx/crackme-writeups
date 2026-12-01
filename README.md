@@ -137,7 +137,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [bytemomo](authors/bytemomo/README.md) | bytemomo | 1 (Pwn Flick) | 1 / 1 |
 | [doncris](authors/doncris/README.md) | DonCris | 7 (Existential Vending Machine + Time Rift 2026 + Santa's Secret Gift Vault + New Year's Resolution Vault 2026 + S.N.A.P. + Party Protocol 2026 + The Quantum Box) | 7 / 7 |
 | [lambogames](authors/lambogames/README.md) | Lambogames | 1 (Hide and C#) | 1 / 1 |
-| [corpcons](authors/corpcons/README.md) | CorpCons | 1 (EasyVM) | 1 / 1 |
+| [corpcons](authors/corpcons/README.md) | CorpCons | 2 (EasyVM, CrackMePlease) | 2 / 2 |
 | [openwiredsource](authors/openwiredsource/README.md) | OpenWiredSource | 1 (The Wired) | 1 / 1 |
 | [karity](authors/karity/README.md) | karity | 5 (karity's karity ×5 : E, I, A, F, H) | 5 / 5 |
 | [pavler](authors/pavler/README.md) | pavler | 1 (pavler6) | 1 / 1 |
@@ -502,6 +502,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [CorpCons's CrackMePlease](authors/corpcons/69723a0e9bf7b8997653a68b/) | CorpCons |
 | 2026-12-01 | [xEnsar69's Determinism2](authors/xensar69/69523d82044ecfaf9923f9ca/) | xEnsar69 |
 | 2026-12-01 | [karity's karity (H)](authors/karity/6a4e2253c630e9c9509785ca/) | karity |
 | 2026-12-01 | [Zexty's Extreme key validator](authors/zexty/6a820f7ddf981859694945a6/) | Zexty |
