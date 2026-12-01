@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a1ec0cad7ff92e1214c0283
+
+urls:
+  page: https://crackmes.one/crackme/6a1ec0cad7ff92e1214c0283
+  download: https://crackmes.one/download/crackme/6a1ec0cad7ff92e1214c0283
+
+title: "relunsec's JavyFlag"
+author_on_site: "relunsec"
+author_local: "relunsec"
+
+platform: "WebAssembly (WASI)"
+arch: "wasm32"
+language: "JavaScript (Javy 8.0.0 / QuickJS)"
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/flag.wasm"
+  name: "flag.wasm"
+  sha256: "f77349adb390932541d8c09370aaa5d5ec7deabca426111243335521a1f7ac85"
+  md5: "f339970726f951e1f5dbcf579105cd64"
+  size_bytes: 1261238
+
+status: solved
+solution_summary: "Flag RELUNSEC{j3vy_1s_4w3s0m3} : tableau flag_encoded_hex_bytes dans la source JS (section custom javy_source, brotli) et dans le bytecode QuickJS ; le programme n'affiche rien."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T08:38:23Z"
