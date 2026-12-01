@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6a820f7ddf981859694945a6:
+    sha256: "b47fb9e653a44df6845b5a1a11f81d1a1ced76e75752ed49c2c90200ee2c41fe"
+    path: "authors/zexty/6a820f7ddf981859694945a6/original/Extreme_key_validator.exe"
+    title: "Zexty's Extreme key validator"
+
+by_sha256:
+  b47fb9e653a44df6845b5a1a11f81d1a1ced76e75752ed49c2c90200ee2c41fe:
+    id: 6a820f7ddf981859694945a6
+    path: "authors/zexty/6a820f7ddf981859694945a6/original/Extreme_key_validator.exe"
+    page: https://crackmes.one/crackme/6a820f7ddf981859694945a6

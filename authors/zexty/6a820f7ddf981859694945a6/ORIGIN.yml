@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6a820f7ddf981859694945a6
+
+urls:
+  page: https://crackmes.one/crackme/6a820f7ddf981859694945a6
+  download: https://crackmes.one/download/crackme/6a820f7ddf981859694945a6
+
+title: "Zexty's Extreme key validator"
+author_on_site: "Zexty"
+author_local: "zexty"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/Extreme_key_validator.exe"
+  name: "Extreme_key_validator.exe"
+  sha256: "b47fb9e653a44df6845b5a1a11f81d1a1ced76e75752ed49c2c90200ee2c41fe"
+  md5: "d76dd28489b583c5a45e968645d6b6f0"
+  size_bytes: 717312
+
+status: solved
+solution_summary: "Clé unique N0VAX-7C4DE-Q9R2K : key[i]=(rotr8(E[i]^C[perm[i]],D[i])-B[i])&0xFF (5 tables de 15 octets dans une VM .NET obfusquée ; trace des handlers)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T14:53:33Z"

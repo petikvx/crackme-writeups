@@ -475,6 +475,8 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [zextey](authors/zextey/README.md) | Zextey | 1 (NeuroBoost Pro v1.0) | 1 / 1 |
 | [khanfuze](authors/khanfuze/README.md) | khanfuze | 1 (CM1_AntiDisassemblyDemo) | 1 / 1 |
 | [desync](authors/desync/README.md) | Desync | 1 (C# .NET Extended Obfuscation & Protection) | 1 / 1 |
+| [stackpointer7](authors/stackpointer7/README.md) | stackpointer7 | 1 (sparc_packed_crackme) | 1 / 1 |
+| [zexty](authors/zexty/README.md) | Zexty | 1 (Extreme key validator) | 1 / 1 |
 
 ## Mis de côté (PARKED — y revenir)
 
@@ -500,6 +502,8 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [Zexty's Extreme key validator](authors/zexty/6a820f7ddf981859694945a6/) | Zexty |
+| 2026-12-01 | [stackpointer7's sparc_packed_crackme](authors/stackpointer7/6b0740b52c7537120cbe8dc2/) | stackpointer7 |
 | 2026-12-01 | [karity's karity (F)](authors/karity/6a3ab0ed6840520e01b21f4b/) | karity |
 | 2026-12-01 | [Desync's C# .NET Extended Obfuscation & Protection](authors/desync/6a2c24c78a86e4c2c552541a/) | Desync |
 | 2026-12-01 | [khanfuze's CM1_AntiDisassemblyDemo](authors/khanfuze/6a26fb1be13aafcf3f84fa9a/) | khanfuze |

@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b0740b52c7537120cbe8dc2:
+    sha256: "34321e34a7de1af41701969496c017aa96836e81a49959179cf248c09ba0e24e"
+    path: "authors/stackpointer7/6b0740b52c7537120cbe8dc2/original/sparc_packed_crackme"
+    title: "stackpointer7's sparc_packed_crackme"
+
+by_sha256:
+  34321e34a7de1af41701969496c017aa96836e81a49959179cf248c09ba0e24e:
+    id: 6b0740b52c7537120cbe8dc2
+    path: "authors/stackpointer7/6b0740b52c7537120cbe8dc2/original/sparc_packed_crackme"
+    page: https://crackmes.one/crackme/6b0740b52c7537120cbe8dc2
