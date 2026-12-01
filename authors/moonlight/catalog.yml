@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69b02a0a0f5b9757a6a5f7ea:
+    sha256: "e3d729b694d7309c8694cf18aee91f935a3086430cb1608b641c9dc716ed065a"
+    path: "authors/moonlight/69b02a0a0f5b9757a6a5f7ea/original/Nebula.exe"
+    title: "Moonlight's Nebula"
+
+by_sha256:
+  e3d729b694d7309c8694cf18aee91f935a3086430cb1608b641c9dc716ed065a:
+    id: 69b02a0a0f5b9757a6a5f7ea
+    path: "authors/moonlight/69b02a0a0f5b9757a6a5f7ea/original/Nebula.exe"
+    page: https://crackmes.one/crackme/69b02a0a0f5b9757a6a5f7ea

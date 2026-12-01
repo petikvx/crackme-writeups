@@ -384,6 +384,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [white_canary](authors/white_canary/README.md) | White_Canary | 2 (Adversarial Mind, TooManyChecks) | 2 / 2 |
 | [n0sync_](authors/n0sync_/README.md) | n0sync_ | 1 (Complex) | 1 / 1 |
 | [rm7rv](authors/rm7rv/README.md) | rm7rv | 1 (my first crackme) | 1 / 1 |
+| [moonlight](authors/moonlight/README.md) | Moonlight | 1 (Nebula) | 1 / 1 |
 | [Demian](authors/Demian/README.md) | Demian | 1 (entry level crackme) | 1 / 1 |
 | [arasreal](authors/arasreal/README.md) | arasreal | 1 (SimpleCrackMe) | 1 / 1 |
 | [maxpsger](authors/maxpsger/README.md) | maxpsger | 1 (Easy crackme) | 1 / 1 |
@@ -484,6 +485,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-01 | [Moonlight's Nebula](authors/moonlight/69b02a0a0f5b9757a6a5f7ea/) | Moonlight |
 | 2026-12-01 | [kendinikaybet's WhoKnocks ?](authors/kendinikaybet/69a3f47818b5d7ee47093563/) | kendinikaybet |
 | 2026-11-25 | [MoonWare's .NET Framework](authors/moonware/6afa127e4b6d53e8802ed627/) | MoonWare |
 | 2026-11-25 | [ray33ee's shifty keygen](authors/ray33ee/6a7c9611184836c0dbe7d76d/) | ray33ee |

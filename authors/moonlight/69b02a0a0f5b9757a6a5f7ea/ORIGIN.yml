@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69b02a0a0f5b9757a6a5f7ea
+
+urls:
+  page: https://crackmes.one/crackme/69b02a0a0f5b9757a6a5f7ea
+  download: https://crackmes.one/download/crackme/69b02a0a0f5b9757a6a5f7ea
+
+title: "Moonlight's Nebula"
+author_on_site: "Moonlight"
+author_local: "moonlight"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/Nebula.exe"
+  name: "Nebula.exe"
+  sha256: "e3d729b694d7309c8694cf18aee91f935a3086430cb1608b641c9dc716ed065a"
+  md5: "f1a992fb57020ec248bfe7a282cd3bf4"
+  size_bytes: 991232
+
+status: solved
+solution_summary: "Keygen : 14 car. XXXX-XXXX-XXXX, somme f(c,i)=0x539 + 3 contraintes de paires ; ex. !\"!A-0A{R-%ZZS"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-01T00:42:12Z"
