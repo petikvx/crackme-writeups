@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6948fd2a0c16072f40f5a2e3
+
+urls:
+  page: https://crackmes.one/crackme/6948fd2a0c16072f40f5a2e3
+  download: https://crackmes.one/download/crackme/6948fd2a0c16072f40f5a2e3
+
+title: "vos9's Crackme EASY"
+author_on_site: "vos9"
+author_local: "vos9"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme-v3.exe"
+  name: "crackme-v3.exe"
+  sha256: "5957f33c3bb39c7b1126e8e574e027a49673da194a139fd10234757613db01c6"
+  md5: "8985d4f1ed2e6dcd62a1242fb7c891bb"
+  size_bytes: 51200
+
+status: pending
+solution_summary: ""
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-05T17:50:57Z"

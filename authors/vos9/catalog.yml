@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6948fd2a0c16072f40f5a2e3:
+    sha256: "5957f33c3bb39c7b1126e8e574e027a49673da194a139fd10234757613db01c6"
+    path: "authors/vos9/6948fd2a0c16072f40f5a2e3/original/crackme-v3.exe"
+    title: "vos9's Crackme EASY"
+
+by_sha256:
+  5957f33c3bb39c7b1126e8e574e027a49673da194a139fd10234757613db01c6:
+    id: 6948fd2a0c16072f40f5a2e3
+    path: "authors/vos9/6948fd2a0c16072f40f5a2e3/original/crackme-v3.exe"
+    page: https://crackmes.one/crackme/6948fd2a0c16072f40f5a2e3
