@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b11c7cfc0ad374eab081dd2
+
+urls:
+  page: https://crackmes.one/crackme/6b11c7cfc0ad374eab081dd2
+  download: https://crackmes.one/download/crackme/6b11c7cfc0ad374eab081dd2
+
+title: "iojaiustin's Phantom"
+author_on_site: "iojaiustin"
+author_local: "iojaiustin"
+
+platform: "Unix/linux etc."
+arch: "x86-64"
+language: "C"
+
+difficulty: 4.0
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/phantom"
+  name: "phantom"
+  sha256: "981183054eb80304d708dbce09be62b8f74b8e6d9ea75adc53258b28111b9590"
+  md5: "9490e51bd3f934f94e039bd9564185a0"
+  size_bytes: 16592
+
+status: solved
+solution_summary: "pwn/exploitation : format-string (menu 2) fuite canary+PIE+libc ; stack BOF (menu 1) -> ROP ret2libc -> system(/bin/sh). Solveur tools/solve.py (3/3)."
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-05T22:53:55Z"

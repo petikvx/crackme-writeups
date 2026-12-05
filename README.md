@@ -479,6 +479,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [stackpointer7](authors/stackpointer7/README.md) | stackpointer7 | 1 (sparc_packed_crackme) | 1 / 1 |
 | [zexty](authors/zexty/README.md) | Zexty | 1 (Extreme key validator) | 1 / 1 |
 | [meteor_dev](authors/meteor_dev/README.md) | meteor_dev | 1 (meteor_dev's keygen #1) | 1 / 1 |
+| [iojaiustin](authors/iojaiustin/README.md) | iojaiustin | 1 (Phantom) | 1 / 1 |
 
 ## Mis de côté (PARKED — y revenir)
 
@@ -504,6 +505,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-05 | [Phantom](authors/iojaiustin/6b11c7cfc0ad374eab081dd2/) | iojaiustin |
 | 2026-12-05 | [meteor_dev's keygen #1](authors/meteor_dev/6b11a68b2c7537120cbe8f99/) | meteor_dev |
 | 2026-12-01 | [Lacks's Level 5](authors/Lacks/6a512a7b71ee08cad748dcb6/) | Lacks |
 | 2026-12-01 | [SoThUg's 1/10 C++ KeygenMe](authors/sothug/6a5101752c3088f968e13412/) | SoThUg |

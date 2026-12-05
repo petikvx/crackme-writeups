@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b11c7cfc0ad374eab081dd2:
+    sha256: "981183054eb80304d708dbce09be62b8f74b8e6d9ea75adc53258b28111b9590"
+    path: "authors/iojaiustin/6b11c7cfc0ad374eab081dd2/original/phantom"
+    title: "iojaiustin's Phantom"
+
+by_sha256:
+  981183054eb80304d708dbce09be62b8f74b8e6d9ea75adc53258b28111b9590:
+    id: 6b11c7cfc0ad374eab081dd2
+    path: "authors/iojaiustin/6b11c7cfc0ad374eab081dd2/original/phantom"
+    page: https://crackmes.one/crackme/6b11c7cfc0ad374eab081dd2
