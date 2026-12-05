@@ -5,8 +5,17 @@ by_id:
     path: "authors/lantern01/6b05de424b6d53e8802ed86e/original/owncm.exe"
     title: "lantern01's yuri"
 
+  6b143043c0ad374eab081e33:
+    sha256: "23b25a3e926aedd9e2bbfed2077a47bd7ea55df5d700824d07e24267ff39ec87"
+    path: "authors/lantern01/6b143043c0ad374eab081e33/original/owncm2.exe"
+    title: "lantern01's yuri v2"
+
 by_sha256:
   3619c25d305a644c4c4f800695101ac99cdb0249abe5bf7bdb648726b0b49d1b:
     id: 6b05de424b6d53e8802ed86e
     path: "authors/lantern01/6b05de424b6d53e8802ed86e/original/owncm.exe"
     page: https://crackmes.one/crackme/6b05de424b6d53e8802ed86e
+  23b25a3e926aedd9e2bbfed2077a47bd7ea55df5d700824d07e24267ff39ec87:
+    id: 6b143043c0ad374eab081e33
+    path: "authors/lantern01/6b143043c0ad374eab081e33/original/owncm2.exe"
+    page: https://crackmes.one/crackme/6b143043c0ad374eab081e33
