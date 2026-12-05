@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b1437bbc0ad374eab081e39
+
+urls:
+  page: https://crackmes.one/crackme/6b1437bbc0ad374eab081e39
+  download: https://crackmes.one/download/crackme/6b1437bbc0ad374eab081e39
+
+title: "mcpower's Form3"
+author_on_site: "mcpower"
+author_local: "mcpower"
+
+platform: "Windows"
+arch: "x86"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/Form3.exe"
+  name: "Form3.exe"
+  sha256: "dd8a0120934b818c0e4d4c3f6005e48f70e9f0838fa202845e3291bb3f6c6e78"
+  md5: "582e7858f5e8dd8b19567ae8cd6b421c"
+  size_bytes: 8192
+
+status: pending
+solution_summary: ""
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-05T19:50:19Z"

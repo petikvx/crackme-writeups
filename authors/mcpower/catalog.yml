@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b1437bbc0ad374eab081e39:
+    sha256: "dd8a0120934b818c0e4d4c3f6005e48f70e9f0838fa202845e3291bb3f6c6e78"
+    path: "authors/mcpower/6b1437bbc0ad374eab081e39/original/Form3.exe"
+    title: "mcpower's Form3"
+
+by_sha256:
+  dd8a0120934b818c0e4d4c3f6005e48f70e9f0838fa202845e3291bb3f6c6e78:
+    id: 6b1437bbc0ad374eab081e39
+    path: "authors/mcpower/6b1437bbc0ad374eab081e39/original/Form3.exe"
+    page: https://crackmes.one/crackme/6b1437bbc0ad374eab081e39
