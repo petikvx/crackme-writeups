@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b11a68b2c7537120cbe8f99:
+    sha256: "46014ffe81d5dda12b8934acbb0ffb7317a727b358e630a91072563813a844ce"
+    path: "authors/meteor_dev/6b11a68b2c7537120cbe8f99/original/Crackme.exe"
+    title: "meteor_dev's keygen #1"
+
+by_sha256:
+  46014ffe81d5dda12b8934acbb0ffb7317a727b358e630a91072563813a844ce:
+    id: 6b11a68b2c7537120cbe8f99
+    path: "authors/meteor_dev/6b11a68b2c7537120cbe8f99/original/Crackme.exe"
+    page: https://crackmes.one/crackme/6b11a68b2c7537120cbe8f99

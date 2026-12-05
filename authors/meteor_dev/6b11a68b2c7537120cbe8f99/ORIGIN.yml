@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b11a68b2c7537120cbe8f99
+
+urls:
+  page: https://crackmes.one/crackme/6b11a68b2c7537120cbe8f99
+  download: https://crackmes.one/download/crackme/6b11a68b2c7537120cbe8f99
+
+title: "meteor_dev's keygen #1"
+author_on_site: "meteor_dev"
+author_local: "meteor_dev"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C++ (MSVC)"
+
+difficulty: 2.0
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/Crackme.exe"
+  name: "Crackme.exe"
+  sha256: "46014ffe81d5dda12b8934acbb0ffb7317a727b358e630a91072563813a844ce"
+  md5: "a4b468820aae93add634c710612aa10c"
+  size_bytes: 21504
+
+status: solved
+solution_summary: "petik -> 2460 ; serial = 0x539 + sum((c^0x2a)*(i+1)) mod 2^32 (tools/meteor-keygen1-solve.py)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-05T14:47:56Z"
