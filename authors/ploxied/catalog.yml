@@ -15,6 +15,11 @@ by_id:
     path: "authors/ploxied/694c3de30c16072f40f5a3d2/original/crackme.rar"
     title: "Ploxied's Crack/Keygen Me"
 
+  695516b4c7e2397e5ac65b2f:
+    sha256: "0b366cb383920afd09d2ddf3afe8b83306d08d0d3735e335b696703a5a5fd3e8"
+    path: "authors/ploxied/695516b4c7e2397e5ac65b2f/original/crackme.exe"
+    title: "Ploxied's Last of 25"
+
 by_sha256:
   b1d3beb0410a5ff4abcc7062a0217a26b4300e5a8dac56c968957bbbd01f0353:
     id: 69cbde056793d479be018f09
@@ -28,3 +33,7 @@ by_sha256:
     id: 694c3de30c16072f40f5a3d2
     path: "authors/ploxied/694c3de30c16072f40f5a3d2/original/crackme.rar"
     page: https://crackmes.one/crackme/694c3de30c16072f40f5a3d2
+  0b366cb383920afd09d2ddf3afe8b83306d08d0d3735e335b696703a5a5fd3e8:
+    id: 695516b4c7e2397e5ac65b2f
+    path: "authors/ploxied/695516b4c7e2397e5ac65b2f/original/crackme.exe"
+    page: https://crackmes.one/crackme/695516b4c7e2397e5ac65b2f

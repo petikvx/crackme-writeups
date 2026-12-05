@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 695516b4c7e2397e5ac65b2f
+
+urls:
+  page: https://crackmes.one/crackme/695516b4c7e2397e5ac65b2f
+  download: https://crackmes.one/download/crackme/695516b4c7e2397e5ac65b2f
+
+title: "Ploxied's Last of 25"
+author_on_site: "Ploxied"
+author_local: "ploxied"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme.exe"
+  name: "crackme.exe"
+  sha256: "0b366cb383920afd09d2ddf3afe8b83306d08d0d3735e335b696703a5a5fd3e8"
+  md5: "b8b61f86c6b2490bc20fb2c9060fb2ac"
+  size_bytes: 1042432
+
+status: pending
+solution_summary: ""
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-05T18:50:07Z"
