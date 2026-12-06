@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69c65c6ef2d49d8512f64b88
+
+urls:
+  page: https://crackmes.one/crackme/69c65c6ef2d49d8512f64b88
+  download: https://crackmes.one/download/crackme/69c65c6ef2d49d8512f64b88
+
+title: "casam's KeyGenMe!"
+author_on_site: "casam"
+author_local: "casam"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/KeyGenMe.exe"
+  name: "KeyGenMe.exe"
+  sha256: "92fbb7e20695a48f815315b5d6523294f5d7493430fb5cdaf41c839ceef428f3"
+  md5: "5377c361cc3ca182b6d5332b003e73f6"
+  size_bytes: 34304
+
+status: solved
+solution_summary: "keygen: hex(SHA-256(GetUserNameA)), lettres -> to_string((c-a)/2)+0x31, chiffres ignores ; petik -> ababacbaabaabbaabaaa"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-06T02:50:18Z"

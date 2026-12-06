@@ -5,8 +5,17 @@ by_id:
     path: "authors/casam/69c53f51f2d49d8512f64b7a/original/CrackMe.exe"
     title: "casam's Keygen Crackme"
 
+  69c65c6ef2d49d8512f64b88:
+    sha256: "92fbb7e20695a48f815315b5d6523294f5d7493430fb5cdaf41c839ceef428f3"
+    path: "authors/casam/69c65c6ef2d49d8512f64b88/original/KeyGenMe.exe"
+    title: "casam's KeyGenMe!"
+
 by_sha256:
   081685df00d1ada4760c94dc35605d17c66f30a0395ea7b92fca7aefa8372510:
     id: 69c53f51f2d49d8512f64b7a
     path: "authors/casam/69c53f51f2d49d8512f64b7a/original/CrackMe.exe"
     page: https://crackmes.one/crackme/69c53f51f2d49d8512f64b7a
+  92fbb7e20695a48f815315b5d6523294f5d7493430fb5cdaf41c839ceef428f3:
+    id: 69c65c6ef2d49d8512f64b88
+    path: "authors/casam/69c65c6ef2d49d8512f64b88/original/KeyGenMe.exe"
+    page: https://crackmes.one/crackme/69c65c6ef2d49d8512f64b88

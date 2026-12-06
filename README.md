@@ -384,7 +384,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [Elzzie](authors/Elzzie/README.md) | Elzzie | 1 (winkeygenme) | 1 / 1 |
 | [micky23310](authors/micky23310/README.md) | micky23310 | 2 (HiddenFlag, guessme) | 2 / 2 |
 | [niko122](authors/niko122/README.md) | niko122 | 1 (niko's vm final!! :)) | 1 / 1 |
-| [casam](authors/casam/README.md) | casam | 1 (casam's Keygen Crackme) | 1 / 1 |
+| [casam](authors/casam/README.md) | casam | 2 (casam's Keygen Crackme, KeyGenMe!) | 2 / 2 |
 | [mintcocs](authors/mintcocs/README.md) | mintcocs | 2 (learning_vm, party invitation) | 2 / 2 |
 | [stels](authors/stels/README.md) | stels | 1 (sob Obfuscator Challenge) | 1 / 1 |
 | [nx3n](authors/nx3n/README.md) | nx3n | 1 (Find a password) | 1 / 1 |
@@ -505,6 +505,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-06 | [KeyGenMe!](authors/casam/69c65c6ef2d49d8512f64b88/) | casam |
 | 2026-12-06 | [Silent Lock](authors/ploxied/69ab07567b3cc38c80464e59/) | Ploxied |
 | 2026-12-06 | [Froggy CracMe](authors/victormeloasm/697fb4aae04ca145cd9d13ce/) | victormeloasm |
 | 2026-12-05 | [Phantom](authors/iojaiustin/6b11c7cfc0ad374eab081dd2/) | iojaiustin |
