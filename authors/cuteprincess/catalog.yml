@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69eac2a53fba64e45dcea8a1:
+    sha256: "84163a6388a4c12974b1e2c7ed5fb3d32b5336306551a6bc17494c71e112beb8"
+    path: "authors/cuteprincess/69eac2a53fba64e45dcea8a1/original/kernix.exe"
+    title: "cuteprincess's kernix!"
+
+by_sha256:
+  84163a6388a4c12974b1e2c7ed5fb3d32b5336306551a6bc17494c71e112beb8:
+    id: 69eac2a53fba64e45dcea8a1
+    path: "authors/cuteprincess/69eac2a53fba64e45dcea8a1/original/kernix.exe"
+    page: https://crackmes.one/crackme/69eac2a53fba64e45dcea8a1

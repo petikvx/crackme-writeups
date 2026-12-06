@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69eac2a53fba64e45dcea8a1
+
+urls:
+  page: https://crackmes.one/crackme/69eac2a53fba64e45dcea8a1
+  download: https://crackmes.one/download/crackme/69eac2a53fba64e45dcea8a1
+
+title: "cuteprincess's kernix!"
+author_on_site: "cuteprincess"
+author_local: "cuteprincess"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/kernix.exe"
+  name: "kernix.exe"
+  sha256: "84163a6388a4c12974b1e2c7ed5fb3d32b5336306551a6bc17494c71e112beb8"
+  md5: "6db81f6ebdc61ec087de535bf02016e7"
+  size_bytes: 60416
+
+status: pending
+solution_summary: ""
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-06T04:55:36Z"
