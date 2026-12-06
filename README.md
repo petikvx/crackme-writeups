@@ -331,7 +331,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [towel](authors/towel/README.md) | Towel | 2 (Mars Analytica + QR Scanner) | 2 / 2 |
 | [alpjs](authors/alpjs/README.md) | alpjs | 1 (custom vmp) | 0 / 1 |
 | [bang1338](authors/bang1338/README.md) | bang1338 | 1 (Oops! All sarr) | 1 / 1 |
-| [victormeloasm](authors/victormeloasm/README.md) | victormeloasm | 3 (Froggate II + Simple Frog + Orbiyal Relay) | 2 / 3 |
+| [victormeloasm](authors/victormeloasm/README.md) | victormeloasm | 4 (Froggate II + Simple Frog + Orbiyal Relay + Froggy CracMe) | 3 / 4 |
 | [nillya](authors/nillya/README.md) | Nillya | 1 (Nillya's Pass CrackMe) | 0 / 1 |
 | [leotrungkien](authors/leotrungkien/README.md) | Leotrungkien | 1 (Fugs) | 1 / 1 |
 | [fon37](authors/fon37/README.md) | fon37 | 3 (Secret Menu + King of Asgard + The Winner) | 3 / 3 |
@@ -505,6 +505,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-06 | [Froggy CracMe](authors/victormeloasm/697fb4aae04ca145cd9d13ce/) | victormeloasm |
 | 2026-12-05 | [Phantom](authors/iojaiustin/6b11c7cfc0ad374eab081dd2/) | iojaiustin |
 | 2026-12-05 | [meteor_dev's keygen #1](authors/meteor_dev/6b11a68b2c7537120cbe8f99/) | meteor_dev |
 | 2026-12-01 | [Lacks's Level 5](authors/Lacks/6a512a7b71ee08cad748dcb6/) | Lacks |

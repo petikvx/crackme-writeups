@@ -15,6 +15,11 @@ by_id:
     path: "authors/victormeloasm/6afbe8004b6d53e8802ed677/original/download.bin"
     title: "victormeloasm's Orbiyal Relay"
 
+  697fb4aae04ca145cd9d13ce:
+    sha256: "63bc2314e3202acd163fc861c9e0c18e51f613fb6e1f9a37778ea5716a1ef933"
+    path: "authors/victormeloasm/697fb4aae04ca145cd9d13ce/original/froggy_crackme"
+    title: "victormeloasm's Froggy CracMe"
+
 by_sha256:
   4c80cb260356765d019042951ecc1dbf54ab38dae2459bbea8455cfd45ca3793:
     id: 6aa471e83b246e477b6c0be7
@@ -32,3 +37,7 @@ by_sha256:
     id: 6afbe8004b6d53e8802ed677
     path: "authors/victormeloasm/6afbe8004b6d53e8802ed677/original/download.bin"
     page: https://crackmes.one/crackme/6afbe8004b6d53e8802ed677
+  63bc2314e3202acd163fc861c9e0c18e51f613fb6e1f9a37778ea5716a1ef933:
+    id: 697fb4aae04ca145cd9d13ce
+    path: "authors/victormeloasm/697fb4aae04ca145cd9d13ce/original/froggy_crackme"
+    page: https://crackmes.one/crackme/697fb4aae04ca145cd9d13ce

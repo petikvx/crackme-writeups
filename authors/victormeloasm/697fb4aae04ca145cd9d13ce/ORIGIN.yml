@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 697fb4aae04ca145cd9d13ce
+
+urls:
+  page: https://crackmes.one/crackme/697fb4aae04ca145cd9d13ce
+  download: https://crackmes.one/download/crackme/697fb4aae04ca145cd9d13ce
+
+title: "victormeloasm's Froggy CracMe"
+author_on_site: "victormeloasm"
+author_local: "victormeloasm"
+
+platform: "Unix/linux etc."
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/froggy_crackme"
+  name: "froggy_crackme"
+  sha256: "63bc2314e3202acd163fc861c9e0c18e51f613fb6e1f9a37778ea5716a1ef933"
+  md5: "21e91056915950e0d89034a62ed1f97b"
+  size_bytes: 9808
+
+status: solved
+solution_summary: "keygen z3: FNV-1a(nom)/FNV-1a(reverse) + mix splitmix ; petik -> f4797739-da3dca7d-42fd1841-525de4a3"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-06T00:52:03Z"
