@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69cf25d0ddd6176826ae8b91
+
+urls:
+  page: https://crackmes.one/crackme/69cf25d0ddd6176826ae8b91
+  download: https://crackmes.one/download/crackme/69cf25d0ddd6176826ae8b91
+
+title: "skyeiscool's Crackme hard"
+author_on_site: "skyeiscool"
+author_local: "skyeiscool"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme.exe"
+  name: "crackme.exe"
+  sha256: "f3ee2374c9a888ac4f5824fd2491508ab694d4f9ca7d4e3268f6829b6520c553"
+  md5: "4e86359ca1f0bd34a36664f2fca3cebd"
+  size_bytes: 17408
+
+status: solved
+solution_summary: "len 10, h=(h^(c<<(i%3)))+11*i == 1337 ; ex. aaaaJaaah7 (solveur DP)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-06T03:47:26Z"
