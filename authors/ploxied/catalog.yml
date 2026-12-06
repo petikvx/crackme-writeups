@@ -20,6 +20,11 @@ by_id:
     path: "authors/ploxied/695516b4c7e2397e5ac65b2f/original/crackme.exe"
     title: "Ploxied's Last of 25"
 
+  69ab07567b3cc38c80464e59:
+    sha256: "a803814c94c6d58f9da8bc3025265f2805eec90423f2acc26a3dff9aadd16f7c"
+    path: "authors/ploxied/69ab07567b3cc38c80464e59/original/crackme.exe"
+    title: "Ploxied's Silent Lock"
+
 by_sha256:
   b1d3beb0410a5ff4abcc7062a0217a26b4300e5a8dac56c968957bbbd01f0353:
     id: 69cbde056793d479be018f09
@@ -37,3 +42,7 @@ by_sha256:
     id: 695516b4c7e2397e5ac65b2f
     path: "authors/ploxied/695516b4c7e2397e5ac65b2f/original/crackme.exe"
     page: https://crackmes.one/crackme/695516b4c7e2397e5ac65b2f
+  a803814c94c6d58f9da8bc3025265f2805eec90423f2acc26a3dff9aadd16f7c:
+    id: 69ab07567b3cc38c80464e59
+    path: "authors/ploxied/69ab07567b3cc38c80464e59/original/crackme.exe"
+    page: https://crackmes.one/crackme/69ab07567b3cc38c80464e59

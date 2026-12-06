@@ -365,7 +365,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [stefa9](authors/stefa9/README.md) | stefa9 | 1 (Memory Me) | 1 / 1 |
 | [lantern01](authors/lantern01/README.md) | lantern01 | 1 (lantern01's yuri) | 1 / 1 |
 | [admin31](authors/admin31/README.md) | admin31 | 1 (cantcrack) | 1 / 1 |
-| [ploxied](authors/ploxied/README.md) | Ploxied | 3 (Easy Crackme, Calculator, Crack/Keygen Me) | 3 / 3 |
+| [ploxied](authors/ploxied/README.md) | Ploxied | 4 (Easy Crackme, Calculator, Crack/Keygen Me, Silent Lock) | 4 / 4 |
 | [razkom](authors/razkom/README.md) | RAZKOM | 1 (razkom_v1.1) | 1 / 1 |
 | [atoc](authors/atoc/README.md) | atoc | 1 (superEZcrackME : VM bvessel) | 1 / 1 |
 | [leenear](authors/Leenear/README.md) | Leenear | 1 (Wait, it was all linear?) | 1 / 1 |
@@ -505,6 +505,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-06 | [Silent Lock](authors/ploxied/69ab07567b3cc38c80464e59/) | Ploxied |
 | 2026-12-06 | [Froggy CracMe](authors/victormeloasm/697fb4aae04ca145cd9d13ce/) | victormeloasm |
 | 2026-12-05 | [Phantom](authors/iojaiustin/6b11c7cfc0ad374eab081dd2/) | iojaiustin |
 | 2026-12-05 | [meteor_dev's keygen #1](authors/meteor_dev/6b11a68b2c7537120cbe8f99/) | meteor_dev |

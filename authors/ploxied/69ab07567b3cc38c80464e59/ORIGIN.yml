@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69ab07567b3cc38c80464e59
+
+urls:
+  page: https://crackmes.one/crackme/69ab07567b3cc38c80464e59
+  download: https://crackmes.one/download/crackme/69ab07567b3cc38c80464e59
+
+title: "Ploxied's Silent Lock"
+author_on_site: "Ploxied"
+author_local: "ploxied"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/crackme.exe"
+  name: "crackme.exe"
+  sha256: "a803814c94c6d58f9da8bc3025265f2805eec90423f2acc26a3dff9aadd16f7c"
+  md5: "e02651c6e9921673189c061385790e26"
+  size_bytes: 1041920
+
+status: solved
+solution_summary: "mot de passe PWD!!^-12345-!XD (cle .rdata 0x1400cd050 ; Pass1234 et This1st00easyineedh4rders! sont des leurres)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-06T01:50:37Z"
