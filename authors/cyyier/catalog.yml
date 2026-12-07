@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b156e9e4ab951a9999dabd2:
+    sha256: "bb2e04a40db7a16cbd8f5fb57a84ca4c06487cfdbca48afe1a166edde5cc722e"
+    path: "authors/cyyier/6b156e9e4ab951a9999dabd2/original/coffee_maze-linux-x86_64"
+    title: "cyyier's Pa Coffee Maze"
+
+by_sha256:
+  bb2e04a40db7a16cbd8f5fb57a84ca4c06487cfdbca48afe1a166edde5cc722e:
+    id: 6b156e9e4ab951a9999dabd2
+    path: "authors/cyyier/6b156e9e4ab951a9999dabd2/original/coffee_maze-linux-x86_64"
+    page: https://crackmes.one/crackme/6b156e9e4ab951a9999dabd2
