@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 694a6c2a0c16072f40f5a346
+
+urls:
+  page: https://crackmes.one/crackme/694a6c2a0c16072f40f5a346
+  download: https://crackmes.one/download/crackme/694a6c2a0c16072f40f5a346
+
+title: "sally1337's Nexus! V2"
+author_on_site: "sally1337"
+author_local: "sally1337"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C/C++"
+
+difficulty: 3.5
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/nexusv2.exe"
+  name: "nexusv2.exe"
+  sha256: "18ee4e94385d4b37ea0e290fe82e6ad3f2b5df640fb2e05b63efe3087568bb16"
+  md5: "09d937466b99f0a50da8e15a62601491"
+  size_bytes: 19456
+
+status: solved
+solution_summary: "keygen: hash 64 bits du nom, 20 tours ARX, S-box et mélange deadbeef vers 4 mots hex"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-07T15:47:57Z"

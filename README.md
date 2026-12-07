@@ -358,7 +358,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [ryndrka](authors/ryndrka/README.md) | ryndrka | 1 (Enigma CrackMe v1.0) | 1 / 1 |
 | [ftsyxcal](authors/ftsyxcal/README.md) | FTSyxcal | 1 (FTSyxcals Basic CrackMe C# Version) | 1 / 1 |
 | [codergithub](authors/codergithub/README.md) | codergithub | 1 (VBO) | 1 / 1 |
-| [sally1337](authors/sally1337/README.md) | sally1337 | 1 (Nexus! Lite) | 1 / 1 |
+| [sally1337](authors/sally1337/README.md) | sally1337 | 2 (Nexus! Lite, Nexus! V2) | 2 / 2 |
 | [prolokmn2](authors/prolokmn2/README.md) | prolokmn2 | 3 (Figger V2, Figger, FiggerC) | 3 / 3 |
 | [longurara](authors/longurara/README.md) | longurara | 1 (decode me (hard)) | 1 / 1 |
 | [otc](authors/otc/README.md) | OTC | 1 (OTC's Keygen) | 1 / 1 |
@@ -512,6 +512,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 | 2026-12-06 | [kernix!](authors/cuteprincess/69eac2a53fba64e45dcea8a1/) | cuteprincess |
 | 2026-12-07 | [Pa Coffee Maze](authors/cyyier/6b156e9e4ab951a9999dabd2/) | cyyier |
 | 2026-12-07 | [KeygenMe_3_SWD](authors/sirwardrake/69fa884dd7ff92e1214c0024/) | SirWardrake |
+| 2026-12-07 | [Nexus! V2](authors/sally1337/694a6c2a0c16072f40f5a346/) | sally1337 |
 | 2026-12-06 | [Crackme hard](authors/skyeiscool/69cf25d0ddd6176826ae8b91/) | skyeiscool |
 | 2026-12-06 | [KeyGenMe!](authors/casam/69c65c6ef2d49d8512f64b88/) | casam |
 | 2026-12-06 | [Silent Lock](authors/ploxied/69ab07567b3cc38c80464e59/) | Ploxied |

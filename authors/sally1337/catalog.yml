@@ -5,8 +5,17 @@ by_id:
     path: "authors/sally1337/694af49f0c16072f40f5a379/original/nexus-lite.exe"
     title: "sally1337's Nexus! (Lite)"
 
+  694a6c2a0c16072f40f5a346:
+    sha256: "18ee4e94385d4b37ea0e290fe82e6ad3f2b5df640fb2e05b63efe3087568bb16"
+    path: "authors/sally1337/694a6c2a0c16072f40f5a346/original/nexusv2.exe"
+    title: "sally1337's Nexus! V2"
+
 by_sha256:
   05bfa131fef54ffc3dec074fd61009118e7b7880f50cc0262f7ba25020393557:
     id: 694af49f0c16072f40f5a379
     path: "authors/sally1337/694af49f0c16072f40f5a379/original/nexus-lite.exe"
     page: https://crackmes.one/crackme/694af49f0c16072f40f5a379
+  18ee4e94385d4b37ea0e290fe82e6ad3f2b5df640fb2e05b63efe3087568bb16:
+    id: 694a6c2a0c16072f40f5a346
+    path: "authors/sally1337/694a6c2a0c16072f40f5a346/original/nexusv2.exe"
+    page: https://crackmes.one/crackme/694a6c2a0c16072f40f5a346
