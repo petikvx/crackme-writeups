@@ -480,6 +480,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [skyeiscool](authors/skyeiscool/README.md) | skyeiscool | 1 (Crackme hard) | 1 / 1 |
 | [cuteprincess](authors/cuteprincess/README.md) | cuteprincess | 1 (kernix!) | 1 / 1 |
 | [cyyier](authors/cyyier/README.md) | cyyier | 1 (Pa Coffee Maze) | 1 / 1 |
+| [sirwardrake](authors/sirwardrake/README.md) | SirWardrake | 1 (KeygenMe_3_SWD) | 1 / 1 |
 | [zexty](authors/zexty/README.md) | Zexty | 1 (Extreme key validator) | 1 / 1 |
 | [meteor_dev](authors/meteor_dev/README.md) | meteor_dev | 1 (meteor_dev's keygen #1) | 1 / 1 |
 | [iojaiustin](authors/iojaiustin/README.md) | iojaiustin | 1 (Phantom) | 1 / 1 |
@@ -510,6 +511,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 |---|---|---|
 | 2026-12-06 | [kernix!](authors/cuteprincess/69eac2a53fba64e45dcea8a1/) | cuteprincess |
 | 2026-12-07 | [Pa Coffee Maze](authors/cyyier/6b156e9e4ab951a9999dabd2/) | cyyier |
+| 2026-12-07 | [KeygenMe_3_SWD](authors/sirwardrake/69fa884dd7ff92e1214c0024/) | SirWardrake |
 | 2026-12-06 | [Crackme hard](authors/skyeiscool/69cf25d0ddd6176826ae8b91/) | skyeiscool |
 | 2026-12-06 | [KeyGenMe!](authors/casam/69c65c6ef2d49d8512f64b88/) | casam |
 | 2026-12-06 | [Silent Lock](authors/ploxied/69ab07567b3cc38c80464e59/) | Ploxied |

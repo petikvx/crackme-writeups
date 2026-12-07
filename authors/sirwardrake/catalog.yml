@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69fa884dd7ff92e1214c0024:
+    sha256: "73758bc4a5fa71719bf031122c903feadfd7d5094bda87d997e3591937463958"
+    path: "authors/sirwardrake/69fa884dd7ff92e1214c0024/original/KeygenMe_3_SWD.exe"
+    title: "SirWardrake's KeygenMe_3_SWD"
+
+by_sha256:
+  73758bc4a5fa71719bf031122c903feadfd7d5094bda87d997e3591937463958:
+    id: 69fa884dd7ff92e1214c0024
+    path: "authors/sirwardrake/69fa884dd7ff92e1214c0024/original/KeygenMe_3_SWD.exe"
+    page: https://crackmes.one/crackme/69fa884dd7ff92e1214c0024

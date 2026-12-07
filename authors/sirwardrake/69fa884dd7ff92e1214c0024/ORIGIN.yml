@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69fa884dd7ff92e1214c0024
+
+urls:
+  page: https://crackmes.one/crackme/69fa884dd7ff92e1214c0024
+  download: https://crackmes.one/download/crackme/69fa884dd7ff92e1214c0024
+
+title: "SirWardrake's KeygenMe_3_SWD"
+author_on_site: "SirWardrake"
+author_local: "sirwardrake"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: 4.0
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/KeygenMe_3_SWD.exe"
+  name: "KeygenMe_3_SWD.exe"
+  sha256: "73758bc4a5fa71719bf031122c903feadfd7d5094bda87d997e3591937463958"
+  md5: "8fbebf8bd94d45dde36dbc304db8d005"
+  size_bytes: 36864
+
+status: solved
+solution_summary: "keygen: secret base36 (sommes sur upper(user)), PIN = fmix32 d un hash ARX de user+T+secret"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-07T10:46:36Z"
