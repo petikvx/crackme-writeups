@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b1740495fa39ab0d4ac29ed
+
+urls:
+  page: https://crackmes.one/crackme/6b1740495fa39ab0d4ac29ed
+  download: https://crackmes.one/download/crackme/6b1740495fa39ab0d4ac29ed
+
+title: "QPER's LvL 2"
+author_on_site: "QPER"
+author_local: "qper"
+
+platform: "Unix/linux etc."
+arch: "x86-64"
+language: "C/C++"
+
+difficulty: 2.0
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/QPER_LVL2"
+  name: "QPER_LVL2"
+  sha256: "83ed4f5132a584afad05cd3e51c2e2338149aa3b2454d09ba33c9f450cf30a98"
+  md5: "3fee1910a591acd850afb61ea844edc7"
+  size_bytes: 17136
+
+status: solved
+solution_summary: "mot de passe QPER_S3CR3T_P44SWORD (permutation + XOR 0x5a)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-08T18:55:15Z"

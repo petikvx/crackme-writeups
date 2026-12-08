@@ -359,7 +359,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [ftsyxcal](authors/ftsyxcal/README.md) | FTSyxcal | 1 (FTSyxcals Basic CrackMe C# Version) | 1 / 1 |
 | [codergithub](authors/codergithub/README.md) | codergithub | 1 (VBO) | 1 / 1 |
 | [sally1337](authors/sally1337/README.md) | sally1337 | 2 (Nexus! Lite, Nexus! V2) | 2 / 2 |
-| [qper](authors/qper/README.md) | QPER | 1 (QPER's LvL 1) | 1 / 1 |
+| [qper](authors/qper/README.md) | QPER | 2 (QPER's LvL 1, LvL 2) | 2 / 2 |
 | [prolokmn2](authors/prolokmn2/README.md) | prolokmn2 | 3 (Figger V2, Figger, FiggerC) | 3 / 3 |
 | [longurara](authors/longurara/README.md) | longurara | 1 (decode me (hard)) | 1 / 1 |
 | [otc](authors/otc/README.md) | OTC | 1 (OTC's Keygen) | 1 / 1 |
@@ -510,6 +510,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-08 | [QPER's LvL 2](authors/qper/6b1740495fa39ab0d4ac29ed/) | QPER |
 | 2026-12-08 | [QPER's LvL 1](authors/qper/6b171e3f4ab951a9999dac3a/) | QPER |
 | 2026-12-06 | [kernix!](authors/cuteprincess/69eac2a53fba64e45dcea8a1/) | cuteprincess |
 | 2026-12-07 | [Pa Coffee Maze](authors/cyyier/6b156e9e4ab951a9999dabd2/) | cyyier |

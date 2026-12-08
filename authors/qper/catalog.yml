@@ -5,8 +5,17 @@ by_id:
     path: "authors/qper/6b171e3f4ab951a9999dac3a/original/Easy_Crackme"
     title: "QPER's LvL 1"
 
+  6b1740495fa39ab0d4ac29ed:
+    sha256: "83ed4f5132a584afad05cd3e51c2e2338149aa3b2454d09ba33c9f450cf30a98"
+    path: "authors/qper/6b1740495fa39ab0d4ac29ed/original/QPER_LVL2"
+    title: "QPER's LvL 2"
+
 by_sha256:
   85076f99d053ffa289a0adfe3799e89b590a91a3353f30779ac434dcdb427289:
     id: 6b171e3f4ab951a9999dac3a
     path: "authors/qper/6b171e3f4ab951a9999dac3a/original/Easy_Crackme"
     page: https://crackmes.one/crackme/6b171e3f4ab951a9999dac3a
+  83ed4f5132a584afad05cd3e51c2e2338149aa3b2454d09ba33c9f450cf30a98:
+    id: 6b1740495fa39ab0d4ac29ed
+    path: "authors/qper/6b1740495fa39ab0d4ac29ed/original/QPER_LVL2"
+    page: https://crackmes.one/crackme/6b1740495fa39ab0d4ac29ed
