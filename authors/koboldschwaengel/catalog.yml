@@ -15,6 +15,11 @@ by_id:
     path: "authors/koboldschwaengel/6a57feec0691b3daf2a3f27f/original/APicturePerfectPassword.zip"
     title: "koboldschwaengel's APicturePerfectPassword"
 
+  695473d99eeae0b752a69ca3:
+    sha256: "3efee23101c16caa5fb5374fdb68153ff89495f70626443f5e7e672f460a2119"
+    path: "authors/koboldschwaengel/695473d99eeae0b752a69ca3/original/easy_crackme.zip"
+    title: "koboldschwaengel's weird but easy"
+
 by_sha256:
   8f1d0123ca4a13aa7016f2a89343e5bceef2cb7b7e137bc109bae817969b91e0:
     id: 6a58c547055757d3df60fd47
@@ -28,3 +33,7 @@ by_sha256:
     id: 6a57feec0691b3daf2a3f27f
     path: "authors/koboldschwaengel/6a57feec0691b3daf2a3f27f/original/APicturePerfectPassword.zip"
     page: https://crackmes.one/crackme/6a57feec0691b3daf2a3f27f
+  3efee23101c16caa5fb5374fdb68153ff89495f70626443f5e7e672f460a2119:
+    id: 695473d99eeae0b752a69ca3
+    path: "authors/koboldschwaengel/695473d99eeae0b752a69ca3/original/easy_crackme.zip"
+    page: https://crackmes.one/crackme/695473d99eeae0b752a69ca3

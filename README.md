@@ -465,7 +465,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [sothug](authors/sothug/README.md) | SoThUg | 1 (1/10 C++ KeygenMe) | 1 / 1 |
 | [oqra1](authors/oqra1/README.md) | oqra1 | 1 (selfkey) | 1 / 1 |
 | [worrydonot](authors/worrydonot/README.md) | worrydonot | 1 (worrydonot's Crackme For Beginners) | 1 / 1 |
-| [koboldschwaengel](authors/koboldschwaengel/README.md) | koboldschwaengel | 3 (Where is the challange?, Medium, APicturePerfectPassword) | 3 / 3 |
+| [koboldschwaengel](authors/koboldschwaengel/README.md) | koboldschwaengel | 4 (Where is the challange?, Medium, APicturePerfectPassword, weird but easy) | 4 / 4 |
 | [imchill1n](authors/imchill1n/README.md) | ImChill1n | 1 (very simple login) | 1 / 1 |
 | [0xg_m3](authors/0xg_m3/README.md) | 0xg_m3 | 1 (latch) | 1 / 1 |
 | [wism](authors/wism/README.md) | wism | 1 (wism's crack me medium) | 1 / 1 |
@@ -510,6 +510,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-08 | [koboldschwaengel's weird but easy](authors/koboldschwaengel/695473d99eeae0b752a69ca3/) | koboldschwaengel |
 | 2026-12-08 | [QPER's LvL 2](authors/qper/6b1740495fa39ab0d4ac29ed/) | QPER |
 | 2026-12-08 | [QPER's LvL 1](authors/qper/6b171e3f4ab951a9999dac3a/) | QPER |
 | 2026-12-06 | [kernix!](authors/cuteprincess/69eac2a53fba64e45dcea8a1/) | cuteprincess |

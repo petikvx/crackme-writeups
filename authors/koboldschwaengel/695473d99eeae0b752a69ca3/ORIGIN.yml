@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 695473d99eeae0b752a69ca3
+
+urls:
+  page: https://crackmes.one/crackme/695473d99eeae0b752a69ca3
+  download: https://crackmes.one/download/crackme/695473d99eeae0b752a69ca3
+
+title: "koboldschwaengel's weird but easy"
+author_on_site: "koboldschwaengel"
+author_local: "koboldschwaengel"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/easy_crackme.zip"
+  name: "easy_crackme.zip"
+  sha256: "3efee23101c16caa5fb5374fdb68153ff89495f70626443f5e7e672f460a2119"
+  md5: "dc75a70a2a76a9e24090e35bb896bc83"
+  size_bytes: 7079
+
+status: pending
+solution_summary: ""
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-08T20:54:23Z"
