@@ -135,7 +135,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [solitikburmaldatik](authors/solitikburmaldatik/README.md) | SolitikBurmaldatik | 1 (FirstCrackMe) | 1 / 1 |
 | [cracka0](authors/cracka0/README.md) | cracka0 | 1 (Derive64 v1.0) | 1 / 1 |
 | [bytemomo](authors/bytemomo/README.md) | bytemomo | 1 (Pwn Flick) | 1 / 1 |
-| [doncris](authors/doncris/README.md) | DonCris | 7 (Existential Vending Machine + Time Rift 2026 + Santa's Secret Gift Vault + New Year's Resolution Vault 2026 + S.N.A.P. + Party Protocol 2026 + The Quantum Box) | 7 / 7 |
+| [doncris](authors/doncris/README.md) | DonCris | 8 (Existential Vending Machine + Time Rift 2026 + Santa's Secret Gift Vault + New Year's Resolution Vault 2026 + S.N.A.P. + Party Protocol 2026 + The Quantum Box + The Chaos VM) | 8 / 8 |
 | [lambogames](authors/lambogames/README.md) | Lambogames | 1 (Hide and C#) | 1 / 1 |
 | [corpcons](authors/corpcons/README.md) | CorpCons | 2 (EasyVM, CrackMePlease) | 2 / 2 |
 | [openwiredsource](authors/openwiredsource/README.md) | OpenWiredSource | 1 (The Wired) | 1 / 1 |
@@ -510,6 +510,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-08 | [DonCris's Insane Crackme - The Chaos VM](authors/doncris/6954b824bd71826ef5ecb01d/) | DonCris |
 | 2026-12-08 | [koboldschwaengel's weird but easy](authors/koboldschwaengel/695473d99eeae0b752a69ca3/) | koboldschwaengel |
 | 2026-12-08 | [QPER's LvL 2](authors/qper/6b1740495fa39ab0d4ac29ed/) | QPER |
 | 2026-12-08 | [QPER's LvL 1](authors/qper/6b171e3f4ab951a9999dac3a/) | QPER |
