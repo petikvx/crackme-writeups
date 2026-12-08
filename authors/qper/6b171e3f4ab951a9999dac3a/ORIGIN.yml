@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b171e3f4ab951a9999dac3a
+
+urls:
+  page: https://crackmes.one/crackme/6b171e3f4ab951a9999dac3a
+  download: https://crackmes.one/download/crackme/6b171e3f4ab951a9999dac3a
+
+title: "QPER's LvL 1"
+author_on_site: "QPER"
+author_local: "qper"
+
+platform: "Unix/linux etc."
+arch: "x86-64"
+language: "C/C++"
+
+difficulty: 1.0
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/Easy_Crackme"
+  name: "Easy_Crackme"
+  sha256: "85076f99d053ffa289a0adfe3799e89b590a91a3353f30779ac434dcdb427289"
+  md5: "9b850d80b96c3ac734c9c99383173f3c"
+  size_bytes: 16368
+
+status: solved
+solution_summary: "mot de passe entier 7394723 (0x70d5a3), comparaison directe dans main"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-08T17:47:52Z"

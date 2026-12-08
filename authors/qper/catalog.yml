@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b171e3f4ab951a9999dac3a:
+    sha256: "85076f99d053ffa289a0adfe3799e89b590a91a3353f30779ac434dcdb427289"
+    path: "authors/qper/6b171e3f4ab951a9999dac3a/original/Easy_Crackme"
+    title: "QPER's LvL 1"
+
+by_sha256:
+  85076f99d053ffa289a0adfe3799e89b590a91a3353f30779ac434dcdb427289:
+    id: 6b171e3f4ab951a9999dac3a
+    path: "authors/qper/6b171e3f4ab951a9999dac3a/original/Easy_Crackme"
+    page: https://crackmes.one/crackme/6b171e3f4ab951a9999dac3a
