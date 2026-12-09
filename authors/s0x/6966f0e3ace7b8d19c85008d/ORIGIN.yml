@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6966f0e3ace7b8d19c85008d
+
+urls:
+  page: https://crackmes.one/crackme/6966f0e3ace7b8d19c85008d
+  download: https://crackmes.one/download/crackme/6966f0e3ace7b8d19c85008d
+
+title: "4-Stage"
+author_on_site: "s0x"
+author_local: "s0x"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C/C++"
+
+difficulty: 3.5
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/4stage.exe"
+  name: "4stage.exe"
+  sha256: "d0ba1b5ef59ed957dc973a344a441ef18a0c05bbe5e76e868b381bb88b1749f8"
+  md5: "ef0e5cb700c73fc738c7eb0ab5571406"
+  size_bytes: 227328
+
+status: solved
+solution_summary: "password 60odj0b! : 4 etages de 2 octets (strtol+rol, xor/add, masque rand 0x1835, rol/xor)"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-09T00:55:24Z"

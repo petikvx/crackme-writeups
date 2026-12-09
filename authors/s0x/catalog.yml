@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6966f0e3ace7b8d19c85008d:
+    sha256: "d0ba1b5ef59ed957dc973a344a441ef18a0c05bbe5e76e868b381bb88b1749f8"
+    path: "authors/s0x/6966f0e3ace7b8d19c85008d/original/4stage.exe"
+    title: "4-Stage"
+
+by_sha256:
+  d0ba1b5ef59ed957dc973a344a441ef18a0c05bbe5e76e868b381bb88b1749f8:
+    id: 6966f0e3ace7b8d19c85008d
+    path: "authors/s0x/6966f0e3ace7b8d19c85008d/original/4stage.exe"
+    page: https://crackmes.one/crackme/6966f0e3ace7b8d19c85008d
