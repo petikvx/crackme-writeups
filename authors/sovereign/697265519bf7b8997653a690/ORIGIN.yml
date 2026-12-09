@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 697265519bf7b8997653a690
+
+urls:
+  page: https://crackmes.one/crackme/697265519bf7b8997653a690
+  download: https://crackmes.one/download/crackme/697265519bf7b8997653a690
+
+title: "sovereign's Ragnarok"
+author_on_site: "sovereign"
+author_local: "sovereign"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C/C++"
+
+difficulty: 3.5
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/Ragnarok.exe"
+  name: "Ragnarok.exe"
+  sha256: "058f04395caff1d2cdd4bade1dd3e843e16f4345abd47d7a81e84fc52c8db785"
+  md5: "3907649cd13e395d95ca27f7e6e6a432"
+  size_bytes: 164352
+
+status: solved
+solution_summary: "keygen petik→0…0-0…0-0…0-13371337565F5266 : VM, consts LCG(FNV1a(nom)), r1+r2+r3+r4 == 0x13371337cafebabe"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-09T01:54:13Z"

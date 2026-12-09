@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  697265519bf7b8997653a690:
+    sha256: "058f04395caff1d2cdd4bade1dd3e843e16f4345abd47d7a81e84fc52c8db785"
+    path: "authors/sovereign/697265519bf7b8997653a690/original/Ragnarok.exe"
+    title: "sovereign's Ragnarok"
+
+by_sha256:
+  058f04395caff1d2cdd4bade1dd3e843e16f4345abd47d7a81e84fc52c8db785:
+    id: 697265519bf7b8997653a690
+    path: "authors/sovereign/697265519bf7b8997653a690/original/Ragnarok.exe"
+    page: https://crackmes.one/crackme/697265519bf7b8997653a690

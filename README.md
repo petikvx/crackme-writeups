@@ -486,6 +486,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [meteor_dev](authors/meteor_dev/README.md) | meteor_dev | 1 (meteor_dev's keygen #1) | 1 / 1 |
 | [iojaiustin](authors/iojaiustin/README.md) | iojaiustin | 1 (Phantom) | 1 / 1 |
 | [s0x](authors/s0x/README.md) | s0x | 1 (4-Stage) | 1 / 1 |
+| [sovereign](authors/sovereign/README.md) | sovereign | 1 (Ragnarok) | 1 / 1 |
 
 ## Mis de côté (PARKED — y revenir)
 
@@ -511,6 +512,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-09 | [sovereign's Ragnarok](authors/sovereign/697265519bf7b8997653a690/) | sovereign |
 | 2026-12-09 | [4-Stage](authors/s0x/6966f0e3ace7b8d19c85008d/) | s0x |
 | 2026-12-08 | [DonCris's Insane Crackme - The Chaos VM](authors/doncris/6954b824bd71826ef5ecb01d/) | DonCris |
 | 2026-12-08 | [koboldschwaengel's weird but easy](authors/koboldschwaengel/695473d99eeae0b752a69ca3/) | koboldschwaengel |
