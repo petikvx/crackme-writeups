@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  69bff35af2d49d8512f64b25:
+    sha256: "f5e9c7b8fe2c06033569104af742363f6721b0397cfda1b163f5f72d7b34a898"
+    path: "authors/noaddress/69bff35af2d49d8512f64b25/original/dtc777.zip"
+    title: "noaddress's Dying To Code"
+
+by_sha256:
+  f5e9c7b8fe2c06033569104af742363f6721b0397cfda1b163f5f72d7b34a898:
+    id: 69bff35af2d49d8512f64b25
+    path: "authors/noaddress/69bff35af2d49d8512f64b25/original/dtc777.zip"
+    page: https://crackmes.one/crackme/69bff35af2d49d8512f64b25

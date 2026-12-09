@@ -1,0 +1,39 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 69bff35af2d49d8512f64b25
+
+urls:
+  page: https://crackmes.one/crackme/69bff35af2d49d8512f64b25
+  download: https://crackmes.one/download/crackme/69bff35af2d49d8512f64b25
+
+title: "noaddress's Dying To Code"
+author_on_site: "noaddress"
+author_local: "noaddress"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C/C++"
+
+difficulty: 3.5
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/dtc777.zip"
+  name: "dtc777.zip"
+  sha256: "f5e9c7b8fe2c06033569104af742363f6721b0397cfda1b163f5f72d7b34a898"
+  md5: "847f8a8aaf05e1a1b2f8e68ea918ced9"
+  size_bytes: 6218
+
+status: pending
+solution_summary: ""
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-09T04:54:18Z"
+
+status: solved
+solution_summary: "env C4tCh_m3=_1F_y0U_c4N ; bucket 1999-01-01 23:00 UTC ; serial 8fuf2787zdzzg2wwucjyndkwj (VM DTC, base32 perso, 2 acc 50 bits triangulaires + checksum 5 chars, solveur Unicorn)"
