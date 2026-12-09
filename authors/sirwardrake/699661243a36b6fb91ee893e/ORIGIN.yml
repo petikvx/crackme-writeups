@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 699661243a36b6fb91ee893e
+
+urls:
+  page: https://crackmes.one/crackme/699661243a36b6fb91ee893e
+  download: https://crackmes.one/download/crackme/699661243a36b6fb91ee893e
+
+title: "SirWardrake's GrannysQuest"
+author_on_site: "SirWardrake"
+author_local: "sirwardrake"
+
+platform: "Windows"
+arch: "x86-64"
+language: "C/C++"
+
+difficulty: 3.5
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/GrannysQuest.exe"
+  name: "GrannysQuest.exe"
+  sha256: "1ba4c6fac77457033fe92b094b41c0e72efc6f073ab19b87140c77f9bcd192cf"
+  md5: "40eaba5640a2bec64af0b3fa1c09856b"
+  size_bytes: 47616
+
+status: solved
+solution_summary: "4 jours : 01011940 / Wobble-Wheels-Unlimited / petik→610341812155 (fib) / 003-00005-003, 40.8214,14.4262, verif FNV1a64"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-09T02:51:44Z"

@@ -5,8 +5,17 @@ by_id:
     path: "authors/sirwardrake/69fa884dd7ff92e1214c0024/original/KeygenMe_3_SWD.exe"
     title: "SirWardrake's KeygenMe_3_SWD"
 
+  699661243a36b6fb91ee893e:
+    sha256: "1ba4c6fac77457033fe92b094b41c0e72efc6f073ab19b87140c77f9bcd192cf"
+    path: "authors/sirwardrake/699661243a36b6fb91ee893e/original/GrannysQuest.exe"
+    title: "SirWardrake's GrannysQuest"
+
 by_sha256:
   73758bc4a5fa71719bf031122c903feadfd7d5094bda87d997e3591937463958:
     id: 69fa884dd7ff92e1214c0024
     path: "authors/sirwardrake/69fa884dd7ff92e1214c0024/original/KeygenMe_3_SWD.exe"
     page: https://crackmes.one/crackme/69fa884dd7ff92e1214c0024
+  1ba4c6fac77457033fe92b094b41c0e72efc6f073ab19b87140c77f9bcd192cf:
+    id: 699661243a36b6fb91ee893e
+    path: "authors/sirwardrake/699661243a36b6fb91ee893e/original/GrannysQuest.exe"
+    page: https://crackmes.one/crackme/699661243a36b6fb91ee893e

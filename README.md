@@ -481,7 +481,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [skyeiscool](authors/skyeiscool/README.md) | skyeiscool | 1 (Crackme hard) | 1 / 1 |
 | [cuteprincess](authors/cuteprincess/README.md) | cuteprincess | 1 (kernix!) | 1 / 1 |
 | [cyyier](authors/cyyier/README.md) | cyyier | 1 (Pa Coffee Maze) | 1 / 1 |
-| [sirwardrake](authors/sirwardrake/README.md) | SirWardrake | 1 (KeygenMe_3_SWD) | 1 / 1 |
+| [sirwardrake](authors/sirwardrake/README.md) | SirWardrake | 2 (KeygenMe_3_SWD + GrannysQuest) | 2 / 2 |
 | [zexty](authors/zexty/README.md) | Zexty | 1 (Extreme key validator) | 1 / 1 |
 | [meteor_dev](authors/meteor_dev/README.md) | meteor_dev | 1 (meteor_dev's keygen #1) | 1 / 1 |
 | [iojaiustin](authors/iojaiustin/README.md) | iojaiustin | 1 (Phantom) | 1 / 1 |
@@ -512,6 +512,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-09 | [SirWardrake's GrannysQuest](authors/sirwardrake/699661243a36b6fb91ee893e/) | SirWardrake |
 | 2026-12-09 | [sovereign's Ragnarok](authors/sovereign/697265519bf7b8997653a690/) | sovereign |
 | 2026-12-09 | [4-Stage](authors/s0x/6966f0e3ace7b8d19c85008d/) | s0x |
 | 2026-12-08 | [DonCris's Insane Crackme - The Chaos VM](authors/doncris/6954b824bd71826ef5ecb01d/) | DonCris |
