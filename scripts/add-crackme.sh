@@ -228,6 +228,10 @@ resolve_author() {
       if grep -qiE "^[[:space:]]*-[[:space:]]*${on_site}[[:space:]]*$" "${d}author.yml" 2>/dev/null \
         || grep -qiE "^slug:[[:space:]]*${on_site}[[:space:]]*$" "${d}author.yml" 2>/dev/null \
         || grep -qiE "^display_name:[[:space:]]*${on_site}[[:space:]]*$" "${d}author.yml" 2>/dev/null; then
+        if line="$(grep -iE '^slug:' "${d}author.yml" 2>/dev/null | head -1)"; then
+          slug="${line#*:}"
+          slug="${slug//[[:space:]]/}"
+        fi
         printf '%s\n' "$slug"
         return
       fi

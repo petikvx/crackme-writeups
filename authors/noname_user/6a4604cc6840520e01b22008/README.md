@@ -4,7 +4,7 @@
 |---|---|
 | **ID** | [`6a4604cc6840520e01b22008`](https://crackmes.one/crackme/6a4604cc6840520e01b22008) |
 | **Auteur (site)** | noname_User |
-| **Auteur (local)** | noname_User |
+| **Auteur (local)** | noname_user |
 | **SHA-256** | `16be28532f333d66478f0934baccbcaa0bbf0db411d2aca5f3e8d2a10ca20ffb` |
 
 ## Origine

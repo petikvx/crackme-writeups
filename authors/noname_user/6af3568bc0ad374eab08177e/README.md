@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **ID** | [`6af3568bc0ad374eab08177e`](https://crackmes.one/crackme/6af3568bc0ad374eab08177e) ([`ORIGIN.yml`](ORIGIN.yml)) |
-| **Auteur** | noname_User |
+| **Auteur** | noname_User (local : `noname_user`) |
 | **Plateforme** | Linux x86-64, ELF statique (GCC 14.2 Debian), strippé |
 | **SHA-256** (`original/download.bin`) | `79ab3b4a1b3d5633553054b62928902a1a878a999399ec7368f622738e3689c6` |
 

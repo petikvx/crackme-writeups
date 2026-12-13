@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **ID** | [`69062e232d267f28f69b7a58`](https://crackmes.one/crackme/69062e232d267f28f69b7a58) · [`ORIGIN.yml`](ORIGIN.yml) |
-| **Auteur** | NullerF |
+| **Auteur** | NullerF (local : `nullerf`) |
 | **Plateforme** | Windows, .NET Framework (PE32 `gui-crackme.exe`, WinForms, AnyCPU) |
 | **SHA-256 (`download.bin`)** | `efb26fe5d1127c79a8f7586187222e8eeadbeed1e05ddfd7f03bac21ba3fbec6` |
 | **SHA-256 (`gui-crackme.exe`)** | `9915a03f93949e1eeeb5f198b0ed3d93f7c730490a9a93491ad4a4b63c526756` |

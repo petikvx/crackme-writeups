@@ -5,8 +5,17 @@ by_id:
     path: "authors/nullerf/6906250b2d267f28f69b7a50/original/download.bin"
     title: "NullerF's Easiest"
 
+  69062e232d267f28f69b7a58:
+    sha256: "efb26fe5d1127c79a8f7586187222e8eeadbeed1e05ddfd7f03bac21ba3fbec6"
+    path: "authors/nullerf/69062e232d267f28f69b7a58/original/download.bin"
+    title: "NullerF's Simple_GUI_crackme"
+
 by_sha256:
   8c915250356d15e5f8fe9bfef07dc1cd634aa08438de64ebcb44ab9fa1ab75b2:
     id: 6906250b2d267f28f69b7a50
     path: "authors/nullerf/6906250b2d267f28f69b7a50/original/download.bin"
     page: https://crackmes.one/crackme/6906250b2d267f28f69b7a50
+  efb26fe5d1127c79a8f7586187222e8eeadbeed1e05ddfd7f03bac21ba3fbec6:
+    id: 69062e232d267f28f69b7a58
+    path: "authors/nullerf/69062e232d267f28f69b7a58/original/download.bin"
+    page: https://crackmes.one/crackme/69062e232d267f28f69b7a58

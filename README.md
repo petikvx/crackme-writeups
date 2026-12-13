@@ -281,8 +281,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [svidnet](authors/svidnet/README.md) | svidnet | 2 (ZEXOR-v1 (Linux), ZEXOR-01 (Windows)) | 2 / 2 |
 | [howosec](authors/howosec/README.md) | howosec | 2 (Password And Flag in C, Not to simple KeyGen V2) | 2 / 2 |
 | [popacracker](authors/popacracker/README.md) | PopaCracker | 1 (Python CrackMe) | 1 / 1 |
-| [noname_user](authors/noname_user/README.md) | noname_User | 2 | 2 / 2 |
-| [noname_User](authors/noname_User/README.md) | noname_User (dossier casse différente) | 1 (idk) | 1 / 1 |
+| [noname_user](authors/noname_user/README.md) | noname_User | 5 | 4 / 5 |
 | [nizzix](authors/nizzix/README.md) | Nizzix | 1 (Ageis) | 1 / 1 |
 | [thefakeking](authors/thefakeking/README.md) | TheFakeKing | 1 (Basic ConsoleBased) | 1 / 1 |
 | [svz](authors/svz/README.md) | SVz | 2 (Orrery + Orrery 2) | 2 / 2 |
@@ -656,7 +655,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 | 2026-11-16 | [BadEngineer's PlsCrackMe](authors/badengineer/697f67fe977274421cc111ef/) | BadEngineer |
 | 2026-11-16 | [DonCris's Time Rift 2026](authors/doncris/69569523c0f39eab872f88ac/) | DonCris |
 | 2026-11-16 | [fon37's The Winner](authors/fon37/6ad6b78f4ab951a9999d9f4e/) | fon37 |
-| 2026-11-16 | [noname_User's idk](authors/noname_User/6af3568bc0ad374eab08177e/) | noname_User |
+| 2026-11-16 | [noname_User's idk](authors/noname_user/6af3568bc0ad374eab08177e/) | noname_User |
 | 2026-11-15 | [liboxin's Unpack me v3](authors/liboxin/6af9f24cc0ad374eab0818d1/) | liboxin |
 | 2026-11-15 | [antilagvip's hard crackme](authors/antilagvip/6af862c64b6d53e8802ed5cf/) | antilagvip |
 | 2026-11-15 | [momospc's MyCrackme](authors/momospc/6941aea10992a052ab22239d/) | momospc |
@@ -703,7 +702,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 | 2026-11-11 | [Demian's entry level crackme](authors/Demian/6a54d56b055757d3df60fce8/) | Demian |
 | 2026-11-11 | [rm7rv's my first crackme](authors/rm7rv/69ce60243e328e778db052cd/) | rm7rv |
 | 2026-11-11 | [zsombii's Easy crackme](authors/zsombii/693d89b50992a052ab2222d7/) | zsombii |
-| 2026-11-11 | [NullerF's Simple_GUI_crackme](authors/NullerF/69062e232d267f28f69b7a58/) | NullerF |
+| 2026-11-11 | [NullerF's Simple_GUI_crackme](authors/nullerf/69062e232d267f28f69b7a58/) | NullerF |
 | 2026-11-11 | [Lacks's Level 1](authors/Lacks/6a512980234391ae74f63ae8/) | Lacks |
 | 2026-11-11 | [Dirtbikercj's Secure License Portal](authors/Dirtbikercj/6a2fbd2b6840520e01b21e5e/) | Dirtbikercj |
 | 2026-11-11 | [billy_bat's My First Crackme](authors/billy_bat/69e69e738afd9d6c48b489a9/) | billy_bat |
