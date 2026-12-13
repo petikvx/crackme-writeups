@@ -488,6 +488,7 @@ Le script cherche `authors/*/<id>/` **avant** tout téléchargement.
 | [s0x](authors/s0x/README.md) | s0x | 1 (4-Stage) | 1 / 1 |
 | [sovereign](authors/sovereign/README.md) | sovereign | 1 (Ragnarok) | 1 / 1 |
 | [noaddress](authors/noaddress/README.md) | noaddress | 1 (Dying To Code) | 1 / 1 |
+| [nxp](authors/nxp/README.md) | nxp | 1 (NoMoreJokes) | 1 / 1 |
 
 ## Mis de côté (PARKED — y revenir)
 
@@ -513,6 +514,7 @@ Dates = jour du commit write-up / soluce sur `main` (**plus récent en haut**).
 
 | Date | Crackme | Auteur |
 |---|---|---|
+| 2026-12-13 | [nxp's NoMoreJokes](authors/nxp/6b1dc215c0ad374eab0820f7/) | nxp |
 | 2026-12-09 | [noaddress's Dying To Code](authors/noaddress/69bff35af2d49d8512f64b25/) | noaddress |
 | 2026-12-09 | [SirWardrake's GrannysQuest](authors/sirwardrake/699661243a36b6fb91ee893e/) | SirWardrake |
 | 2026-12-09 | [sovereign's Ragnarok](authors/sovereign/697265519bf7b8997653a690/) | sovereign |

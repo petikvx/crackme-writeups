@@ -1,0 +1,30 @@
+NO MORE JOKES
+Reverse engineering / Windows x64
+
+The whole room knew my last punchline. All I found backstage
+was a stack of 22 cue cards, one letter on each, in the wrong order.
+
+Recover the line NMJ.exe accepts and submit the complete CMO{...} flag.
+The 22 characters inside the braces are lowercase letters, digits or underscores.
+
+
+
+### 
+
+
+
+
+Optional hints (read one at a time)
+
+1. Follow the input after the program checks the braces. which character
+   does it read first?
+
+
+
+2. The cards were arranged before the curtain went up. inspect the PE
+   TLS callbacks || look at the index table when the prompt appears.
+
+
+
+3. XOR undoes itself. put each decoded character at the position given
+   by the index table.

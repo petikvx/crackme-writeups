@@ -1,0 +1,12 @@
+# Index id ↔ sha256 ↔ path
+by_id:
+  6b1dc215c0ad374eab0820f7:
+    sha256: "05e9379fb74a08c173131641d30205511031198074ac480d1a0f5b2d931406e9"
+    path: "authors/nxp/6b1dc215c0ad374eab0820f7/original/nmj.zip"
+    title: "nxp's NoMoreJokes"
+
+by_sha256:
+  05e9379fb74a08c173131641d30205511031198074ac480d1a0f5b2d931406e9:
+    id: 6b1dc215c0ad374eab0820f7
+    path: "authors/nxp/6b1dc215c0ad374eab0820f7/original/nmj.zip"
+    page: https://crackmes.one/crackme/6b1dc215c0ad374eab0820f7

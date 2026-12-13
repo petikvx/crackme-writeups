@@ -1,0 +1,36 @@
+# Origine crackmes.one — généré par scripts/add-crackme.sh
+id: 6b1dc215c0ad374eab0820f7
+
+urls:
+  page: https://crackmes.one/crackme/6b1dc215c0ad374eab0820f7
+  download: https://crackmes.one/download/crackme/6b1dc215c0ad374eab0820f7
+
+title: "nxp's NoMoreJokes"
+author_on_site: "nxp"
+author_local: "nxp"
+
+platform: "Windows"
+arch: "x86-64"
+language: ""
+
+difficulty: null
+quality: null
+size: ""
+published: null
+
+series_index: null
+local_slug: null
+
+binary:
+  path: "original/nmj.zip"
+  name: "nmj.zip"
+  sha256: "05e9379fb74a08c173131641d30205511031198074ac480d1a0f5b2d931406e9"
+  md5: "b8b56c9a6db964566b951a35a31db6a4"
+  size_bytes: 102944
+
+status: solved
+solution_summary: "TLS callback → 22 indices ; XOR (3*i+53) vs .rdata → CMO{th3_cr0wd_w4s_1n_0n_1t}"
+
+download:
+  zip_password: crackmes.one
+  fetched_at: "2026-12-13T09:36:14Z"
